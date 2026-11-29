@@ -1,0 +1,467 @@
+{
+  "id": "leeds-united",
+  "nameAr": "ليدز يونايتد",
+  "nameEn": "Leeds United",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "نطاق عد الهدافين غير مذكور صراحة في المرجع.",
+    "سجل الأكثر تتويجا مع النادي غير موثق."
+  ],
+  "history": {
+    "textAr": "تأسس ليدز يونايتد في 17 أكتوبر 1919 ويلعب على ملعب إلاند رود. أنجح فتراته كانت في الستينيات والسبعينيات بقيادة دون ريفي. فاز بثلاثة ألقاب في الدرجة الأولى وكأس اتحاد وكأس رابطة وكأسين لمعرض المدن ودرعين خيريتين. شعاره الوردة البيضاء، رمز يوركشاير، ويُلقّب بالأبيض. وأحدث لقب في جدول الألقاب هو التشامبيونشيب 2024/25.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال المحلية والقارية، مع الدرجة الثانية والدرع الخيرية؛ لا تشمل الوصافة.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الأولى / الممتاز",
+        "count": 3,
+        "seasons": [
+          "1968/69",
+          "1973/74",
+          "1991/92"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الإنجليزي",
+        "count": 1,
+        "seasons": [
+          "1971/72"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الرابطة الإنجليزية",
+        "count": 1,
+        "seasons": [
+          "1967/68"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس المعارض بين المدن",
+        "count": 2,
+        "seasons": [
+          "1967/68",
+          "1970/71"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 5,
+        "seasons": [
+          "1923/24",
+          "1963/64",
+          "1989/90",
+          "2019/20",
+          "2024/25"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدرع الخيرية",
+        "count": 2,
+        "seasons": [
+          "1969",
+          "1992"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي."
+  },
+  "topScorers": {
+    "scopeAr": "قائمة الهدافين القياسية في صفحة الأرقام القياسية للنادي.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "بيتر لوريمر",
+        "nameEn": "Peter Lorimer",
+        "goals": 238,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "جون تشارلز",
+        "nameEn": "John Charles",
+        "goals": 157,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "آلان كلارك",
+        "nameEn": "Allan Clarke",
+        "goals": 151,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "توم جينينجز",
+        "nameEn": "Tom Jennings",
+        "goals": 117,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "بيلي بريمنر",
+        "nameEn": "Billy Bremner",
+        "goals": 115,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "جوني جايلز",
+        "nameEn": "Johnny Giles",
+        "goals": 114,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "ميك جونز",
+        "nameEn": "Mick Jones",
+        "goals": 111,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "تشارلي كيتلي",
+        "nameEn": "Charlie Keetley",
+        "goals": 110,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "جاك تشارلتون",
+        "nameEn": "Jack Charlton",
+        "goals": 96,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "راسل وينسكوت",
+        "nameEn": "Russell Wainscoat",
+        "goals": 93,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "الجدول لا يذكر نطاق العد صراحة. رقم لوريمر 238 يوافق كل المسابقات، بينما رقمه في الدوري وحده 168 في الصفحة نفسها."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-28",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "ليدز يونايتد",
+    "awayTeamAr": "كوفنتري سيتي",
+    "homeScore": 3,
+    "awayScore": 0,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الإنجليزي، الدرجة الثانية (التشامبيونشيب)",
+    "season": "2024/25",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول ألقاب المرجع. تاريخ حسم اللقب غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "James Trafford",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Jayden Bogle",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Gabriel Gudmundsson",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ethan Ampadu",
+        "number": 4,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Tarik Muharemovic",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Joe Rodon",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Daniel James",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Sean Longstaff",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Dominic Calvert-Lewin",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Harry Wilson",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Brenden Aaronson",
+        "number": 11,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Lukas Nmecha",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Jaka Bijol",
+        "number": 15,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Michael Zetterer",
+        "number": 16,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Anton Stach",
+        "number": 18,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Noah Okafor",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Alex Cairns",
+        "number": 21,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Ao Tanaka",
+        "number": 22,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jean-Mattéo Bahoya",
+        "number": 23,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "James Justin",
+        "number": 24,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Melvin Bard",
+        "number": 26,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nico Elvedi",
+        "number": 30,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ilia Gruev",
+        "number": 44,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Rhys Chadwick",
+        "number": 47,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Rory Mahady",
+        "number": 48,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Darryl Ombang",
+        "number": 49,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Alfie Cresswell",
+        "number": 50,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jayden Lienou",
+        "number": 65,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Callum Mills",
+        "number": 72,
+        "positionAr": "لاعب وسط"
+      }
+    ]
+  },
+  "crest": {
+    "file": "leeds-united.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Leeds United: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Leeds United: honours",
+      "url": "https://en.wikipedia.org/wiki/Leeds_United_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Leeds United F.C. records and statistics: record goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Leeds_United_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Leeds United 3-0 Coventry City",
+      "url": "https://www.premierleague.com/match/129039",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "2024-25 EFL Championship",
+      "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Championship",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t2.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

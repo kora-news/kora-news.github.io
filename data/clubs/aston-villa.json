@@ -1,0 +1,532 @@
+{
+  "id": "aston-villa",
+  "nameAr": "أستون فيلا",
+  "nameEn": "Aston Villa",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق."
+  ],
+  "history": {
+    "textAr": "تأسس أستون فيلا في 21 نوفمبر 1874 ويلعب على ملعب فيلا بارك منذ 1897. كان رائدا في أسلوب التمرير القصير في ثمانينيات القرن التاسع عشر بقيادة الاسكتلندي جورج رامزي، الذي عيّنه النادي عام 1886 أول مدرب محترف في العالم بحسب المرجع. وأحد مديري النادي، ويليام ماكجريجور، أسس أول دوري لكرة القدم في العالم عام 1888. فاز بالدرجة الأولى سبع مرات وبكأس الاتحاد سبع مرات وبكأس الرابطة خمس مرات، ثم بكأس أوروبا 1981/82 والسوبر الأوروبي 1982. وأحدث ألقابه الدوري الأوروبي 2025/26.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال المحلية والقارية، مع الدرجتين الثانية والثالثة والدروع التاريخية؛ لا تشمل الوصافة ولا ملحق الصعود.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الأولى / الممتاز",
+        "count": 7,
+        "seasons": [
+          "1893/94",
+          "1895/96",
+          "1896/97",
+          "1898/99",
+          "1899/1900",
+          "1909/10",
+          "1980/81"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الإنجليزي",
+        "count": 7,
+        "seasons": [
+          "1886/87",
+          "1894/95",
+          "1896/97",
+          "1904/05",
+          "1912/13",
+          "1919/20",
+          "1956/57"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الرابطة الإنجليزية",
+        "count": 5,
+        "seasons": [
+          "1960/61",
+          "1974/75",
+          "1976/77",
+          "1993/94",
+          "1995/96"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس أوروبا",
+        "count": 1,
+        "seasons": [
+          "1981/82"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الأوروبي",
+        "count": 1,
+        "seasons": [
+          "2025/26"
+        ],
+        "noteAr": "الفوز 3-0 على فرايبورج في النهائي بإسطنبول.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الأوروبي",
+        "count": 1,
+        "seasons": [
+          "1982"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 2,
+        "seasons": [
+          "1937/38",
+          "1959/60"
+        ],
+        "noteAr": "صعود 2019 عبر ملحق التشامبيونشيب ليس لقب دوري ولا يحسب.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 1,
+        "seasons": [
+          "1971/72"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدرع الخيرية",
+        "count": 1,
+        "seasons": [
+          "1981"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "درع شريف لندن الخيرية",
+        "count": 2,
+        "seasons": [
+          "1899",
+          "1901"
+        ],
+        "noteAr": "مسابقة تاريخية.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس إنترتوتو",
+        "count": 2,
+        "seasons": [
+          "2001",
+          "2008"
+        ],
+        "noteAr": "لقب مشترك في المرتين، وفق المرجع.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. اللقب المشترك يحسب مرة لكل نادٍ."
+  },
+  "topScorers": {
+    "scopeAr": "المباريات الرسمية فقط بحسب جدول الهدافين في المرجع (الدوري وكأس الاتحاد وكأس الرابطة والمسابقات الأخرى).",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "بيلي ووكر",
+        "nameEn": "Billy Walker",
+        "goals": 244,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "هاري هامبتون",
+        "nameEn": "Harry Hampton",
+        "goals": 242,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "جون ديفي",
+        "nameEn": "John Devey",
+        "goals": 187,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "جو باتش",
+        "nameEn": "Joe Bache",
+        "goals": 185,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "إريك هوتون",
+        "nameEn": "Eric Houghton",
+        "goals": 170,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "بونجو وارينج",
+        "nameEn": "Tom 'Pongo' Waring",
+        "goals": 167,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "جوني ديكسون",
+        "nameEn": "Johnny Dixon",
+        "goals": 144,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "بيتر ماكبارلاند",
+        "nameEn": "Peter McParland",
+        "goals": 120,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "بيلي غاراتي",
+        "nameEn": "Billy Garraty",
+        "goals": 112,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "أولي واتكينز",
+        "nameEn": "Ollie Watkins",
+        "goals": 108,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "واتكينز في الجدول بسنوات 2020-2026؛ لم نتحقق من وضع عقده الحالي."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-28",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "إيبسويتش تاون",
+    "awayTeamAr": "أستون فيلا",
+    "homeScore": 2,
+    "awayScore": 2,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الأوروبي",
+    "season": "2025/26",
+    "wonOn": "2026-05-20",
+    "noteAr": "الفوز 3-0 على فرايبورج في إسطنبول؛ أحدث لقب في جدول الألقاب.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Zion Suzuki",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Matty Cash",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Victor Lindelöf",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Taylor Harwood-Bellis",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Tyrone Mings",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ross Barkley",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "John McGinn",
+        "number": 7,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Boubacar Kamara",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Emiliano Buendía",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nicolas Jackson",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Matteo Ruggeri",
+        "number": 13,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Pau Torres",
+        "number": 14,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Alejandro Garnacho",
+        "number": 17,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Tammy Abraham",
+        "number": 18,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ibrahim Mbaye",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ian Maatsen",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Amadou Onana",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Lamare Bogarde",
+        "number": 26,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Leon Goretzka",
+        "number": 27,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Aaron Wan-Bissaka",
+        "number": 29,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "João Gomes",
+        "number": 35,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Brian Madjo",
+        "number": 39,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Marco Bizot",
+        "number": 40,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "James Wright",
+        "number": 42,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Johan Manzambi",
+        "number": 44,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Alysson",
+        "number": 47,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Modou Kéba Cissé",
+        "number": 48,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "George Hemmings",
+        "number": 53,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Owen Asemota",
+        "number": 60,
+        "positionAr": "حارس مرمى"
+      }
+    ]
+  },
+  "crest": {
+    "file": "aston-villa.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Aston Villa: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Aston Villa: honours",
+      "url": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Aston Villa F.C. records and statistics: top goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Ipswich Town 2-2 Aston Villa",
+      "url": "https://www.premierleague.com/match/129038",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "2025-26 UEFA Europa League: final",
+      "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Europa_League",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t7.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

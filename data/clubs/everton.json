@@ -1,0 +1,447 @@
+{
+  "id": "everton",
+  "nameAr": "إيفرتون",
+  "nameEn": "Everton",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق."
+  ],
+  "history": {
+    "textAr": "تأسس إيفرتون عام 1878، وكان عضوا مؤسسا في دوري كرة القدم الإنجليزي عام 1888 وفي الدوري الإنجليزي الممتاز عام 1992، وهو واحد من ثلاثة أندية فقط شاركت في تأسيس الدوريين. فاز بتسعة ألقاب دوري وخمسة كؤوس اتحاد وكأس الكؤوس الأوروبية 1984/85، وأول لقب دوري له كان في 1890/91. ملعبه الحالي هيل ديكنسون في ليفربول. وهو من الأندية الستة التي لعبت كل مواسم الدوري الممتاز منذ انطلاقه عام 1992.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال المحلية والقارية، مع الدرجة الثانية والدرع الخيرية؛ لا تشمل الوصافة.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الأولى / الممتاز",
+        "count": 9,
+        "seasons": [
+          "1890/91",
+          "1914/15",
+          "1927/28",
+          "1931/32",
+          "1938/39",
+          "1962/63",
+          "1969/70",
+          "1984/85",
+          "1986/87"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الإنجليزي",
+        "count": 5,
+        "seasons": [
+          "1905/06",
+          "1932/33",
+          "1965/66",
+          "1983/84",
+          "1994/95"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الكؤوس الأوروبية",
+        "count": 1,
+        "seasons": [
+          "1984/85"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 1,
+        "seasons": [
+          "1930/31"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدرع الخيرية",
+        "count": 9,
+        "seasons": [
+          "1928",
+          "1932",
+          "1963",
+          "1970",
+          "1984",
+          "1985",
+          "1986",
+          "1987",
+          "1995"
+        ],
+        "noteAr": "لقب 1986 مشترك مع ليفربول.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. اللقب المشترك يحسب مرة."
+  },
+  "topScorers": {
+    "scopeAr": "كل المسابقات الرسمية للفريق الأول، وفق جدول الهدافين في المرجع.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "ديكسي دين",
+        "nameEn": "Dixie Dean",
+        "goals": 383,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "جرايم شارب",
+        "nameEn": "Graeme Sharp",
+        "goals": 160,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "بوب لاتشفورد",
+        "nameEn": "Bob Latchford",
+        "goals": 138,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "أليكس يونج",
+        "nameEn": "Alex Young",
+        "goals": 126,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "جو رويل",
+        "nameEn": "Joe Royle",
+        "goals": 119,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "روي فيرنون",
+        "nameEn": "Roy Vernon",
+        "goals": 111,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "ديف هيكسون",
+        "nameEn": "Dave Hickson",
+        "goals": 109,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "إدجار تشادويك",
+        "nameEn": "Edgar Chadwick",
+        "goals": 104,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "توني كوتي",
+        "nameEn": "Tony Cottee",
+        "goals": 99,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "ألف ميلوارد",
+        "nameEn": "Alf Milward",
+        "goals": 98,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": ""
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-23",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "برينتفورد",
+    "awayTeamAr": "إيفرتون",
+    "homeScore": 4,
+    "awayScore": 0,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدرع الخيرية",
+    "season": "1995",
+    "wonOn": "1995-08-13",
+    "noteAr": "الفوز 1-0 على بلاكبيرن روفرز في ويمبلي. أحدث لقب كبير في القائمة هو كأس الاتحاد 1994/95.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Jordan Pickford",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Ainsley Maitland-Niles",
+        "number": 2,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jarrad Branthwaite",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Michael Keane",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "James Tarkowski",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Kiernan Dewsbury-Hall",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jack Grealish",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Thierno Barry",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Mark Travers",
+        "number": 12,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Jake O'Brien",
+        "number": 15,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Vitalii Mykolenko",
+        "number": 16,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Tyrique George",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Tyler Dibling",
+        "number": 20,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Brennan Johnson",
+        "number": 22,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Christian Nørgaard",
+        "number": 23,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Charly Alcaraz",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Hayden Hackney",
+        "number": 30,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Tom King",
+        "number": 31,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Merlin Röhl",
+        "number": 34,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "James Garner",
+        "number": 37,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Harrison Armstrong",
+        "number": 45,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Braiden Graham",
+        "number": 58,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Martin Sherif",
+        "number": 67,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Malik Olayiwola",
+        "number": 76,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Harvey Foster",
+        "number": 81,
+        "positionAr": "لاعب وسط"
+      }
+    ]
+  },
+  "crest": {
+    "file": "everton.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Everton: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Everton_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Everton: honours",
+      "url": "https://en.wikipedia.org/wiki/Everton_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Everton F.C. records and statistics: top scorers (all competitions)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Everton_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Brentford 4-0 Everton",
+      "url": "https://www.premierleague.com/match/129025",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "1995 FA Charity Shield",
+      "url": "https://en.wikipedia.org/wiki/1995_FA_Charity_Shield",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t11.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

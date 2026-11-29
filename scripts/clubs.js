@@ -10,6 +10,10 @@ const CLUBS = [
   ['manchester-united','مانشستر يونايتد','Manchester United','england','إنجلترا'],
   ['tottenham','توتنهام','Tottenham','england','إنجلترا'],
   ['chelsea','تشيلسي','Chelsea','england','إنجلترا'],
+  ['newcastle-united','نيوكاسل يونايتد','Newcastle United','england','إنجلترا'],
+  ['aston-villa','أستون فيلا','Aston Villa','england','إنجلترا'],
+  ['everton','إيفرتون','Everton','england','إنجلترا'],
+  ['leeds-united','ليدز يونايتد','Leeds United','england','إنجلترا'],
   ['real-madrid','ريال مدريد','Real Madrid','spain','إسبانيا'],
   ['barcelona','برشلونة','Barcelona','spain','إسبانيا'],
   ['atletico-madrid','أتلتيكو مدريد','Atletico Madrid','spain','إسبانيا'],
@@ -81,9 +85,9 @@ function buildClubs({root,dist,head,header,footer,esc,fmtDate,news}) {
   const index=pageHead(label+' | كورة نيوز','تاريخ الأندية وبطولاتها وهدافوها وسجلات لاعبيها، مع مصادر وتواريخ مراجعة واضحة.','','clubs.html')+header('','clubs')+`
 <main class="container club-directory">
   <header class="club-directory-head"><span class="badge">التاريخ لا يُختصر في نتيجة</span><h1>دليل الأندية</h1><p>الأندية من الأكثر ألقابًا إلى الأقل، وفق نطاق العد الموضح أدناه.</p><p class="club-scope">${genericScope}</p></header>
-  <aside class="club-ranking-method"><h2>الترتيب حسب مجموع الألقاب</h2><p>${esc(ranking.scopeAr)}</p><p class="club-record-note">مراجعة المقارنة: ${esc(date(ranking.asOf))}. المقارنة بين الأندية الـ 14 الموجودة في الدليل فقط.</p><details><summary>منهج العد وتفصيل الألقاب والمصادر</summary><p>${esc(ranking.methodAr)}</p>${rankedClubs.map(c=>{const t=rankingById.get(c.id);return `<details class="club-total-detail"><summary>${esc(c.nameAr)}: ${t.total} لقبًا</summary><p>${esc(t.noteAr)}</p><ul>${t.items.map(x=>`<li>${esc(x.labelAr)}: <bdi>${x.count}</bdi> ${x.urls.map((u,i)=>link(u,'المصدر'+(x.urls.length>1?' '+(i+1):''))).join(' · ')}</li>`).join('')}</ul></details>`}).join('')}</details></aside>
+  <aside class="club-ranking-method"><h2>الترتيب حسب مجموع الألقاب</h2><p>${esc(ranking.scopeAr)}</p><p class="club-record-note">مراجعة المقارنة: ${esc(date(ranking.asOf))}. المقارنة بين الأندية الـ ${CLUBS.length} الموجودة في الدليل فقط.</p><details><summary>منهج العد وتفصيل الألقاب والمصادر</summary><p>${esc(ranking.methodAr)}</p>${rankedClubs.map(c=>{const t=rankingById.get(c.id);return `<details class="club-total-detail"><summary>${esc(c.nameAr)}: ${t.total} لقبًا</summary><p>${esc(t.noteAr)}</p><ul>${t.items.map(x=>`<li>${esc(x.labelAr)}: <bdi>${x.count}</bdi> ${x.urls.map((u,i)=>link(u,'المصدر'+(x.urls.length>1?' '+(i+1):''))).join(' · ')}</li>`).join('')}</ul></details>`}).join('')}</details></aside>
   <section class="club-controls" aria-label="البحث في الأندية"><label for="club-search">ابحث عن ناديك</label><input id="club-search" type="search" placeholder="اسم النادي بالعربية أو الإنجليزية" autocomplete="off"><div class="club-filters" role="group" aria-label="الدولة">${[['all','الكل'],['england','إنجلترا'],['spain','إسبانيا'],['italy','إيطاليا'],['germany','ألمانيا']].map(([id,name])=>`<button type="button" data-filter="${id}" aria-pressed="${id==='all'}">${name}</button>`).join('')}</div></section>
-  <div class="club-directory-count" aria-live="polite">الأندية الظاهرة: <span id="club-visible">14</span></div><section class="club-tiles">${cards}</section><p id="club-no-results" hidden>لم نجد ناديًا بهذا الاسم. جرّب اسمًا آخر أو اختر «الكل».</p>
+  <div class="club-directory-count" aria-live="polite">الأندية الظاهرة: <span id="club-visible">${CLUBS.length}</span></div><section class="club-tiles">${cards}</section><p id="club-no-results" hidden>لم نجد ناديًا بهذا الاسم. جرّب اسمًا آخر أو اختر «الكل».</p>
   <aside class="club-method"><h2>كيف تُقرأ الأرقام؟</h2><p>هذه صفحات مرجعية وليست لوحة نتائج مباشرة. لكل سجل تاريخ مراجعة ومصدر، وتُذكر اختلافات احتساب البطولات أو الأهداف بجوار الأرقام. لا نملأ أي معلومة غير مثبتة برقم تقديري.</p><p>«الأكثر تتويجًا» يعني الألقاب التي أحرزها اللاعب مع النادي نفسه، وليس إجمالي ألقابه طوال مسيرته.</p></aside>
 </main><script src="assets/clubs.js" defer></script>`+footer('');
   fs.writeFileSync(path.join(dist,'clubs.html'),index);

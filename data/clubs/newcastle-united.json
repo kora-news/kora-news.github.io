@@ -1,0 +1,530 @@
+{
+  "id": "newcastle-united",
+  "nameAr": "نيوكاسل يونايتد",
+  "nameEn": "Newcastle United",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق.",
+    "رقم ميلبورن بين 200 و238 بحسب نطاق مباريات زمن الحرب."
+  ],
+  "history": {
+    "textAr": "تأسس نيوكاسل يونايتد عام 1881 باسم ستانلي، ثم صار إيست إند عام 1882، وحمل اسمه الحالي عام 1892 بعد ضم أصول غريمه المحلي نيوكاسل ويست إند ومنها ملعب سانت جيمس بارك، الذي يلعب عليه منذ ذلك الحين. أنجح فتراته كانت بين 1904 و1910، حين أحرز كأس الاتحاد الإنجليزي وثلاثة من ألقابه الأربعة في الدرجة الأولى. هبط في 2009 ثم في 2016 وعاد إلى الدوري الممتاز من أول محاولة في المرتين. منذ أكتوبر 2021 يملكه تحالف يقوده صندوق الاستثمارات العامة السعودي. وفي 2025 فاز بكأس الرابطة الإنجليزية 2024/25، أول لقب له منذ 1969 وأول لقب محلي منذ 1955.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال المحلية والقارية، مع الدرجة الثانية والدروع والبطولات التاريخية الصغيرة؛ لا تشمل الوصافة ولا الفرق الأخرى.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الأولى / الممتاز",
+        "count": 4,
+        "seasons": [
+          "1904/05",
+          "1906/07",
+          "1908/09",
+          "1926/27"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الإنجليزي",
+        "count": 6,
+        "seasons": [
+          "1909/10",
+          "1923/24",
+          "1931/32",
+          "1950/51",
+          "1951/52",
+          "1954/55"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الرابطة الإنجليزية",
+        "count": 1,
+        "seasons": [
+          "2024/25"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس المعارض بين المدن",
+        "count": 1,
+        "seasons": [
+          "1968/69"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 4,
+        "seasons": [
+          "1964/65",
+          "1992/93",
+          "2009/10",
+          "2016/17"
+        ],
+        "noteAr": "لقب 1992/93 جاء في الدرجة الأولى القديمة التي أصبحت الدرجة الثانية بعد تأسيس الدوري الممتاز.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدرع الخيرية",
+        "count": 1,
+        "seasons": [
+          "1909"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "درع شريف لندن الخيرية",
+        "count": 1,
+        "seasons": [
+          "1907"
+        ],
+        "noteAr": "مسابقة تاريخية.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس إنترتوتو",
+        "count": 1,
+        "seasons": [
+          "2006"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الكأس الأنجلو إيطالية",
+        "count": 1,
+        "seasons": [
+          "1973"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس تكساكو",
+        "count": 2,
+        "seasons": [
+          "1973/74",
+          "1974/75"
+        ],
+        "noteAr": "بطولة بريطانية أيرلندية صغيرة؛ لا تدخل في مقارنة الألقاب في دليل الأندية.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي؛ الكأس الأنجلو إيطالية وإنترتوتو ودرع شريف لندن تحسب في المقارنة، أما كأس تكساكو فلا."
+  },
+  "topScorers": {
+    "scopeAr": "كل المسابقات الرسمية للفريق الأول، وفق جدول الأرقام القياسية في المرجع.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "آلان شيرر",
+        "nameEn": "Alan Shearer",
+        "goals": 206,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "جاكي ميلبورن",
+        "nameEn": "Jackie Milburn",
+        "goals": 200,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "لين وايت",
+        "nameEn": "Len White",
+        "goals": 153,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "هيوي غالاغر",
+        "nameEn": "Hughie Gallacher",
+        "goals": 143,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "مالكولم ماكدونالد",
+        "nameEn": "Malcolm Macdonald",
+        "goals": 121,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "بيتر بيردسلي",
+        "nameEn": "Peter Beardsley",
+        "goals": 119,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "تومي ماكدونالد",
+        "nameEn": "Tommy McDonald",
+        "goals": 113,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "بوبي ميتشل",
+        "nameEn": "Bobby Mitchell",
+        "goals": 113,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "نيل هاريس",
+        "nameEn": "Neil Harris",
+        "goals": 101,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "بوب روبسون",
+        "nameEn": "Pop Robson",
+        "goals": 97,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "ميلبورن مسجل بـ200 هدف في الجدول؛ المرجع يذكر أنه سجل 238 بعد 1943 و200 بعد 1945، فالرقم يتغير بحسب حساب مباريات زمن الحرب."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-21",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "نيوكاسل يونايتد",
+    "awayTeamAr": "أرسنال",
+    "homeScore": 2,
+    "awayScore": 2,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "كأس الرابطة الإنجليزية",
+    "season": "2024/25",
+    "wonOn": "2025-03-16",
+    "noteAr": "الفوز على ليفربول 2-1 في ويمبلي؛ أحدث لقب في جدول الألقاب، وأول لقب محلي منذ 1955.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Nick Pope",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Tino Livramento",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Lewis Hall",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Sven Botman",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Fabian Schär",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nico González",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Joelinton",
+        "number": 7,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Aladji Bamba",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Yoane Wissa",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "William Osula",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Harvey Barnes",
+        "number": 11,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Malick Thiaw",
+        "number": 12,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Sean Steur",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Bazoumana Touré",
+        "number": 17,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Anthony Elanga",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Matias Fernandez-Pardo",
+        "number": 20,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Lukás Hornícek",
+        "number": 21,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Jacob Murphy",
+        "number": 23,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ewen Jaouen",
+        "number": 24,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Joe Willock",
+        "number": 28,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Mark Gillespie",
+        "number": 29,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Dan Burn",
+        "number": 33,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Amar Dedic",
+        "number": 37,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jacob Ramsey",
+        "number": 41,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Kyran Thompson",
+        "number": 44,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Miodrag Pivas",
+        "number": 48,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Vakhtang Salia",
+        "number": 49,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Lewis Miley",
+        "number": 67,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Mason Miley",
+        "number": 76,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Michael Mills",
+        "number": 77,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Antoñito Cordero",
+        "number": null,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Odysseas Vlachodimos",
+        "number": null,
+        "positionAr": "حارس مرمى"
+      }
+    ]
+  },
+  "crest": {
+    "file": "newcastle-united.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Newcastle United: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Newcastle United: honours",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Newcastle United F.C. records and statistics: top scorers in all competitions",
+      "url": "https://en.wikipedia.org/wiki/List_of_Newcastle_United_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Newcastle United 2-2 Arsenal",
+      "url": "https://www.premierleague.com/match/129031",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "2024-25 EFL Cup: final",
+      "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t4.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

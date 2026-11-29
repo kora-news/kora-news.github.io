@@ -1072,6 +1072,251 @@
           ]
         }
       ]
+    },
+    {
+      "id": "newcastle-united",
+      "total": 20,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الأولى والممتاز",
+          "count": 4,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الإنجليزي",
+          "count": 6,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الرابطة الإنجليزية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس المعارض بين المدن",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس إنترتوتو",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 4,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدرع الخيرية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "درع شريف لندن الخيرية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الكأس الأنجلو إيطالية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Newcastle_United_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجة الثانية ودرع شريف لندن وإنترتوتو والكأس الأنجلو إيطالية، ولا يشمل كأس تكساكو."
+    },
+    {
+      "id": "aston-villa",
+      "total": 30,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الأولى والممتاز",
+          "count": 7,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الإنجليزي",
+          "count": 7,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الرابطة الإنجليزية",
+          "count": 5,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس أوروبا / دوري أبطال أوروبا",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الأوروبي",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الأوروبي",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدرع الخيرية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "درع شريف لندن الخيرية",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس إنترتوتو (لقبان مشتركان)",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Aston_Villa_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجتين الثانية والثالثة ودرع شريف لندن ولقبي إنترتوتو المشتركين، ولا يشمل ملحق صعود 2019."
+    },
+    {
+      "id": "everton",
+      "total": 25,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الأولى والممتاز",
+          "count": 9,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Everton_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الإنجليزي",
+          "count": 5,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Everton_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الكؤوس الأوروبية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Everton_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Everton_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدرع الخيرية",
+          "count": 9,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Everton_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجة الثانية والدرع الخيرية بما فيها لقب 1986 المشترك."
+    },
+    {
+      "id": "leeds-united",
+      "total": 14,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الأولى والممتاز",
+          "count": 3,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Leeds_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الإنجليزي",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Leeds_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الرابطة الإنجليزية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Leeds_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس المعارض بين المدن",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Leeds_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 5,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Leeds_United_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدرع الخيرية",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Leeds_United_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجة الثانية والدرع الخيرية."
     }
   ]
 }
