@@ -1,0 +1,119 @@
+{
+  "id": "femi-azeez",
+  "nameAr": "فيمي عزيز",
+  "nameEn": "Femi Azeez",
+  "squadName": "Femi Azeez",
+  "clubId": "brighton",
+  "birthDate": "2001-06-05",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم إنجليزي، من مواليد 2001. بدأ مسيرته في واتفورد. مرّ بعدها بريدنغ وميلوول وبرايتون أند هوف ألبيون. يلعب لدى برايتون منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "واتفورد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع واتفورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "–2018",
+      "clubAr": "نورثوود",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع نورثوود.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018",
+      "clubAr": "نورثوود",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نورثوود.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "ويلدستون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ويلدستون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "هانويل تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع هانويل تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2024",
+      "clubAr": "ريدنغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريدنغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020",
+      "clubAr": "براكنل تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع براكنل تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2026",
+      "clubAr": "ميلوول",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ميلوول.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Femi_Azeez"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

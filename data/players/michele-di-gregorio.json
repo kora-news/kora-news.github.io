@@ -1,0 +1,148 @@
+{
+  "id": "michele-di-gregorio",
+  "nameAr": "ميكيلي دي غريغوريو",
+  "nameEn": "Michele Di Gregorio",
+  "squadName": "Michele Di Gregorio",
+  "clubId": "bournemouth",
+  "birthDate": "1997-07-27",
+  "nationalityAr": "إيطالي",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبورنموث وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "حارس مرمى إيطالي، من مواليد 1997. بدأ مسيرته في أكاديمية إنتر للنخبة. مرّ بعدها بإنتر ميلان ومونزا ويوفنتوس. يلعب لدى بورنموث منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2003–2017",
+      "clubAr": "أكاديمية إنتر للنخبة",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية إنتر للنخبة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2022",
+      "clubAr": "إنتر ميلان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إنتر ميلان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "رينيت",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع رينيت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "نوفارا",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع نوفارا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "بوردينوني",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بوردينوني.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "مونزا",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع مونزا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "مونزا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع مونزا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "يوفنتوس",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع يوفنتوس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "يوفنتوس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع يوفنتوس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "بورنموث",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بورنموث.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/127/Bournemouth/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Michele_Di_Gregorio"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: بورنموث في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/4ba7cbea/2026-2027/c9/Bournemouth-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "بورنموث",
+      "appearances": 0,
+      "goals": null,
+      "assists": null,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة Nottingham في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

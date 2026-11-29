@@ -1,0 +1,184 @@
+{
+  "id": "ben-wilson",
+  "nameAr": "بين ويلسون",
+  "nameEn": "Ben Wilson",
+  "squadName": "Ben Wilson",
+  "clubId": "coventry-city",
+  "birthDate": "1992-08-09",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكوفنتري سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "حارس مرمى إنجليزي، من مواليد 1992. بدأ مسيرته في سندرلاند. مرّ بعدها بأكرينغتون ستانلي وكارديف سيتي وبرادفورد سيتي. يلعب لدى كوفنتري سيتي منذ 2019.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2006–2011",
+      "clubAr": "سندرلاند",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2013",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011",
+      "clubAr": "هاروجيت تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع هاروجيت تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012",
+      "clubAr": "غيتزهد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع غيتزهد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2013",
+      "clubAr": "تشيسترفيلد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع تشيسترفيلد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013",
+      "clubAr": "كامبريدج يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كامبريدج يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013",
+      "clubAr": "أكرينغتون ستانلي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أكرينغتون ستانلي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2018",
+      "clubAr": "كارديف سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كارديف سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015",
+      "clubAr": "إيه أف سي ويمبلدون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع إيه أف سي ويمبلدون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017",
+      "clubAr": "روتشديل",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع روتشديل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "أولدهام أثلتيك",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع أولدهام أثلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018",
+      "clubAr": "تيلفورد يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع تيلفورد يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "برادفورد سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برادفورد سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2019",
+      "clubAr": "كوفنتري سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كوفنتري سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/5/Coventry-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Ben_Wilson_(footballer,_born_1992)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كوفنتري سيتي في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/f7e3dfe9/2026-2027/c9/Coventry-City-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كوفنتري سيتي",
+      "appearances": 0,
+      "goals": null,
+      "assists": null,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة ليدز يونايتد في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

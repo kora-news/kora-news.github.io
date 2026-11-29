@@ -1,0 +1,103 @@
+{
+  "id": "trai-hume",
+  "nameAr": "تراي هيوم",
+  "nameEn": "Trai Hume",
+  "squadName": "Trai Hume",
+  "clubId": "sunderland",
+  "birthDate": "2002-03-18",
+  "nationalityAr": "أيرلندي شمالي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـسندرلاند وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع أيرلندي شمالي، من مواليد 2002. بدأ مسيرته في بيليمينا يونايتد. مرّ بعدها بلينفيلد. يلعب لدى سندرلاند منذ 2022.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "–2013",
+      "clubAr": "بيليمينا يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بيليمينا يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2019",
+      "clubAr": "لينفيلد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع لينفيلد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2022",
+      "clubAr": "لينفيلد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لينفيلد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "بيليمينا يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بيليمينا يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2022",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/29/Sunderland/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Trai_Hume"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: سندرلاند في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/8ef52968/2026-2027/c9/Sunderland-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "سندرلاند",
+      "appearances": 10,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة أستون فيلا في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

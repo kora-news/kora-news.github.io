@@ -1,0 +1,130 @@
+{
+  "id": "enzo-le-fee",
+  "nameAr": "إنزو لو في",
+  "nameEn": "Enzo Le Fée",
+  "squadName": "Enzo Le Fée",
+  "clubId": "sunderland",
+  "birthDate": "2000-02-03",
+  "nationalityAr": "فرنسي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـسندرلاند وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط فرنسي، من مواليد 2000. مرّ بعدها بلوريان وستاد رين وروما. يلعب لدى سندرلاند منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2008",
+      "clubAr": "La Vigilante FL Kéryado",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع La Vigilante FL Kéryado.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2008–2018",
+      "clubAr": "لوريان",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع لوريان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2022",
+      "clubAr": "لوريان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لوريان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2023",
+      "clubAr": "لوريان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لوريان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "ستاد رين",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ستاد رين.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "روما",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع روما.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "سندرلاند",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/29/Sunderland/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Enzo_Le_F%C3%A9e"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: سندرلاند في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/8ef52968/2026-2027/c9/Sunderland-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "سندرلاند",
+      "appearances": 11,
+      "goals": 3,
+      "assists": 1,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة أستون فيلا في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

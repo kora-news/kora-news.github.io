@@ -1,0 +1,92 @@
+{
+  "id": "evan-ferguson",
+  "nameAr": "إيفان فيرغسون",
+  "nameEn": "Evan Ferguson",
+  "squadName": "Evan Ferguson",
+  "clubId": "brighton",
+  "birthDate": "2004-10-19",
+  "nationalityAr": "أيرلندي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم أيرلندي، من مواليد 2004. بدأ مسيرته في سانت كيفنز بويز. مرّ بعدها ببوهيميان وبرايتون أند هوف ألبيون. يلعب لدى برايتون منذ 2021.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2009–2017",
+      "clubAr": "سانت كيفنز بويز",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سانت كيفنز بويز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2019",
+      "clubAr": "بوهيميان",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بوهيميان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2021",
+      "clubAr": "بوهيميان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بوهيميان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2021",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "وست هام يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع وست هام يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "روما",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع روما.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Evan_Ferguson"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

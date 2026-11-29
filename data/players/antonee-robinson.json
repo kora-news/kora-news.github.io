@@ -1,0 +1,112 @@
+{
+  "id": "antonee-robinson",
+  "nameAr": "أنتوني روبنسون",
+  "nameEn": "Antonee Robinson",
+  "squadName": "Antonee Robinson",
+  "clubId": "fulham",
+  "birthDate": "1997-08-08",
+  "nationalityAr": "أمريكي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـفولهام وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع أمريكي، من مواليد 1997. بدأ مسيرته في إيفرتون. مرّ بعدها بإيفرتون وويغان أتلتيك. يلعب لدى فولهام منذ 2020.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2008–2015",
+      "clubAr": "إيفرتون",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2019",
+      "clubAr": "إيفرتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "بولتون واندررز",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بولتون واندررز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "ويغان أتلتيك",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ويغان أتلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "ويغان أتلتيك",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ويغان أتلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2020",
+      "clubAr": "فولهام",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فولهام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/34/Fulham/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Antonee_Robinson"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: فولهام في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/fd962109/2026-2027/c9/Fulham-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "فولهام",
+      "appearances": 10,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

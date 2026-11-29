@@ -63,9 +63,29 @@
       "id": "wiki",
       "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
       "url": "https://en.wikipedia.org/wiki/Boubacar_Kamara"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: أستون فيلا في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/8602292d/2026-2027/c9/Aston-Villa-Stats-Premier-League"
     }
   ],
-  "stats": [],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "أستون فيلا",
+      "appearances": 11,
+      "goals": 0,
+      "assists": 1,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة سندرلاند في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
   "photo": {
     "status": "awaiting-licensed-current-shirt-photo",
     "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",

@@ -1,0 +1,56 @@
+{
+  "id": "josh-king",
+  "nameAr": "جوش كينغ",
+  "nameEn": "Josh King",
+  "squadName": "Josh King",
+  "clubId": "fulham",
+  "birthDate": "2007-01-03",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـفولهام وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط إنجليزي، من مواليد 2007. بدأ مسيرته في فولهام. يلعب لدى فولهام منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2015–2024",
+      "clubAr": "فولهام",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فولهام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "فولهام",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فولهام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/34/Fulham/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Josh_King_(footballer,_born_2007)"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

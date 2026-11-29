@@ -1,0 +1,157 @@
+{
+  "id": "chadi-riad",
+  "nameAr": "شادي رياض",
+  "nameEn": "Chadi Riad",
+  "squadName": "Chadi Riad",
+  "clubId": "crystal-palace",
+  "birthDate": "2003-06-17",
+  "nationalityAr": "مغربي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكريستال بالاس وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع مغربي، من مواليد 2003. مرّ بعدها ببرشلونة أتلتيك وبرشلونة. يلعب لدى كريستال بالاس منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2009–2011",
+      "clubAr": "Atlético Rafal",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Atlético Rafal.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2014",
+      "clubAr": "ريال مايوركا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريال مايوركا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2015",
+      "clubAr": "San Francisco",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع San Francisco.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2019",
+      "clubAr": "ريال مايوركا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريال مايوركا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2022",
+      "clubAr": "برشلونة",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع برشلونة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "ساباديل",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ساباديل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "ساباديل",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ساباديل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "برشلونة أتلتيك",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برشلونة أتلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2024",
+      "clubAr": "برشلونة",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برشلونة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "ريال بيتيس",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ريال بيتيس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Chadi_Riad"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كريستال بالاس في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/47c64c55/2026-2027/c9/Crystal-Palace-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كريستال بالاس",
+      "appearances": 1,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة كوفنتري سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

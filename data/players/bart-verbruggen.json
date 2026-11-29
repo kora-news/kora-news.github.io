@@ -1,0 +1,103 @@
+{
+  "id": "bart-verbruggen",
+  "nameAr": "بارت فيربروغين",
+  "nameEn": "Bart Verbruggen",
+  "squadName": "Bart Verbruggen",
+  "clubId": "brighton",
+  "birthDate": "2002-08-18",
+  "nationalityAr": "هولندي",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "حارس مرمى هولندي، من مواليد 2002. مرّ بعدها برويال أندرلخت وآر إس سي إيه فيوتشرز وبرايتون أند هوف ألبيون. يلعب لدى برايتون منذ 2023.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2008–2014",
+      "clubAr": "WDS '19",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع WDS '19.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2019",
+      "clubAr": "ناك بريدا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ناك بريدا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2023",
+      "clubAr": "رويال أندرلخت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع رويال أندرلخت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "آر إس سي إيه فيوتشرز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آر إس سي إيه فيوتشرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2023",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Bart_Verbruggen"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برايتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d07537b9/2026-2027/c9/Brighton-and-Hove-Albion-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برايتون",
+      "appearances": 11,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-22",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة هال سيتي في 22 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

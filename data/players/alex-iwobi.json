@@ -1,0 +1,94 @@
+{
+  "id": "alex-iwobi",
+  "nameAr": "ألكس إيووبي",
+  "nameEn": "Alex Iwobi",
+  "squadName": "Alex Iwobi",
+  "clubId": "fulham",
+  "birthDate": "1996-05-03",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـفولهام وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم إنجليزي، من مواليد 1996. بدأ مسيرته في آرسنال. مرّ بعدها بآرسنال وإيفرتون. يلعب لدى فولهام منذ 2023.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2004–2015",
+      "clubAr": "آرسنال",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع آرسنال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2019",
+      "clubAr": "آرسنال",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آرسنال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2023",
+      "clubAr": "إيفرتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2023",
+      "clubAr": "فولهام",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فولهام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/34/Fulham/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Alex_Iwobi"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: فولهام في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/fd962109/2026-2027/c9/Fulham-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "فولهام",
+      "appearances": 11,
+      "goals": 1,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

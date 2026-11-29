@@ -1,0 +1,83 @@
+{
+  "id": "charlie-hughes",
+  "nameAr": "تشارلي هيوز",
+  "nameEn": "Charlie Hughes",
+  "squadName": "Charlie Hughes",
+  "clubId": "hull-city",
+  "birthDate": "2003-10-16",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـهال سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع إنجليزي، من مواليد 2003. بدأ مسيرته في مانشستر سيتي. مرّ بعدها بويغان أتلتيك. يلعب لدى هال سيتي منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2009–2013",
+      "clubAr": "مانشستر سيتي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع مانشستر سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2017",
+      "clubAr": "ليفربول",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليفربول.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2023",
+      "clubAr": "ويغان أتلتيك",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ويغان أتلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2024",
+      "clubAr": "ويغان أتلتيك",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ويغان أتلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "هال سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/41/Hull-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Charlie_Hughes_(footballer,_born_2003)"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

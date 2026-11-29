@@ -1,0 +1,130 @@
+{
+  "id": "tatsuhiro-sakamoto",
+  "nameAr": "تاتسوهيرو ساكاموتو",
+  "nameEn": "Tatsuhiro Sakamoto",
+  "squadName": "Tatsuhiro Sakamoto",
+  "clubId": "coventry-city",
+  "birthDate": "1996-10-22",
+  "nationalityAr": "ياباني",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكوفنتري سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط ياباني، من مواليد 1996. مرّ بعدها بمونتيديو ياماغاتا وسيريزو أوساكا وأوستينده. يلعب لدى كوفنتري سيتي منذ 2023.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "Aoba FC",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Aoba FC.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "–2011",
+      "clubAr": "طوكيو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع طوكيو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2014",
+      "clubAr": "Maebashi Ikuei High School",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Maebashi Ikuei High School.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019",
+      "clubAr": "مونتيديو ياماغاتا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع مونتيديو ياماغاتا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "سيريزو أوساكا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سيريزو أوساكا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "أوستينده",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع أوستينده.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "أوستينده",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أوستينده.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2023",
+      "clubAr": "كوفنتري سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كوفنتري سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/5/Coventry-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Tatsuhiro_Sakamoto"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كوفنتري سيتي في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/f7e3dfe9/2026-2027/c9/Coventry-City-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كوفنتري سيتي",
+      "appearances": 8,
+      "goals": 2,
+      "assists": 0,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة ليدز يونايتد في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "jannik-schuster",
+  "nameAr": "يانيك شوستر",
+  "nameEn": "Jannik Schuster",
+  "squadName": "Jannik Schuster",
+  "clubId": "brentford",
+  "birthDate": "2006-05-16",
+  "nationalityAr": "نمساوي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرينتفورد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع نمساوي، من مواليد 2006. بدأ مسيرته في مايمنغ. مرّ بعدها بليفيرينج وريد بل سالزبورغ. يلعب لدى برينتفورد منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2013–2020",
+      "clubAr": "مايمنغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع مايمنغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2023",
+      "clubAr": "ريد بل سالزبورغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريد بل سالزبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "ليفيرينج",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليفيرينج.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "ريد بل سالزبورغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريد بل سالزبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "برينتفورد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برينتفورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/130/Brentford/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jannik_Schuster"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برينتفورد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/cd051869/2026-2027/c9/Brentford-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برينتفورد",
+      "appearances": 4,
+      "goals": 0,
+      "assists": 1,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر يونايتد في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

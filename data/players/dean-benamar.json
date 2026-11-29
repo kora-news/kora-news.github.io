@@ -1,0 +1,56 @@
+{
+  "id": "dean-benamar",
+  "nameAr": "دين بن عمار",
+  "nameEn": "Dean Benamar",
+  "squadName": "Dean Benamar",
+  "clubId": "crystal-palace",
+  "birthDate": "2008-05-31",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكريستال بالاس وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع إنجليزي، من مواليد 2008. بدأ مسيرته في كريستال بالاس. يلعب لدى كريستال بالاس منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2021–2025",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Dean_Benamar"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

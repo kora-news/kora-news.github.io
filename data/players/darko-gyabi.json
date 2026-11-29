@@ -1,0 +1,101 @@
+{
+  "id": "darko-gyabi",
+  "nameAr": "داركو غيابي",
+  "nameEn": "Darko Gyabi",
+  "squadName": "Darko Gyabi",
+  "clubId": "hull-city",
+  "birthDate": "2004-02-18",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـهال سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط إنجليزي، من مواليد 2004. بدأ مسيرته في كراي واندررز. مرّ بعدها بليدز يونايتد. يلعب لدى هال سيتي منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2012–2015",
+      "clubAr": "كراي واندررز",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كراي واندررز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2018",
+      "clubAr": "ميلوول",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ميلوول.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2022",
+      "clubAr": "أكاديمية مانشستر سيتي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية مانشستر سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024",
+      "clubAr": "بليموث أرجايل",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بليموث أرجايل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "بليموث أرجايل",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بليموث أرجايل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "هال سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/41/Hull-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Darko_Gyabi"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

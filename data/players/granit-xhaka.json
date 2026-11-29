@@ -1,0 +1,121 @@
+{
+  "id": "granit-xhaka",
+  "nameAr": "غرانيت تشاكا",
+  "nameEn": "Granit Xhaka",
+  "squadName": "Granit Xhaka",
+  "clubId": "sunderland",
+  "birthDate": "1992-09-27",
+  "nationalityAr": "سويسري",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـسندرلاند وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط سويسري، من مواليد 1992. بدأ مسيرته في كونكورديا بازل. مرّ بعدها ببوروسيا مونشنغلادباخ وآرسنال وباير 04 ليفركوزن. يلعب لدى سندرلاند منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2000–2002",
+      "clubAr": "كونكورديا بازل",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كونكورديا بازل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2003–2010",
+      "clubAr": "بازل",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بازل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2010–2012",
+      "clubAr": "بازل",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بازل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2016",
+      "clubAr": "بوروسيا مونشنغلادباخ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بوروسيا مونشنغلادباخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2023",
+      "clubAr": "آرسنال",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آرسنال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "باير 04 ليفركوزن",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع باير 04 ليفركوزن.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/29/Sunderland/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Granit_Xhaka"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: سندرلاند في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/8ef52968/2026-2027/c9/Sunderland-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "سندرلاند",
+      "appearances": 10,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة أستون فيلا في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

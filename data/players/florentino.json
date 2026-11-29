@@ -1,0 +1,128 @@
+{
+  "id": "florentino",
+  "nameAr": "فلورنتينو لويس",
+  "nameEn": "Florentino",
+  "squadName": "Florentino",
+  "clubId": "ipswich-town",
+  "birthDate": "1999-08-19",
+  "nationalityAr": "برتغالي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيبسويتش تاون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط برتغالي، من مواليد 1999. مرّ بعدها ببنفيكا بي وبنفيكا وبيرنلي. يلعب لدى إيبسويتش تاون منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2007–2009",
+      "clubAr": "Tercena (futsal)",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Tercena (futsal).",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009–2010",
+      "clubAr": "ريال سبورت كلوب",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريال سبورت كلوب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2010–2018",
+      "clubAr": "بنفيكا للشباب",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بنفيكا للشباب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2019",
+      "clubAr": "بنفيكا بي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بنفيكا بي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2026",
+      "clubAr": "بنفيكا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بنفيكا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "موناكو",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع موناكو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "خيتافي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع خيتافي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "بيرنلي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بيرنلي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2026",
+      "clubAr": "بيرنلي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بيرنلي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "إيبسويتش تاون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيبسويتش تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Florentino_Lu%C3%ADs"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

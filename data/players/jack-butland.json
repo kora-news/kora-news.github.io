@@ -1,0 +1,184 @@
+{
+  "id": "jack-butland",
+  "nameAr": "جاك بوتلاند",
+  "nameEn": "Jack Butland",
+  "squadName": "Jack Butland",
+  "clubId": "hull-city",
+  "birthDate": "1993-03-10",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـهال سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "حارس مرمى إنجليزي، من مواليد 1993. بدأ مسيرته في كليفدون يونايتد. مرّ بعدها بستوك سيتي وكريستال بالاس ورينجرز. يلعب لدى هال سيتي منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "كليفدون يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كليفدون يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2007–2010",
+      "clubAr": "برمنغهام سيتي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع برمنغهام سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2010–2013",
+      "clubAr": "برمنغهام سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برمنغهام سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011",
+      "clubAr": "تشيلتنهام تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع تشيلتنهام تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012",
+      "clubAr": "تشيلتنهام تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع تشيلتنهام تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2020",
+      "clubAr": "ستوك سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ستوك سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013",
+      "clubAr": "برمنغهام سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع برمنغهام سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013",
+      "clubAr": "بارنسلي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بارنسلي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014",
+      "clubAr": "ديربي كاونتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ديربي كاونتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2023",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023",
+      "clubAr": "مانشستر يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع مانشستر يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2026",
+      "clubAr": "رينجرز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع رينجرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "هال سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/41/Hull-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jack_Butland"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: هال سيتي في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/bd8769d1/2026-2027/c9/Hull-City-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "هال سيتي",
+      "appearances": 0,
+      "goals": null,
+      "assists": null,
+      "through": "2026-11-07",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 7 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "brandon-thomas-asante",
+  "nameAr": "براندون توماس أسانتي",
+  "nameEn": "Brandon Thomas-Asante",
+  "squadName": "Brandon Thomas-Asante",
+  "clubId": "coventry-city",
+  "birthDate": "1998-12-29",
+  "nationalityAr": "غاني",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكوفنتري سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم غاني، من مواليد 1998. بدأ مسيرته في ميلتون كينز دونز. مرّ بعدها بإبسفليت يونايتد وسالفورد سيتي ووست بروميتش ألبيون. يلعب لدى كوفنتري سيتي منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2011–2016",
+      "clubAr": "ميلتون كينز دونز",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ميلتون كينز دونز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2019",
+      "clubAr": "ميلتون كينز دونز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ميلتون كينز دونز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "ساتون يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ساتون يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019",
+      "clubAr": "أكسفورد سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع أكسفورد سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019",
+      "clubAr": "إبسفليت يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إبسفليت يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2022",
+      "clubAr": "سالفورد سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سالفورد سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2024",
+      "clubAr": "وست بروميتش ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع وست بروميتش ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "كوفنتري سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كوفنتري سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/5/Coventry-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Brandon_Thomas-Asante"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كوفنتري سيتي في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/f7e3dfe9/2026-2027/c9/Coventry-City-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كوفنتري سيتي",
+      "appearances": 12,
+      "goals": 0,
+      "assists": 2,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة ليدز يونايتد في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

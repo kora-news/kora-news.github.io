@@ -1,0 +1,103 @@
+{
+  "id": "kasey-mcateer",
+  "nameAr": "كيسي ماكاتير",
+  "nameEn": "Kasey McAteer",
+  "squadName": "Kasey McAteer",
+  "clubId": "ipswich-town",
+  "birthDate": "2001-11-22",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيبسويتش تاون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط إنجليزي، من مواليد 2001. بدأ مسيرته في ليستر سيتي. مرّ بعدها بليستر سيتي. يلعب لدى إيبسويتش تاون منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2010–2021",
+      "clubAr": "ليستر سيتي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليستر سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2025",
+      "clubAr": "ليستر سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليستر سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "فوريست غرين",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فوريست غرين.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023",
+      "clubAr": "إيه أف سي ويمبلدون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع إيه أف سي ويمبلدون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "إيبسويتش تاون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيبسويتش تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Kasey_McAteer"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: إيبسويتش تاون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b74092de/2026-2027/c9/Ipswich-Town-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "إيبسويتش تاون",
+      "appearances": 3,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة Tottenham في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

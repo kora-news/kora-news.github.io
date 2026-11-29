@@ -1,0 +1,130 @@
+{
+  "id": "sidiki-cherif",
+  "nameAr": "سيديكي شريف",
+  "nameEn": "Sidiki Cherif",
+  "squadName": "Sidiki Cherif",
+  "clubId": "coventry-city",
+  "birthDate": "2006-12-15",
+  "nationalityAr": "غيني",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكوفنتري سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم غيني، من مواليد 2006. مرّ بعدها بأنجيه وفنار باغجه. يلعب لدى كوفنتري سيتي منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2013–2018",
+      "clubAr": "Bayard-Saumur",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Bayard-Saumur.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "أولمبيك سومور",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أولمبيك سومور.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2023",
+      "clubAr": "أنجيه",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أنجيه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "أنجيه",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أنجيه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2026",
+      "clubAr": "أنجيه",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أنجيه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2026",
+      "clubAr": "فنار باغجه",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فنار باغجه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2026",
+      "clubAr": "فنار باغجه",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فنار باغجه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "كوفنتري سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كوفنتري سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/5/Coventry-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Sidiki_Cherif"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كوفنتري سيتي في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/f7e3dfe9/2026-2027/c9/Coventry-City-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كوفنتري سيتي",
+      "appearances": 8,
+      "goals": 1,
+      "assists": 0,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة ليدز يونايتد في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "oscar-zambrano",
+  "nameAr": "أوسكار زامبرانو",
+  "nameEn": "Óscar Zambrano",
+  "squadName": "Óscar Zambrano",
+  "clubId": "hull-city",
+  "birthDate": "2004-04-20",
+  "nationalityAr": "إكوادوري",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـهال سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط إكوادوري، من مواليد 2004. مرّ بعدها بليغا دي كيتو وماريبور. يلعب لدى هال سيتي منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "Colorados Jaipadida",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Colorados Jaipadida.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016",
+      "clubAr": "ليغا دي كيتو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليغا دي كيتو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017",
+      "clubAr": "أمريكا دي كيتو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أمريكا دي كيتو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2022",
+      "clubAr": "ليغا دي كيتو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليغا دي كيتو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "ليغا دي كيتو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليغا دي كيتو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "هال سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "ماريبور",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ماريبور.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "هال سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/41/Hull-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/%C3%93scar_Zambrano"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

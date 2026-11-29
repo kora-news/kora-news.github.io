@@ -1,0 +1,157 @@
+{
+  "id": "kevin-danso",
+  "nameAr": "كيفن دانسو",
+  "nameEn": "Kevin Danso",
+  "squadName": "Kevin Danso",
+  "clubId": "sunderland",
+  "birthDate": "1998-09-19",
+  "nationalityAr": "نمساوي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـسندرلاند وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع نمساوي، من مواليد 1998. بدأ مسيرته في ريدنغ. مرّ بعدها بآوغسبورغ ولانس وتوتنهام هوتسبير. يلعب لدى سندرلاند منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "ريدنغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريدنغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "–2014",
+      "clubAr": "ميلتون كينز دونز",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ميلتون كينز دونز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2016",
+      "clubAr": "آوغسبورغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع آوغسبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "أوغسبورغ الثاني",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أوغسبورغ الثاني.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2021",
+      "clubAr": "آوغسبورغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آوغسبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "ساوثهامبتون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ساوثهامبتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "فورتونا دوسلدورف",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فورتونا دوسلدورف.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2025",
+      "clubAr": "لانس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لانس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "توتنهام هوتسبير",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع توتنهام هوتسبير.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "توتنهام هوتسبير",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع توتنهام هوتسبير.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "سندرلاند",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/29/Sunderland/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Kevin_Danso"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: سندرلاند في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/8ef52968/2026-2027/c9/Sunderland-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "سندرلاند",
+      "appearances": 5,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة أستون فيلا في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

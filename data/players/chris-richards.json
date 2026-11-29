@@ -1,0 +1,130 @@
+{
+  "id": "chris-richards",
+  "nameAr": "كريس ريتشاردز",
+  "nameEn": "Chris Richards",
+  "squadName": "Chris Richards",
+  "clubId": "crystal-palace",
+  "birthDate": "2000-03-28",
+  "nationalityAr": "أمريكي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكريستال بالاس وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع أمريكي، من مواليد 2000. مرّ بعدها ببايرن ميونخ ب وبايرن ميونخ. يلعب لدى كريستال بالاس منذ 2022.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2016–2017",
+      "clubAr": "Texans SC Houston",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Texans SC Houston.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2019",
+      "clubAr": "دالاس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع دالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "Bayern Munich",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Bayern Munich.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2021",
+      "clubAr": "بايرن ميونخ ب",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بايرن ميونخ ب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "بايرن ميونخ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بايرن ميونخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021",
+      "clubAr": "هوفنهايم",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع هوفنهايم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "هوفنهايم",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع هوفنهايم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2022",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Chris_Richards_(soccer)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كريستال بالاس في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/47c64c55/2026-2027/c9/Crystal-Palace-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كريستال بالاس",
+      "appearances": 11,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة كوفنتري سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

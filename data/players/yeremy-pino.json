@@ -1,0 +1,121 @@
+{
+  "id": "yeremy-pino",
+  "nameAr": "يريمي بينو",
+  "nameEn": "Yéremy Pino",
+  "squadName": "Yéremy Pino",
+  "clubId": "crystal-palace",
+  "birthDate": "2002-10-20",
+  "nationalityAr": "إسباني",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكريستال بالاس وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط إسباني، من مواليد 2002. مرّ بعدها بفياريال سي وفياريال. يلعب لدى كريستال بالاس منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "Barrio Atlántico",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Barrio Atlántico.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2014",
+      "clubAr": "هوراكان",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع هوراكان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2017",
+      "clubAr": "لاس بالماس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع لاس بالماس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2019",
+      "clubAr": "فياريال",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فياريال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "فياريال سي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فياريال سي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2025",
+      "clubAr": "فياريال",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فياريال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Yeremy_Pino"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كريستال بالاس في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/47c64c55/2026-2027/c9/Crystal-Palace-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كريستال بالاس",
+      "appearances": 11,
+      "goals": 2,
+      "assists": 1,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة كوفنتري سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

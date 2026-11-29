@@ -1,0 +1,112 @@
+{
+  "id": "rodrigo-muniz",
+  "nameAr": "رودريغو مونيز",
+  "nameEn": "Rodrigo Muniz",
+  "squadName": "Rodrigo Muniz",
+  "clubId": "fulham",
+  "birthDate": "2001-05-04",
+  "nationalityAr": "برازيلي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـفولهام وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم برازيلي، من مواليد 2001. بدأ مسيرته في ديسبورتيفو برازيل. مرّ بعدها بفلامينغو. يلعب لدى فولهام منذ 2021.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "ديسبورتيفو برازيل",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ديسبورتيفو برازيل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2020",
+      "clubAr": "فلامينغو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فلامينغو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "فلامينغو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فلامينغو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020",
+      "clubAr": "كوريتيبا",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كوريتيبا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2021",
+      "clubAr": "فولهام",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فولهام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "ميدلزبره",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ميدلزبره.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/34/Fulham/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Rodrigo_Muniz_(Brazilian_footballer)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: فولهام في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/fd962109/2026-2027/c9/Fulham-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "فولهام",
+      "appearances": 9,
+      "goals": 2,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

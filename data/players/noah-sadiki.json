@@ -1,0 +1,103 @@
+{
+  "id": "noah-sadiki",
+  "nameAr": "نوح صادقي",
+  "nameEn": "Noah Sadiki",
+  "squadName": "Noah Sadiki",
+  "clubId": "sunderland",
+  "birthDate": "2004-12-17",
+  "nationalityAr": "كونغولي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـسندرلاند وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط كونغولي، من مواليد 2004. بدأ مسيرته في رويال أندرلخت. مرّ بعدها برويال أندرلخت وآر إس سي إيه فيوتشرز وسانت خيلويزي. يلعب لدى سندرلاند منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2011–2022",
+      "clubAr": "رويال أندرلخت",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع رويال أندرلخت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "رويال أندرلخت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع رويال أندرلخت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "آر إس سي إيه فيوتشرز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آر إس سي إيه فيوتشرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "سانت خيلويزي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سانت خيلويزي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/29/Sunderland/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Noah_Sadiki"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: سندرلاند في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/8ef52968/2026-2027/c9/Sunderland-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "سندرلاند",
+      "appearances": 11,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة أستون فيلا في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

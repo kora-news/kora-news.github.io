@@ -1,0 +1,121 @@
+{
+  "id": "ibrahim-osman",
+  "nameAr": "إبراهيم عثمان",
+  "nameEn": "Ibrahim Osman",
+  "squadName": "Ibrahim Osman",
+  "clubId": "brighton",
+  "birthDate": "2004-11-29",
+  "nationalityAr": "غاني",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم غاني، من مواليد 2004. بدأ مسيرته في أكاديمية رايت تو دريم. مرّ بعدها بنوردشيلاند وبرايتون أند هوف ألبيون. يلعب لدى برايتون منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "أكاديمية رايت تو دريم",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية رايت تو دريم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023",
+      "clubAr": "نوردشيلاند",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع نوردشيلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "نوردشيلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نوردشيلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "فاينورد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فاينورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "أوكسير",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع أوكسير.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2026",
+      "clubAr": "برمنغهام سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع برمنغهام سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Ibrahim_Osman_(footballer,_born_2004)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برايتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d07537b9/2026-2027/c9/Brighton-and-Hove-Albion-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برايتون",
+      "appearances": 4,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-22",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة هال سيتي في 22 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

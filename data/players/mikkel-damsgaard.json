@@ -1,0 +1,103 @@
+{
+  "id": "mikkel-damsgaard",
+  "nameAr": "ميكيل دامسغارد",
+  "nameEn": "Mikkel Damsgaard",
+  "squadName": "Mikkel Damsgaard",
+  "clubId": "brentford",
+  "birthDate": "2000-07-03",
+  "nationalityAr": "دنماركي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرينتفورد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط دنماركي، من مواليد 2000. مرّ بعدها بنوردشيلاند وسامبدوريا. يلعب لدى برينتفورد منذ 2022.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2013",
+      "clubAr": "Jyllinge FC",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Jyllinge FC.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2017",
+      "clubAr": "نوردشيلاند",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع نوردشيلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2020",
+      "clubAr": "نوردشيلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نوردشيلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "سامبدوريا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سامبدوريا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2022",
+      "clubAr": "برينتفورد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برينتفورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/130/Brentford/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Mikkel_Damsgaard"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برينتفورد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/cd051869/2026-2027/c9/Brentford-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برينتفورد",
+      "appearances": 10,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر يونايتد في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "nordi-mukiele",
+  "nameAr": "نوردي موكيلي",
+  "nameEn": "Nordi Mukiele",
+  "squadName": "Nordi Mukiele",
+  "clubId": "sunderland",
+  "birthDate": "1997-11-01",
+  "nationalityAr": "فرنسي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـسندرلاند وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع فرنسي، من مواليد 1997. بدأ مسيرته في باريس إف سي. مرّ بعدها بمونبلييه وآر بي لايبزيغ وباريس سان جيرمان. يلعب لدى سندرلاند منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2004–2013",
+      "clubAr": "باريس إف سي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع باريس إف سي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2014",
+      "clubAr": "ستاد لافال",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ستاد لافال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2016",
+      "clubAr": "ستاد لافال",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ستاد لافال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2017",
+      "clubAr": "ستاد لافال",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ستاد لافال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "مونبلييه",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع مونبلييه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2022",
+      "clubAr": "آر بي لايبزيغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آر بي لايبزيغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "باريس سان جيرمان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع باريس سان جيرمان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "باير 04 ليفركوزن",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع باير 04 ليفركوزن.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/29/Sunderland/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Nordi_Mukiele"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: سندرلاند في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/8ef52968/2026-2027/c9/Sunderland-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "سندرلاند",
+      "appearances": 9,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة أستون فيلا في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

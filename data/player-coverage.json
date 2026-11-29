@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
-  "targetCount": 711,
-  "profileCount": 494,
+  "targetCount": 805,
+  "profileCount": 803,
   "players": [
     {
       "clubId": "ac-milan",
@@ -2023,9 +2023,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "djordje-petrovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2034,9 +2034,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "julian-araujo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2045,9 +2045,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "adrien-truffert",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2056,9 +2056,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lewis-cook",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2067,9 +2067,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "james-hill",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2078,9 +2078,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "julio-soler",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2089,9 +2089,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "david-brooks",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2100,9 +2100,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alex-scott",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2111,9 +2111,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "evanilson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2122,9 +2122,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ryan-christie",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2133,9 +2133,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ben-gannon-doak",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2144,9 +2144,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tyler-adams",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2155,9 +2155,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "antonio-silva",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2166,9 +2166,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "adam-smith",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2177,9 +2177,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "marcus-tavernier",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2188,9 +2188,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "fraser-forster",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2199,9 +2199,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "bafode-diakite",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2210,9 +2210,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "justin-kluivert",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2221,9 +2221,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "michele-di-gregorio",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2232,9 +2232,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "amine-adli",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2243,9 +2243,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "juanlu-sanchez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2254,9 +2254,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alex-toth",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2265,9 +2265,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "max-aarons",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2276,9 +2276,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "daniel-jebbison",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2287,9 +2287,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alvaro-rodriguez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2298,9 +2298,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "rayan",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2309,9 +2309,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "veljko-milosavljevic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -2320,9 +2320,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mack-allan",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2331,9 +2331,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "caoimhin-kelleher",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2342,9 +2342,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "aaron-hickey",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2353,9 +2353,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "rico-henry",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2364,9 +2364,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sepp-van-den-berg",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2375,9 +2375,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "yehor-yarmoliuk",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2386,9 +2386,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kevin-schade",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2397,9 +2397,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mathias-jensen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2408,9 +2408,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "igor-thiago",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2419,9 +2419,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "josh-dasilva",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2430,9 +2430,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dango-ouattara",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2441,9 +2441,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "hakon-valdimarsson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2452,9 +2452,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "callum-wilson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2463,9 +2463,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "fabio-carvalho",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2474,9 +2474,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "antoni-milambo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2485,9 +2485,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mamadou-sangare",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2496,9 +2496,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jaidon-anthony",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2507,9 +2507,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kristoffer-ajer",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2518,9 +2518,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nathan-collins",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2529,9 +2529,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "keane-lewis-potter",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2540,9 +2540,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mikkel-damsgaard",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2551,9 +2551,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "el-hadji-malick-diouf",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2562,9 +2562,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "vitaly-janelt",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2573,9 +2573,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ellery-balcombe",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2584,9 +2584,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "michael-kayode",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2595,9 +2595,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kim-ji-soo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2606,9 +2606,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "gustavo-nunes",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2617,9 +2617,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jannik-schuster",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2628,9 +2628,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kaye-furo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -2639,9 +2639,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/130/Brentford/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "benjamin-fredrick",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2650,9 +2650,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "bart-verbruggen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2661,9 +2661,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jaouen-hadjam",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2672,9 +2672,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "pascal-struijk",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2683,9 +2683,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lewis-dunk",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2694,9 +2694,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kaoru-mitoma",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2705,9 +2705,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jack-hinshelwood",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2716,9 +2716,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "georginio-rutter",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2727,9 +2727,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "yankuba-minteh",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2738,9 +2738,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "promise-david",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2749,9 +2749,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "pascal-gro",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2760,9 +2760,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "chema-andres",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2771,9 +2771,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ibrahim-osman",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2782,9 +2782,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "charalampos-kostoulas",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2793,9 +2793,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "costinha",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2804,9 +2804,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "olivier-boscagli",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2815,9 +2815,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jason-steele",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2826,9 +2826,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ferdi-kadoglu",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2837,9 +2837,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "diego-gomez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2848,9 +2848,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "yasin-ayari",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2859,9 +2859,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mats-wieffer",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2870,9 +2870,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "evan-ferguson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2881,9 +2881,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "maxim-de-cuyper",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2892,9 +2892,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "michael-svoboda",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2903,9 +2903,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "matt-o-riley",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2914,9 +2914,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "malick-yalcouye",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2925,9 +2925,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "zadok-yohanna",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2936,9 +2936,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tom-mcgill",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2947,9 +2947,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "femi-azeez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2958,9 +2958,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "luka-vuskovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2969,9 +2969,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "george-munday",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2980,9 +2980,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nehemiah-oriola",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -2991,9 +2991,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "shane-nti",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -3002,9 +3002,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "younes-ibrahim",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -3013,9 +3013,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "steven-hall",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -3024,9 +3024,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "brajan-gruda",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "chelsea",
@@ -3359,15 +3359,334 @@
       "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
+      "clubId": "coventry-city",
+      "nameEn": "Ethan Pinnock",
+      "number": 2,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ethan-pinnock",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Jay Dasilva",
+      "number": 3,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jay-dasilva",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Bobby Thomas",
+      "number": 4,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "bobby-thomas",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Jack Rudoni",
+      "number": 5,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jack-rudoni",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Matt Grimes",
+      "number": 6,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "matt-grimes",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Tatsuhiro Sakamoto",
+      "number": 7,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "tatsuhiro-sakamoto",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Caleb Yirenkyi",
+      "number": 8,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "caleb-yirenkyi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Ellis Simms",
+      "number": 9,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ellis-simms",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Ephron Mason-Clark",
+      "number": 10,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ephron-mason-clark",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Haji Wright",
+      "number": 11,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "haji-wright",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Stephen Mfuni",
+      "number": 12,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "stephen-mfuni",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Ben Wilson",
+      "number": 13,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ben-wilson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Taiwo Awoniyi",
+      "number": 14,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "taiwo-awoniyi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Frank Onyeka",
+      "number": 16,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "frank-onyeka",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Loum Tchaouna",
+      "number": 17,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "loum-tchaouna",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Carl Rushworth",
+      "number": 19,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "carl-rushworth",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Kaine Kesler-Hayden",
+      "number": 20,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "kaine-kesler-hayden",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Jake Bidwell",
+      "number": 21,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jake-bidwell",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Joël Latibeaudiere",
+      "number": 22,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "joel-latibeaudiere",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Brandon Thomas-Asante",
+      "number": 23,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "brandon-thomas-asante",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Aurèle Amenda",
+      "number": 24,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "aurele-amenda",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Dan Bentley",
+      "number": 25,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "dan-bentley",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Luke Woolfenden",
+      "number": 26,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "luke-woolfenden",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Milan van Ewijk",
+      "number": 27,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "milan-van-ewijk",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Josh Eccles",
+      "number": 28,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "josh-eccles",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Victor Torp",
+      "number": 29,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "victor-torp",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Yann Gboho",
+      "number": 34,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "yann-gboho",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Gustavo Hamer",
+      "number": 38,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "gustavo-hamer",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "coventry-city",
+      "nameEn": "Sidiki Cherif",
+      "number": 49,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "sidiki-cherif",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
       "clubId": "crystal-palace",
       "nameEn": "Dean Henderson",
       "number": 1,
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dean-henderson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3376,9 +3695,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tyrick-mitchell",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3387,9 +3706,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "chadi-riad",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3398,9 +3717,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "axel-disasi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3409,9 +3728,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jaydee-canvot",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3420,9 +3739,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ismaila-sarr",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3431,9 +3750,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jefferson-lerma",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3442,9 +3761,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "eddie-nketiah",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3453,9 +3772,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "yeremy-pino",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3464,9 +3783,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dwight-mcneil",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3475,9 +3794,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "zavier-gozo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3486,9 +3805,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jean-philippe-mateta",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3497,9 +3816,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "takehiro-tomiyasu",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3508,9 +3827,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "daichi-kamada",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3519,9 +3838,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "will-hughes",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3530,9 +3849,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "adam-wharton",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3541,9 +3860,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "honest-ahanor",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3552,9 +3871,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jrgen-strand-larsen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3563,9 +3882,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "quinten-timber",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3574,9 +3893,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dario-osorio",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3585,9 +3904,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "anan-khalaili",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3596,9 +3915,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "chris-richards",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3607,9 +3926,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "cheick-doucoure",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3618,9 +3937,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "evann-guessand",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3629,9 +3948,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "oscar-mingueza",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3640,9 +3959,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "remi-matthews",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3651,9 +3970,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ben-chilwell",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3662,9 +3981,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "caleb-kporha",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3673,9 +3992,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sebastian-williams",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3684,9 +4003,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "walter-benitez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3695,9 +4014,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dean-benamar",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3706,9 +4025,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "charlie-walker-smith",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3717,9 +4036,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "george-king",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "crystal-palace",
@@ -3728,9 +4047,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nathanael-james-kalembo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "everton",
@@ -4014,9 +4333,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "bernd-leno",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4025,9 +4344,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kenny-tete",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4036,9 +4355,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "calvin-bassey",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4047,9 +4366,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jorge-cuenca",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4058,9 +4377,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "joachim-andersen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4069,9 +4388,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "harrison-reed",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4080,9 +4399,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "gonzalo-garcia",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4091,9 +4410,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "cesar-palacios",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4102,9 +4421,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "rodrigo-muniz",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4113,9 +4432,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tom-cairney",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4124,9 +4443,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kevin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4135,9 +4454,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "oscar-bobb",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4146,9 +4465,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "hugo-larsson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4157,9 +4476,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sander-berge",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4168,9 +4487,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alex-iwobi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4179,9 +4498,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jonah-kusi-asare",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4190,9 +4509,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "shea-charles",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4201,9 +4520,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "manuel-angel",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4212,9 +4531,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "timothy-castagne",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4223,9 +4542,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "david-affengruber",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4234,9 +4553,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "benjamin-lecomte",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4245,9 +4564,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "josh-king",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4256,9 +4575,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ryan-sessegnon",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4267,9 +4586,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "emile-smith-rowe",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4278,9 +4597,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "antonee-robinson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4289,9 +4608,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "chibby-nwoko",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4300,9 +4619,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "macaulay-zepa",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4311,9 +4630,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alex-borto",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4322,9 +4641,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dino-kaiser",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -4333,9 +4652,383 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "bradley-slade",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Jack Butland",
+      "number": 1,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jack-butland",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Lewie Coyle",
+      "number": 2,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "lewie-coyle",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Ryan Giles",
+      "number": 3,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ryan-giles",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Charlie Hughes",
+      "number": 4,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "charlie-hughes",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Hidemasa Morita",
+      "number": 5,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "hidemasa-morita",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Semi Ajayi",
+      "number": 6,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "semi-ajayi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Sorba Thomas",
+      "number": 7,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "sorba-thomas",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Eliot Matazo",
+      "number": 8,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "eliot-matazo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Oliver McBurnie",
+      "number": 9,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "oliver-mcburnie",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Mohamed Belloumi",
+      "number": 10,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "mohamed-belloumi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Joe Gelhardt",
+      "number": 11,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "joe-gelhardt",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Dillon Phillips",
+      "number": 12,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "dillon-phillips",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Jens Hjertø-Dahl",
+      "number": 14,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jens-hjert-dahl",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "John Egan",
+      "number": 15,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "john-egan",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Paddy McNair",
+      "number": 17,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "paddy-mcnair",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Brooke Norton-Cuffy",
+      "number": 18,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "brooke-norton-cuffy",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Konstantinos Tzolakis",
+      "number": 19,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "konstantinos-tzolakis",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Óscar Zambrano",
+      "number": 20,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "oscar-zambrano",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Elliot Stroud",
+      "number": 21,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "elliot-stroud",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Lucas Herrington",
+      "number": 22,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "lucas-herrington",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Matt Targett",
+      "number": 23,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "matt-targett",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Darko Gyabi",
+      "number": 24,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "darko-gyabi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Matt Crooks",
+      "number": 25,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "matt-crooks",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Kieran Dowell",
+      "number": 26,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "kieran-dowell",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Regan Slater",
+      "number": 27,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "regan-slater",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Ilyas Ansah",
+      "number": 28,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ilyas-ansah",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Lucas Gourna-Douath",
+      "number": 29,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "lucas-gourna-douath",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Nobel Mendy",
+      "number": 32,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "nobel-mendy",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Abdülkadir Ömür",
+      "number": 33,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "abdulkadir-omur",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Christos Mouzakitis",
+      "number": 36,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "christos-mouzakitis",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Tim Iroegbunam",
+      "number": 42,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "tim-iroegbunam",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Robinio Vaz",
+      "number": 47,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "robinio-vaz",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Mohamed-Ali Cho",
+      "number": 50,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "mohamed-ali-cho",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "hull-city",
+      "nameEn": "Archie Howard",
+      "number": 55,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "archie-howard",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "inter",
@@ -4600,6 +5293,347 @@
       "profileId": "djed-spence",
       "profileStatus": "published",
       "photoStatus": "current-shirt-rights-unconfirmed"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Alex Palmer",
+      "number": 1,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "alex-palmer",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Darnell Furlong",
+      "number": 2,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "darnell-furlong",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Leif Davis",
+      "number": 3,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "leif-davis",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Cédric Kipré",
+      "number": 4,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "cedric-kipre",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Azor Matusiwa",
+      "number": 5,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "azor-matusiwa",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Issa Diop",
+      "number": 6,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "issa-diop",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Abdul Fatawu Issahaku",
+      "number": 7,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "abdul-fatawu-issahaku",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Sindre Egeli",
+      "number": 8,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "sindre-egeli",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Zian Flemming",
+      "number": 9,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "zian-flemming",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Julio Enciso",
+      "number": 10,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "julio-enciso",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Jaden Philogene",
+      "number": 11,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jaden-philogene",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Florentino",
+      "number": 12,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "florentino",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Jack Taylor",
+      "number": 14,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jack-taylor",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Emersonn",
+      "number": 19,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "emersonn",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Kasey McAteer",
+      "number": 20,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "kasey-mcateer",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Sasa Lukic",
+      "number": 23,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "sasa-lukic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Jacob Greaves",
+      "number": 24,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jacob-greaves",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Exequiel Palacios",
+      "number": 25,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "exequiel-palacios",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Dara O'Shea",
+      "number": 26,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "dara-o-shea",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "David Button",
+      "number": 27,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "david-button",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Christian Walton",
+      "number": 28,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "christian-walton",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Chuba Akpom",
+      "number": 29,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "chuba-akpom",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Marcelino Núñez",
+      "number": 32,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "marcelino-nunez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Anis Mehmeti",
+      "number": 33,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "anis-mehmeti",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Kjell Scherpen",
+      "number": 37,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "kjell-scherpen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Daizen Maeda",
+      "number": 38,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "daizen-maeda",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Charlie Compton",
+      "number": 40,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "charlie-compton",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Abdoul Ouattara",
+      "number": 42,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "abdoul-ouattara",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Jack Clarke",
+      "number": 47,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jack-clarke",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Dan Neil",
+      "number": null,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "dan-neil",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "ipswich-town",
+      "nameEn": "Jorja Fox",
+      "number": null,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
     },
     {
       "clubId": "juventus",
@@ -6555,9 +7589,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ousmane-diomande",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6566,9 +7600,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "neco-williams",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6577,9 +7611,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "murillo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6588,9 +7622,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ibrahim-sangare",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6599,9 +7633,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "callum-hudson-odoi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6610,9 +7644,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nicolas-dominguez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6621,9 +7655,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "chris-wood",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6632,9 +7666,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "morgan-gibbs-white",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6643,9 +7677,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "igor-jesus",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6654,9 +7688,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "john-victor",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6665,9 +7699,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dan-ndoye",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6676,9 +7710,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "arnaud-kalimuendo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6687,9 +7721,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "liam-delap",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6698,9 +7732,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "xaver-schlager",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6709,9 +7743,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ryan-yates",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6720,9 +7754,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jair-cunha",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6731,9 +7765,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "james-mcatee",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6742,9 +7776,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "luca-netz",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6753,9 +7787,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "matz-sels",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6764,9 +7798,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "daniel-munoz",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6775,9 +7809,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nikola-milenkovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6786,9 +7820,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "steven-benda",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6797,9 +7831,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ola-aina",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -6808,9 +7842,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nicolo-savona",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -7116,9 +8150,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kevin-danso",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7127,9 +8161,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dan-ballard",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7138,9 +8172,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dayann-methalie",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7149,9 +8183,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "chemsdine-talbi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7160,9 +8194,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alan-browne",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7171,9 +8205,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "brian-brobbey",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7182,9 +8216,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nilson-angulo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7193,9 +8227,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "chris-rigg",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7204,9 +8238,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "thomas-meunier",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7215,9 +8249,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "luke-o-nien",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7226,9 +8260,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "romaine-mundle",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7237,9 +8271,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "omar-alderete",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7248,9 +8282,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "reinildo-mandava",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7259,9 +8293,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "wilson-isidor",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7270,9 +8304,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "habib-diarra",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7281,9 +8315,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nordi-mukiele",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7292,9 +8326,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "simon-moore",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7303,9 +8337,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "robin-roefs",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7314,9 +8348,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "noah-sadiki",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7325,9 +8359,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "enzo-le-fee",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7336,9 +8370,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jules-ahoka",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7347,9 +8381,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "melker-ellborg",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7358,9 +8392,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "trai-hume",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7369,9 +8403,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "granit-xhaka",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7380,9 +8414,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jocelin-ta-bi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7391,9 +8425,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "malick-fofana",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7402,9 +8436,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jack-whittaker",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7413,9 +8447,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "aji-alese",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7424,9 +8458,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "abdoullah-ba",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7435,9 +8469,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "trey-samuel-ogunsuyi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7446,9 +8480,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jenson-jones",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7457,9 +8491,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "felix-scott",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7468,9 +8502,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "juan-angulo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7479,9 +8513,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tymur-tutierov",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7490,9 +8524,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "joe-cowan",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
@@ -7501,9 +8535,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tom-proctor",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "tottenham",

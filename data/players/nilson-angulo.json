@@ -1,0 +1,130 @@
+{
+  "id": "nilson-angulo",
+  "nameAr": "نيلسون أنغولو",
+  "nameEn": "Nilson Angulo",
+  "squadName": "Nilson Angulo",
+  "clubId": "sunderland",
+  "birthDate": "2003-06-19",
+  "nationalityAr": "إكوادوري",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـسندرلاند وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم إكوادوري، من مواليد 2003. بدأ مسيرته في إندبنديينتي ديل فالي. مرّ بعدها بليغا دي كيتو ورويال أندرلخت وآر إس سي إيه فيوتشرز. يلعب لدى سندرلاند منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2015–2018",
+      "clubAr": "إندبنديينتي ديل فالي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع إندبنديينتي ديل فالي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2020",
+      "clubAr": "نورتي أمريكا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع نورتي أمريكا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "ليغا دي كيتو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليغا دي كيتو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020",
+      "clubAr": "Atlético Kin",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Atlético Kin.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "ليغا دي كيتو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليغا دي كيتو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2026",
+      "clubAr": "رويال أندرلخت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع رويال أندرلخت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "آر إس سي إيه فيوتشرز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آر إس سي إيه فيوتشرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/29/Sunderland/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Nilson_Angulo"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: سندرلاند في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/8ef52968/2026-2027/c9/Sunderland-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "سندرلاند",
+      "appearances": 10,
+      "goals": 1,
+      "assists": 1,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة أستون فيلا في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

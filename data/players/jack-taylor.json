@@ -1,0 +1,92 @@
+{
+  "id": "jack-taylor",
+  "nameAr": "جاك تايلور",
+  "nameEn": "Jack Taylor",
+  "squadName": "Jack Taylor",
+  "clubId": "ipswich-town",
+  "birthDate": "1998-06-23",
+  "nationalityAr": "أيرلندي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيبسويتش تاون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط أيرلندي، من مواليد 1998. بدأ مسيرته في تشيلسي تحت 23 سنة والأكاديمية. مرّ بعدها ببارنت وبيتربورو يونايتد. يلعب لدى إيبسويتش تاون منذ 2023.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2012",
+      "clubAr": "تشيلسي تحت 23 سنة والأكاديمية",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع تشيلسي تحت 23 سنة والأكاديمية.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2016",
+      "clubAr": "بارنت",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بارنت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2020",
+      "clubAr": "بارنت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بارنت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016",
+      "clubAr": "هامبتون أند ريتشموند بورو",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع هامبتون أند ريتشموند بورو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2023",
+      "clubAr": "بيتربورو يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بيتربورو يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2023",
+      "clubAr": "إيبسويتش تاون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيبسويتش تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1998)"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

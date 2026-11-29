@@ -1,0 +1,130 @@
+{
+  "id": "igor-thiago",
+  "nameAr": "تياغو",
+  "nameEn": "Igor Thiago",
+  "squadName": "Igor Thiago",
+  "clubId": "brentford",
+  "birthDate": "2001-06-26",
+  "nationalityAr": "برازيلي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرينتفورد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم برازيلي، من مواليد 2001. مرّ بعدها بلودوغورتس رازغاردز II ولودوغورتس رازغراد وكلوب بروج. يلعب لدى برينتفورد منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "Gremio Ocidental",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Gremio Ocidental.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2010–2019",
+      "clubAr": "Verê",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Verê.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "كروزيرو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كروزيرو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "كروزيرو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كروزيرو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "لودوغورتس رازغاردز II",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لودوغورتس رازغاردز II.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "لودوغورتس رازغراد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لودوغورتس رازغراد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "كلوب بروج",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كلوب بروج.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "برينتفورد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برينتفورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/130/Brentford/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Igor_Thiago"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برينتفورد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/cd051869/2026-2027/c9/Brentford-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برينتفورد",
+      "appearances": 10,
+      "goals": 2,
+      "assists": 2,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر يونايتد في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

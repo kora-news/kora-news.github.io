@@ -1,0 +1,121 @@
+{
+  "id": "kevin-schade",
+  "nameAr": "كيفن شايد",
+  "nameEn": "Kevin Schade",
+  "squadName": "Kevin Schade",
+  "clubId": "brentford",
+  "birthDate": "2001-11-27",
+  "nationalityAr": "ألماني",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرينتفورد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط ألماني، من مواليد 2001. بدأ مسيرته في بابلسبرغ 03. مرّ بعدها بفرايبورغ II وفرايبورغ. يلعب لدى برينتفورد منذ 2023.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2008–2014",
+      "clubAr": "بابلسبرغ 03",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بابلسبرغ 03.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2018",
+      "clubAr": "إنيرجي كوتبوس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع إنيرجي كوتبوس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "فرايبورغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فرايبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2021",
+      "clubAr": "فرايبورغ II",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فرايبورغ II.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2023",
+      "clubAr": "فرايبورغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فرايبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023",
+      "clubAr": "برينتفورد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع برينتفورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2023",
+      "clubAr": "برينتفورد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برينتفورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/130/Brentford/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Kevin_Schade"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برينتفورد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/cd051869/2026-2027/c9/Brentford-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برينتفورد",
+      "appearances": 12,
+      "goals": 4,
+      "assists": 0,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر يونايتد في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

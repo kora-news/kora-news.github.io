@@ -1,0 +1,83 @@
+{
+  "id": "antoni-milambo",
+  "nameAr": "أنتوني ميلامبو",
+  "nameEn": "Antoni Milambo",
+  "squadName": "Antoni Milambo",
+  "clubId": "brentford",
+  "birthDate": "2005-04-03",
+  "nationalityAr": "هولندي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرينتفورد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط هولندي، من مواليد 2005. مرّ بعدها بفاينورد. يلعب لدى برينتفورد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "DEHMusschen",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع DEHMusschen.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2014",
+      "clubAr": "Charlois",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Charlois.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2025",
+      "clubAr": "فاينورد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فاينورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2025",
+      "clubAr": "فاينورد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فاينورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "برينتفورد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برينتفورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/130/Brentford/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Antoni_Milambo"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

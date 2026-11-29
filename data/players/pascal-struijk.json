@@ -1,0 +1,103 @@
+{
+  "id": "pascal-struijk",
+  "nameAr": "باسكال ستروجيك",
+  "nameEn": "Pascal Struijk",
+  "squadName": "Pascal Struijk",
+  "clubId": "brighton",
+  "birthDate": "1999-08-11",
+  "nationalityAr": "هولندي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع هولندي، من مواليد 1999. بدأ مسيرته في أدو دين هاغ. مرّ بعدها بليدز يونايتد وبرايتون أند هوف ألبيون. يلعب لدى برايتون منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2006–2016",
+      "clubAr": "أدو دين هاغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أدو دين هاغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "أياكس أمستردام",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أياكس أمستردام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018",
+      "clubAr": "أكاديمية ليدز يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2026",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Pascal_Struijk"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برايتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d07537b9/2026-2027/c9/Brighton-and-Hove-Albion-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برايتون",
+      "appearances": 4,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-22",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة هال سيتي في 22 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "fraser-forster",
+  "nameAr": "فريزر فورستر",
+  "nameEn": "Fraser Forster",
+  "squadName": "Fraser Forster",
+  "clubId": "bournemouth",
+  "birthDate": "1988-03-17",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبورنموث وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "حارس مرمى إنجليزي، من مواليد 1988. مرّ بعدها بسلتيك وساوثهامبتون وتوتنهام هوتسبير. يلعب لدى بورنموث منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "1999–2000",
+      "clubAr": "Stocksfield",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Stocksfield.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2001–2005",
+      "clubAr": "والسند بويز",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع والسند بويز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2005–2006",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2006–2012",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2008",
+      "clubAr": "ستوكبورت كونتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ستوكبورت كونتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009",
+      "clubAr": "بريستول روفيرز",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بريستول روفيرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009–2010",
+      "clubAr": "نورويتش سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع نورويتش سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2010–2011",
+      "clubAr": "سلتيك",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع سلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2012",
+      "clubAr": "سلتيك",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع سلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2014",
+      "clubAr": "سلتيك",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2022",
+      "clubAr": "ساوثهامبتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ساوثهامبتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "سلتيك",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع سلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "توتنهام هوتسبير",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع توتنهام هوتسبير.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "بورنموث",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بورنموث.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/127/Bournemouth/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Fraser_Forster"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

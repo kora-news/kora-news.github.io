@@ -1,0 +1,103 @@
+{
+  "id": "dango-ouattara",
+  "nameAr": "دانغو واتارا",
+  "nameEn": "Dango Ouattara",
+  "squadName": "Dango Ouattara",
+  "clubId": "brentford",
+  "birthDate": "2002-02-11",
+  "nationalityAr": "بوركينابي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرينتفورد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم بوركينابي، من مواليد 2002. مرّ بعدها بلوريان وبورنموث. يلعب لدى برينتفورد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "ماجستيك إف سي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ماجستيك إف سي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "لوريان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لوريان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2023",
+      "clubAr": "لوريان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لوريان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "بورنموث",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بورنموث.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "برينتفورد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برينتفورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/130/Brentford/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Dango_Ouattara"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برينتفورد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/cd051869/2026-2027/c9/Brentford-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برينتفورد",
+      "appearances": 12,
+      "goals": 1,
+      "assists": 3,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر يونايتد في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

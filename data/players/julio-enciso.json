@@ -1,0 +1,112 @@
+{
+  "id": "julio-enciso",
+  "nameAr": "خوليو إنسيسكو",
+  "nameEn": "Julio Enciso",
+  "squadName": "Julio Enciso",
+  "clubId": "ipswich-town",
+  "birthDate": "2004-01-23",
+  "nationalityAr": "باراغواي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيبسويتش تاون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط باراغواي، من مواليد 2004. بدأ مسيرته في ليبرتاد. مرّ بعدها بليبرتاد وبرايتون أند هوف ألبيون وستراسبورغ. يلعب لدى إيبسويتش تاون منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2015–2019",
+      "clubAr": "ليبرتاد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليبرتاد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2022",
+      "clubAr": "ليبرتاد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليبرتاد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "إيبسويتش تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع إيبسويتش تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "ستراسبورغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ستراسبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "إيبسويتش تاون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيبسويتش تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Julio_Enciso_(footballer,_born_2004)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: إيبسويتش تاون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b74092de/2026-2027/c9/Ipswich-Town-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "إيبسويتش تاون",
+      "appearances": 11,
+      "goals": 2,
+      "assists": 2,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة Tottenham في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

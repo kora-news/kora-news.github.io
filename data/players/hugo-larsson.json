@@ -1,0 +1,112 @@
+{
+  "id": "hugo-larsson",
+  "nameAr": "هوغو لارسون",
+  "nameEn": "Hugo Larsson",
+  "squadName": "Hugo Larsson",
+  "clubId": "fulham",
+  "birthDate": "2004-06-27",
+  "nationalityAr": "سويدي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـفولهام وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط سويدي، من مواليد 2004. بدأ مسيرته في شارلو. مرّ بعدها بمالمو وآينتراخت فرانكفورت. يلعب لدى فولهام منذ 2023.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2009–2014",
+      "clubAr": "شارلو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع شارلو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015",
+      "clubAr": "Ystads IF",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Ystads IF.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2021",
+      "clubAr": "مالمو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع مالمو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "مالمو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع مالمو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2023",
+      "clubAr": "آينتراخت فرانكفورت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آينتراخت فرانكفورت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "فولهام",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فولهام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/34/Fulham/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Hugo_Larsson_(footballer)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: فولهام في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/fd962109/2026-2027/c9/Fulham-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "فولهام",
+      "appearances": 7,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

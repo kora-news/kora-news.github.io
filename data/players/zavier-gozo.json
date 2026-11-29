@@ -1,0 +1,130 @@
+{
+  "id": "zavier-gozo",
+  "nameAr": "زافيير غوزو",
+  "nameEn": "Zavier Gozo",
+  "squadName": "Zavier Gozo",
+  "clubId": "crystal-palace",
+  "birthDate": "2007-03-22",
+  "nationalityAr": "أمريكي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكريستال بالاس وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم أمريكي، من مواليد 2007. مرّ بعدها بريال موناركس وريال سالت ليك. يلعب لدى كريستال بالاس منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "Comba FC",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Comba FC.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "La Roca FC",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع La Roca FC.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "ريال سالت ليك",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريال سالت ليك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "ريال موناركس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريال موناركس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023",
+      "clubAr": "ريال سالت ليك",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ريال سالت ليك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2026",
+      "clubAr": "ريال سالت ليك",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريال سالت ليك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "ريال موناركس",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ريال موناركس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Zavier_Gozo"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كريستال بالاس في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/47c64c55/2026-2027/c9/Crystal-Palace-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كريستال بالاس",
+      "appearances": 2,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة كوفنتري سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "chema-andres",
+  "nameAr": "شيما أندريس",
+  "nameEn": "Chema Andrés",
+  "squadName": "Chema Andrés",
+  "clubId": "brighton",
+  "birthDate": "2005-04-25",
+  "nationalityAr": "إسباني",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط إسباني، من مواليد 2005. مرّ بعدها بريال مدريد وشتوتغارت وبرايتون أند هوف ألبيون. يلعب لدى برايتون منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2010–2013",
+      "clubAr": "Bétera",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Bétera.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2018",
+      "clubAr": "ليفانتي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليفانتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2024",
+      "clubAr": "ريال مدريد للشباب",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريال مدريد للشباب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024",
+      "clubAr": "ريال مدريد ج",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريال مدريد ج.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "ريال مدريد كاستيا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريال مدريد كاستيا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "ريال مدريد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريال مدريد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "شتوتغارت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شتوتغارت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Chema_Andr%C3%A9s"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

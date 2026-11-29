@@ -1,0 +1,139 @@
+{
+  "id": "justin-kluivert",
+  "nameAr": "جاستن كلايفرت",
+  "nameEn": "Justin Kluivert",
+  "squadName": "Justin Kluivert",
+  "clubId": "bournemouth",
+  "birthDate": "1999-05-05",
+  "nationalityAr": "فرنسي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبورنموث وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم فرنسي، من مواليد 1999. مرّ بعدها بشباب أياكس وأياكس أمستردام وروما. يلعب لدى بورنموث منذ 2023.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2006",
+      "clubAr": "SV Diemen",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع SV Diemen.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2007–2016",
+      "clubAr": "شباب أياكس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع شباب أياكس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2017",
+      "clubAr": "شباب أياكس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شباب أياكس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "أياكس أمستردام",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أياكس أمستردام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2023",
+      "clubAr": "روما",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع روما.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "آر بي لايبزيغ",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع آر بي لايبزيغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "نيس",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع نيس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "فالنسيا",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فالنسيا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2023",
+      "clubAr": "بورنموث",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بورنموث.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/127/Bournemouth/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Justin_Kluivert"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: بورنموث في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/4ba7cbea/2026-2027/c9/Bournemouth-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "بورنموث",
+      "appearances": 9,
+      "goals": 2,
+      "assists": 2,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة Nottingham في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

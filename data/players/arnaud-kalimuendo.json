@@ -1,0 +1,130 @@
+{
+  "id": "arnaud-kalimuendo",
+  "nameAr": "أرنود كاليمويندو",
+  "nameEn": "Arnaud Kalimuendo",
+  "squadName": "Arnaud Kalimuendo",
+  "clubId": "nottingham-forest",
+  "birthDate": "2002-01-20",
+  "nationalityAr": "فرنسي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنوتنجهام فورست وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم فرنسي، من مواليد 2002. مرّ بعدها بباريس سان جيرمان وستاد رين ونوتينغهام فورست. يلعب لدى نوتنجهام فورست منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2008–2012",
+      "clubAr": "FC Saint Cloud",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع FC Saint Cloud.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2020",
+      "clubAr": "أكاديمية باريس سان جيرمان",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية باريس سان جيرمان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "باريس سان جيرمان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع باريس سان جيرمان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "لانس",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع لانس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "لانس",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع لانس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "ستاد رين",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ستاد رين.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "نوتينغهام فورست",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نوتينغهام فورست.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2026",
+      "clubAr": "آينتراخت فرانكفورت",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع آينتراخت فرانكفورت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Arnaud_Kalimuendo"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: نوتنجهام فورست في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/e4a775cb/2026-2027/c9/Nottingham-Forest-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "نوتنجهام فورست",
+      "appearances": 4,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة بورنموث في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

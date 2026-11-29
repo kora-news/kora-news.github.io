@@ -1,0 +1,128 @@
+{
+  "id": "alex-palmer",
+  "nameAr": "ألكس بالمر",
+  "nameEn": "Alex Palmer",
+  "squadName": "Alex Palmer",
+  "clubId": "ipswich-town",
+  "birthDate": "1996-08-10",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيبسويتش تاون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "حارس مرمى إنجليزي، من مواليد 1996. بدأ مسيرته في وست بروميتش ألبيون. مرّ بعدها بوست بروميتش ألبيون. يلعب لدى إيبسويتش تاون منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "–2015",
+      "clubAr": "وست بروميتش ألبيون",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع وست بروميتش ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2025",
+      "clubAr": "وست بروميتش ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع وست بروميتش ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015",
+      "clubAr": "كيدرمينستر هاريرز",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كيدرمينستر هاريرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017",
+      "clubAr": "كيدرمينستر هاريرز",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كيدرمينستر هاريرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018",
+      "clubAr": "أولدهام أثلتيك",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع أولدهام أثلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019",
+      "clubAr": "نوتس كاونتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع نوتس كاونتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "بليموث أرجايل",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بليموث أرجايل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "لينكولن سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع لينكولن سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "لوتون تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع لوتون تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "إيبسويتش تاون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيبسويتش تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Alex_Palmer"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

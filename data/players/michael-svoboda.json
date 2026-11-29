@@ -1,0 +1,130 @@
+{
+  "id": "michael-svoboda",
+  "nameAr": "ميخائيل سفوبودا",
+  "nameEn": "Michael Svoboda",
+  "squadName": "Michael Svoboda",
+  "clubId": "brighton",
+  "birthDate": "1998-10-15",
+  "nationalityAr": "نمساوي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع نمساوي، من مواليد 1998. بدأ مسيرته في مونتيلا. مرّ بعدها بتيرول وفينيتسيا وبرايتون أند هوف ألبيون. يلعب لدى برايتون منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2004–2005",
+      "clubAr": "مونتيلا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع مونتيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2005–2006",
+      "clubAr": "رابيد فيينا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع رابيد فيينا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2006–2016",
+      "clubAr": "شفيشات",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع شفيشات.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016",
+      "clubAr": "شفيشات",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شفيشات.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "FC Stadlau",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع FC Stadlau.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2020",
+      "clubAr": "تيرول",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع تيرول.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2026",
+      "clubAr": "فينيتسيا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فينيتسيا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Michael_Svoboda"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برايتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d07537b9/2026-2027/c9/Brighton-and-Hove-Albion-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برايتون",
+      "appearances": 2,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-22",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة هال سيتي في 22 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

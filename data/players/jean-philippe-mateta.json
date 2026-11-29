@@ -1,0 +1,166 @@
+{
+  "id": "jean-philippe-mateta",
+  "nameAr": "جون فيليب ماتيتا",
+  "nameEn": "Jean-Philippe Mateta",
+  "squadName": "Jean-Philippe Mateta",
+  "clubId": "crystal-palace",
+  "birthDate": "1997-06-28",
+  "nationalityAr": "فرنسي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكريستال بالاس وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم فرنسي، من مواليد 1997. مرّ بعدها بأكاديمية واحتياط أولمبيك ليون وأولمبيك ليون وماينتس 05. يلعب لدى كريستال بالاس منذ 2022.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2006–2010",
+      "clubAr": "Olympique de Sevran",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Olympique de Sevran.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2010–2011",
+      "clubAr": "Sevran",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Sevran.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2014",
+      "clubAr": "درانسي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع درانسي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2015",
+      "clubAr": "شاتورو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع شاتورو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2016",
+      "clubAr": "شاتورو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شاتورو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2016",
+      "clubAr": "شاتورو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شاتورو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2017",
+      "clubAr": "أكاديمية واحتياط أولمبيك ليون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أكاديمية واحتياط أولمبيك ليون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "أولمبيك ليون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أولمبيك ليون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "لوهافر",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع لوهافر.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2022",
+      "clubAr": "ماينتس 05",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ماينتس 05.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2022",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jean-Philippe_Mateta"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كريستال بالاس في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/47c64c55/2026-2027/c9/Crystal-Palace-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كريستال بالاس",
+      "appearances": 4,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة كوفنتري سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

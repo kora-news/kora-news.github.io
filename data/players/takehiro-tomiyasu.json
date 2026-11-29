@@ -1,0 +1,139 @@
+{
+  "id": "takehiro-tomiyasu",
+  "nameAr": "تاكيهيرو تومياسو",
+  "nameEn": "Takehiro Tomiyasu",
+  "squadName": "Takehiro Tomiyasu",
+  "clubId": "crystal-palace",
+  "birthDate": "1998-11-05",
+  "nationalityAr": "ياباني",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكريستال بالاس وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع ياباني، من مواليد 1998. مرّ بعدها ببولونيا 1909 وآرسنال وأياكس أمستردام. يلعب لدى كريستال بالاس منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2011",
+      "clubAr": "Sanchiku Kickers",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Sanchiku Kickers.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009–2011",
+      "clubAr": "برشلونة",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع برشلونة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2014",
+      "clubAr": "أفيسبا فوكوكا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أفيسبا فوكوكا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2017",
+      "clubAr": "أفيسبا فوكوكا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أفيسبا فوكوكا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "سينت ترويدن",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سينت ترويدن.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2021",
+      "clubAr": "بولونيا 1909",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بولونيا 1909.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2025",
+      "clubAr": "آرسنال",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آرسنال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "أياكس أمستردام",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أياكس أمستردام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Takehiro_Tomiyasu"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كريستال بالاس في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/47c64c55/2026-2027/c9/Crystal-Palace-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كريستال بالاس",
+      "appearances": 4,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة كوفنتري سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

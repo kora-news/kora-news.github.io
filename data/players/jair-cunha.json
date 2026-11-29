@@ -1,0 +1,74 @@
+{
+  "id": "jair-cunha",
+  "nameAr": "جاير كونيا",
+  "nameEn": "Jair Cunha",
+  "squadName": "Jair Cunha",
+  "clubId": "nottingham-forest",
+  "birthDate": "2005-03-07",
+  "nationalityAr": "برازيلي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنوتنجهام فورست وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع برازيلي، من مواليد 2005. بدأ مسيرته في سانتوس. مرّ بعدها بسانتوس وبوتافوغو ونوتينغهام فورست. يلعب لدى نوتنجهام فورست منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2016–2024",
+      "clubAr": "سانتوس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سانتوس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "سانتوس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سانتوس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "بوتافوغو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بوتافوغو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "نوتينغهام فورست",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نوتينغهام فورست.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jair_Cunha"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

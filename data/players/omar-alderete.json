@@ -1,0 +1,148 @@
+{
+  "id": "omar-alderete",
+  "nameAr": "عمر الديريتي",
+  "nameEn": "Omar Alderete",
+  "squadName": "Omar Alderete",
+  "clubId": "sunderland",
+  "birthDate": "1996-12-26",
+  "nationalityAr": "باراغواي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـسندرلاند وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع باراغواي، من مواليد 1996. بدأ مسيرته في سيرو بورتينيو. مرّ بعدها ببازل وهرتا برلين وخيتافي. يلعب لدى سندرلاند منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "–2016",
+      "clubAr": "سيرو بورتينيو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سيرو بورتينيو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "سيرو بورتينيو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سيرو بورتينيو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "جيمناسيا لابلاتا",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع جيمناسيا لابلاتا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "هوراكان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هوراكان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "بازل",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بازل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2023",
+      "clubAr": "هرتا برلين",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هرتا برلين.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "فالنسيا",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فالنسيا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "خيتافي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع خيتافي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "خيتافي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع خيتافي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/29/Sunderland/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Omar_Alderete"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: سندرلاند في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/8ef52968/2026-2027/c9/Sunderland-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "سندرلاند",
+      "appearances": 4,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة أستون فيلا في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

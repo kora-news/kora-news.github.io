@@ -1,0 +1,157 @@
+{
+  "id": "promise-david",
+  "nameAr": "بروميس ديفيد",
+  "nameEn": "Promise David",
+  "squadName": "Promise David",
+  "clubId": "brighton",
+  "birthDate": "2001-07-03",
+  "nationalityAr": "كندي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم كندي، من مواليد 2001. بدأ مسيرته في تورنتو. مرّ بعدها بنوم كاليو وسانت خيلويزي. يلعب لدى برايتون منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2012–2016",
+      "clubAr": "تورنتو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع تورنتو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2019",
+      "clubAr": "فوغان أتزوري",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فوغان أتزوري.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "ترني",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ترني.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "تولسا روناكس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع تولسا روناكس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2021",
+      "clubAr": "ترني",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ترني.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "البلد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع البلد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "سيرينز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سيرينز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023",
+      "clubAr": "نوم كاليو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نوم كاليو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "نوم كاليو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نوم كاليو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "سانت خيلويزي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سانت خيلويزي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Promise_David"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برايتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d07537b9/2026-2027/c9/Brighton-and-Hove-Albion-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برايتون",
+      "appearances": 2,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-22",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة هال سيتي في 22 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

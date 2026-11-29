@@ -1,0 +1,121 @@
+{
+  "id": "antonio-silva",
+  "nameAr": "أنطونيو سيلفا",
+  "nameEn": "António Silva",
+  "squadName": "António Silva",
+  "clubId": "bournemouth",
+  "birthDate": "2003-10-30",
+  "nationalityAr": "برتغالي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبورنموث وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع برتغالي، من مواليد 2003. مرّ بعدها ببنفيكا بي وبنفيكا. يلعب لدى بورنموث منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2010–2012",
+      "clubAr": "Penalva do Castelo",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Penalva do Castelo.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2015",
+      "clubAr": "Repesenses",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Repesenses.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2016",
+      "clubAr": "Viseu United",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Viseu United.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2022",
+      "clubAr": "بنفيكا للشباب",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بنفيكا للشباب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "بنفيكا بي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بنفيكا بي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2026",
+      "clubAr": "بنفيكا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بنفيكا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "بورنموث",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بورنموث.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/127/Bournemouth/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Silva_(footballer)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: بورنموث في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/4ba7cbea/2026-2027/c9/Bournemouth-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "بورنموث",
+      "appearances": 11,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة Nottingham في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

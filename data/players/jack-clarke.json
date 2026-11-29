@@ -1,0 +1,148 @@
+{
+  "id": "jack-clarke",
+  "nameAr": "جاك كلارك",
+  "nameEn": "Jack Clarke",
+  "squadName": "Jack Clarke",
+  "clubId": "ipswich-town",
+  "birthDate": "2000-11-23",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيبسويتش تاون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم إنجليزي، من مواليد 2000. مرّ بعدها بليدز يونايتد وتوتنهام هوتسبير وسندرلاند. يلعب لدى إيبسويتش تاون منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "–2009",
+      "clubAr": "Heworth Rangers",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Heworth Rangers.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009–2018",
+      "clubAr": "أكاديمية ليدز يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2022",
+      "clubAr": "توتنهام هوتسبير",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع توتنهام هوتسبير.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020",
+      "clubAr": "كوينز بارك رينجرز",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كوينز بارك رينجرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021",
+      "clubAr": "ستوك سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ستوك سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "سندرلاند",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2024",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "إيبسويتش تاون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيبسويتش تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jack_Clarke_(footballer,_born_2000)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: إيبسويتش تاون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b74092de/2026-2027/c9/Ipswich-Town-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "إيبسويتش تاون",
+      "appearances": 10,
+      "goals": 2,
+      "assists": 1,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة Tottenham في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

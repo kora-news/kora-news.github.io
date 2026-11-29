@@ -1,0 +1,83 @@
+{
+  "id": "kaye-furo",
+  "nameAr": "كاي فورو",
+  "nameEn": "Kaye Furo",
+  "squadName": "Kaye Furo",
+  "clubId": "brentford",
+  "birthDate": "2007-02-06",
+  "nationalityAr": "بلجيكي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرينتفورد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم بلجيكي، من مواليد 2007. بدأ مسيرته في رويال أنتويرب. مرّ بعدها بكلوب إن إكس تي وكلوب بروج. يلعب لدى برينتفورد منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "–2022",
+      "clubAr": "رويال أنتويرب",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع رويال أنتويرب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2022",
+      "clubAr": "كلوب بروج",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كلوب بروج.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "كلوب إن إكس تي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كلوب إن إكس تي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "كلوب بروج",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كلوب بروج.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "برينتفورد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برينتفورد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/130/Brentford/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Kaye_Furo"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

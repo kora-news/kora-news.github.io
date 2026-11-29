@@ -1,0 +1,83 @@
+{
+  "id": "abdulkadir-omur",
+  "nameAr": "عبد القادر آمور",
+  "nameEn": "Abdülkadir Ömür",
+  "squadName": "Abdülkadir Ömür",
+  "clubId": "hull-city",
+  "birthDate": "1999-06-25",
+  "nationalityAr": "تركي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـهال سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط تركي، من مواليد 1999. بدأ مسيرته في طرابزون سبور. مرّ بعدها بطرابزون سبور. يلعب لدى هال سيتي منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2011–2016",
+      "clubAr": "طرابزون سبور",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع طرابزون سبور.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2024",
+      "clubAr": "طرابزون سبور",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع طرابزون سبور.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "هال سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "تشايكور ريزه سبور",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع تشايكور ريزه سبور.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "أنطاليا سبور",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع أنطاليا سبور.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/41/Hull-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Abd%C3%BClkadir_%C3%96m%C3%BCr"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

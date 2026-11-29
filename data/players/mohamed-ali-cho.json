@@ -1,0 +1,130 @@
+{
+  "id": "mohamed-ali-cho",
+  "nameAr": "محمد علي شو",
+  "nameEn": "Mohamed-Ali Cho",
+  "squadName": "Mohamed-Ali Cho",
+  "clubId": "hull-city",
+  "birthDate": "2004-01-19",
+  "nationalityAr": "فرنسي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـهال سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم فرنسي، من مواليد 2004. بدأ مسيرته في شانتيي. مرّ بعدها بأنجيه وريال سوسيداد ونيس. يلعب لدى هال سيتي منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2010–2011",
+      "clubAr": "شانتيي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع شانتيي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2015",
+      "clubAr": "أكاديمية باريس سان جيرمان",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية باريس سان جيرمان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2020",
+      "clubAr": "إيفرتون",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020",
+      "clubAr": "أنجيه",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أنجيه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "أنجيه",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أنجيه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2024",
+      "clubAr": "ريال سوسيداد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريال سوسيداد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2026",
+      "clubAr": "نيس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "هال سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/41/Hull-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Mohamed-Ali_Cho"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: هال سيتي في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/bd8769d1/2026-2027/c9/Hull-City-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "هال سيتي",
+      "appearances": 7,
+      "goals": 1,
+      "assists": 0,
+      "through": "2026-11-07",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 7 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

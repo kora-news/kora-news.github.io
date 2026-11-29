@@ -1,0 +1,184 @@
+{
+  "id": "ryan-giles",
+  "nameAr": "ريان جايلز",
+  "nameEn": "Ryan Giles",
+  "squadName": "Ryan Giles",
+  "clubId": "hull-city",
+  "birthDate": "2000-01-26",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـهال سيتي وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع إنجليزي، من مواليد 2000. بدأ مسيرته في وولفرهامبتون واندررز. مرّ بعدها بوولفرهامبتون واندررز ولوتون تاون. يلعب لدى هال سيتي منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2008–2018",
+      "clubAr": "وولفرهامبتون واندررز",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع وولفرهامبتون واندررز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2023",
+      "clubAr": "وولفرهامبتون واندررز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع وولفرهامبتون واندررز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018",
+      "clubAr": "تيلفورد يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع تيلفورد يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "شروزبري تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع شروزبري تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020",
+      "clubAr": "كوفنتري سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كوفنتري سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "كوفنتري سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كوفنتري سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021",
+      "clubAr": "روذرهام يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع روذرهام يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "كارديف سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كارديف سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "بلاكبيرن روفرز",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بلاكبيرن روفرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "ميدلزبره",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ميدلزبره.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "لوتون تاون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لوتون تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024",
+      "clubAr": "هال سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "هال سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "ميدلزبره",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ميدلزبره.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/41/Hull-City/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Ryan_Giles"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: هال سيتي في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/bd8769d1/2026-2027/c9/Hull-City-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "هال سيتي",
+      "appearances": 10,
+      "goals": 0,
+      "assists": 1,
+      "through": "2026-11-07",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 7 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

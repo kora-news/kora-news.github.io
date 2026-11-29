@@ -1,0 +1,148 @@
+{
+  "id": "jaouen-hadjam",
+  "nameAr": "جوين حجام",
+  "nameEn": "Jaouen Hadjam",
+  "squadName": "Jaouen Hadjam",
+  "clubId": "brighton",
+  "birthDate": "2003-03-26",
+  "nationalityAr": "جزائري",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع جزائري، من مواليد 2003. مرّ بعدها بنانت ويانغ بويز وبرايتون أند هوف ألبيون. يلعب لدى برايتون منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2009–2011",
+      "clubAr": "Champagne 95",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Champagne 95.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2014",
+      "clubAr": "Alfortville",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Alfortville.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2015",
+      "clubAr": "باريس سان جيرمان",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع باريس سان جيرمان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2018",
+      "clubAr": "كريتيل",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كريتيل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2020",
+      "clubAr": "باريس إف سي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع باريس إف سي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "باريس إف سي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع باريس إف سي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2023",
+      "clubAr": "باريس إف سي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع باريس إف سي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "نانت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نانت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2026",
+      "clubAr": "يانغ بويز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع يانغ بويز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "برايتون أند هوف ألبيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jaouen_Hadjam"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: برايتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d07537b9/2026-2027/c9/Brighton-and-Hove-Albion-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "برايتون",
+      "appearances": 3,
+      "goals": 1,
+      "assists": 0,
+      "through": "2026-11-22",
+      "checkedAt": "2026-11-29T11:31:39+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة هال سيتي في 22 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}

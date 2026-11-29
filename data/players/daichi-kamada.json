@@ -1,0 +1,139 @@
+{
+  "id": "daichi-kamada",
+  "nameAr": "دايتشي كامادا",
+  "nameEn": "Daichi Kamada",
+  "squadName": "Daichi Kamada",
+  "clubId": "crystal-palace",
+  "birthDate": "1996-08-05",
+  "nationalityAr": "ياباني",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:30:23+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـكريستال بالاس وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط ياباني، من مواليد 1996. مرّ بعدها بساغان توسو وآينتراخت فرانكفورت ولاتسيو. يلعب لدى كريستال بالاس منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "1999–2008",
+      "clubAr": "Kids FC",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Kids FC.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009–2011",
+      "clubAr": "غامبا أوساكا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع غامبا أوساكا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2014",
+      "clubAr": "Higashiyama High School",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع Higashiyama High School.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2017",
+      "clubAr": "ساغان توسو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ساغان توسو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015",
+      "clubAr": "منتخب الدوري الياباني تحت 22",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع منتخب الدوري الياباني تحت 22.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2023",
+      "clubAr": "آينتراخت فرانكفورت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آينتراخت فرانكفورت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "سينت ترويدن",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع سينت ترويدن.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "لاتسيو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لاتسيو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Daichi_Kamada"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: كريستال بالاس في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/47c64c55/2026-2027/c9/Crystal-Palace-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "كريستال بالاس",
+      "appearances": 11,
+      "goals": 1,
+      "assists": 3,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:31:26+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة كوفنتري سيتي في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:30:23+02:00"
+  }
+}
