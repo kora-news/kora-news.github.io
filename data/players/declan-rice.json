@@ -72,12 +72,12 @@
       "appearances": 11,
       "goals": 0,
       "assists": 5,
-      "through": "2026-11-21",
-      "checkedAt": "2026-11-23T14:34:00+02:00",
+      "through": "2026-11-29",
+      "checkedAt": "2026-11-29T22:29:32+02:00",
       "sourceIds": [
-        "stats"
+        "pl-stats"
       ],
-      "noteAr": "أرقام الدوري فقط من صفحة FBref الحالية، التي تشمل مشاركته أمام نيوكاسل يوم 21 نوفمبر. لا تشمل المنتخب أو الكؤوس."
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر سيتي في 29 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
     }
   ],
   "sources": [
@@ -110,6 +110,11 @@
       "id": "photo",
       "title": "FootyLogos: مصدر الصورة المختارة",
       "url": "https://www.footylogos.com/player-pngs/declan-rice"
+    },
+    {
+      "id": "pl-stats",
+      "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
+      "url": "https://www.premierleague.com/stats"
     }
   ],
   "photo": {

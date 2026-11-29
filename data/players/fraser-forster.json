@@ -153,9 +153,29 @@
       "id": "wiki",
       "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
       "url": "https://en.wikipedia.org/wiki/Fraser_Forster"
+    },
+    {
+      "id": "pl-stats",
+      "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
+      "url": "https://www.premierleague.com/stats"
     }
   ],
-  "stats": [],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "بورنموث",
+      "appearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-29",
+      "checkedAt": "2026-11-29T22:30:11+02:00",
+      "sourceIds": [
+        "pl-stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة فولهام في 29 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
   "photo": {
     "file": "fraser-forster-bournemouth-official-20261129.png",
     "status": "current-shirt-rights-unconfirmed",

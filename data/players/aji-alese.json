@@ -81,9 +81,29 @@
       "id": "wiki",
       "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
       "url": "https://en.wikipedia.org/wiki/Aji_Alese"
+    },
+    {
+      "id": "pl-stats",
+      "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
+      "url": "https://www.premierleague.com/stats"
     }
   ],
-  "stats": [],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "سندرلاند",
+      "appearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-29",
+      "checkedAt": "2026-11-29T22:30:11+02:00",
+      "sourceIds": [
+        "pl-stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة توتنهام في 29 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
   "photo": {
     "status": "awaiting-licensed-current-shirt-photo",
     "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",

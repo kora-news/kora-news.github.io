@@ -117,6 +117,11 @@
       "id": "portrait-license",
       "title": "ترخيص الصورة والتعديل: Creative Commons BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "pl-stats",
+      "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
+      "url": "https://www.premierleague.com/stats"
     }
   ],
   "stats": [
@@ -124,15 +129,15 @@
       "competitionAr": "الدوري الإنجليزي الممتاز",
       "season": "2026/27",
       "clubAr": "مانشستر سيتي",
-      "appearances": 11,
-      "goals": 9,
+      "appearances": 12,
+      "goals": 10,
       "assists": 0,
-      "through": "2026-11-21",
-      "checkedAt": "2026-11-23T14:58:00+02:00",
+      "through": "2026-11-29",
+      "checkedAt": "2026-11-29T22:29:32+02:00",
       "sourceIds": [
-        "stats"
+        "pl-stats"
       ],
-      "noteAr": "أرقام الدوري فقط حتى مباراة فولهام يوم 21 نوفمبر. لا تشمل الكؤوس أو المنتخب."
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 29 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
     }
   ],
   "photo": {

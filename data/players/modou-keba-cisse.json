@@ -81,9 +81,29 @@
       "id": "wiki",
       "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
       "url": "https://en.wikipedia.org/wiki/Modou_K%C3%A9ba_Ciss%C3%A9"
+    },
+    {
+      "id": "pl-stats",
+      "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
+      "url": "https://www.premierleague.com/stats"
     }
   ],
-  "stats": [],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "أستون فيلا",
+      "appearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-28",
+      "checkedAt": "2026-11-29T22:30:11+02:00",
+      "sourceIds": [
+        "pl-stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة إيبسويتش تاون في 28 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
   "photo": {
     "file": "modou-keba-cisse-aston-villa-official-20261129.png",
     "status": "current-shirt-rights-unconfirmed",
