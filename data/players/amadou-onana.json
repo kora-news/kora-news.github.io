@@ -132,8 +132,16 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-11-29T11:20:57+02:00"
+    "file": "amadou-onana-aston-villa-official-20261129.png",
+    "status": "current-shirt-rights-unconfirmed",
+    "currentClubId": "aston-villa",
+    "rightsStatus": "reuse-permission-unconfirmed",
+    "sourceUrl": "https://www.avfc.co.uk/teams/mens/amadouonana",
+    "sourceAssetUrl": "https://images.gc.avfcservices.co.uk/fit-in/1280x1280/951feee0-a83f-11f1-a482-299a8447c5c1.png",
+    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
+    "sourceEdition": "2026/27 owning-club portrait",
+    "sourceEditionNote": "Catalog edition, not verified photography date.",
+    "modifications": "None; official file used as published.",
+    "checkedAt": "2026-11-29T22:40:29+02:00"
   }
 }

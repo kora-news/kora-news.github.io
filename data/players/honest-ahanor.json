@@ -101,8 +101,16 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-11-29T11:30:23+02:00"
+    "file": "honest-ahanor-crystal-palace-official-20261129.png",
+    "status": "current-shirt-rights-unconfirmed",
+    "currentClubId": "crystal-palace",
+    "rightsStatus": "reuse-permission-unconfirmed",
+    "sourceUrl": "https://www.cpfc.co.uk/teams/first-team/",
+    "sourceAssetUrl": "https://media-cdn.cortextech.io/6tC8rLfgRb1/1BSdBWIjCjnOJn/02d00d12-f73d-4d0e-b7c2-3509b5132a92.png",
+    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
+    "sourceEdition": "2026/27 owning-club portrait",
+    "sourceEditionNote": "Catalog edition, not verified photography date.",
+    "modifications": "None; official file used as published.",
+    "checkedAt": "2026-11-29T22:39:18+02:00"
   }
 }
