@@ -1,6 +1,6 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
-  "targetCount": 805,
+  "targetCount": 804,
   "profileCount": 803,
   "players": [
     {
@@ -5625,17 +5625,6 @@
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
-      "clubId": "ipswich-town",
-      "nameEn": "Jorja Fox",
-      "number": null,
-      "positionAr": "مدافع",
-      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
-    },
-    {
       "clubId": "juventus",
       "nameEn": "Kamil Grabara",
       "number": 1,
@@ -8152,7 +8141,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "kevin-danso",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8163,7 +8152,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "dan-ballard",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8185,7 +8174,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "chemsdine-talbi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8196,7 +8185,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "alan-browne",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8207,7 +8196,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "brian-brobbey",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8218,7 +8207,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "nilson-angulo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8229,7 +8218,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "chris-rigg",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8240,7 +8229,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "thomas-meunier",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8251,7 +8240,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "luke-o-nien",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8262,7 +8251,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "romaine-mundle",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8273,7 +8262,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "omar-alderete",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8284,7 +8273,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "reinildo-mandava",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8295,7 +8284,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "wilson-isidor",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8306,7 +8295,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "habib-diarra",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8317,7 +8306,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "nordi-mukiele",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8328,7 +8317,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "simon-moore",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8339,7 +8328,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "robin-roefs",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8350,7 +8339,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "noah-sadiki",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8361,7 +8350,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "enzo-le-fee",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8372,7 +8361,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jules-ahoka",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8383,7 +8372,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "melker-ellborg",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8394,7 +8383,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "trai-hume",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8405,7 +8394,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "granit-xhaka",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8416,7 +8405,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jocelin-ta-bi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8427,7 +8416,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "malick-fofana",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
@@ -8515,7 +8504,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "tymur-tutierov",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "sunderland",
