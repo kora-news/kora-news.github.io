@@ -1,0 +1,119 @@
+{
+  "id": "amadou-onana",
+  "nameAr": "أمادو أونانا",
+  "nameEn": "Amadou Onana",
+  "squadName": "Amadou Onana",
+  "clubId": "aston-villa",
+  "birthDate": "2001-08-16",
+  "nationalityAr": "بلجيكي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط بلجيكي، من مواليد 2001. بدأ مسيرته في رويال أندرلخت. مرّ بعدها بهامبورغ وليل وإيفرتون. يلعب لدى أستون فيلا منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "رويال أندرلخت",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع رويال أندرلخت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "رويال وايت ستار بروكسل",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع رويال وايت ستار بروكسل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "–2017",
+      "clubAr": "زولته فاريجيم",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع زولته فاريجيم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2020",
+      "clubAr": "هوفنهايم",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع هوفنهايم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "هوفنهايم ب",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هوفنهايم ب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "هامبورغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هامبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "ليل",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2024",
+      "clubAr": "إيفرتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "أستون فيلا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Amadou_Onana"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "jayden-bogle",
+  "nameAr": "جايدن بوغل",
+  "nameEn": "Jayden Bogle",
+  "squadName": "Jayden Bogle",
+  "clubId": "leeds-united",
+  "birthDate": "2000-07-27",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع إنجليزي، من مواليد 2000. بدأ مسيرته في ريدنغ. مرّ بعدها بديربي كاونتي وشيفيلد يونايتد. يلعب لدى ليدز يونايتد منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "ريدنغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريدنغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "–2016",
+      "clubAr": "سويندون تاون",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سويندون تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "ديربي كاونتي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ديربي كاونتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2020",
+      "clubAr": "ديربي كاونتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ديربي كاونتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2024",
+      "clubAr": "شيفيلد يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شيفيلد يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jayden_Bogle"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

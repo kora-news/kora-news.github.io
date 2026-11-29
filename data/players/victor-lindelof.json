@@ -1,0 +1,119 @@
+{
+  "id": "victor-lindelof",
+  "nameAr": "فكتور ليندلوف",
+  "nameEn": "Victor Lindelöf",
+  "squadName": "Victor Lindelöf",
+  "clubId": "aston-villa",
+  "birthDate": "1994-07-17",
+  "nationalityAr": "سويدي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع سويدي، من مواليد 1994. بدأ مسيرته في آي كيه فرانكه. مرّ بعدها ببنفيكا بي وبنفيكا ومانشستر يونايتد. يلعب لدى أستون فيلا منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "آي كيه فرانكه",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع آي كيه فرانكه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "فيستيروس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فيستيروس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2007–2009",
+      "clubAr": "فيستيروس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فيستيروس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2013",
+      "clubAr": "بنفيكا للشباب",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بنفيكا للشباب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009–2012",
+      "clubAr": "فيستيروس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فيستيروس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2015",
+      "clubAr": "بنفيكا بي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بنفيكا بي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2017",
+      "clubAr": "بنفيكا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بنفيكا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2025",
+      "clubAr": "مانشستر يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع مانشستر يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "أستون فيلا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Victor_Lindel%C3%B6f"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

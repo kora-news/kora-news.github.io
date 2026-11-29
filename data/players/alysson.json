@@ -1,0 +1,65 @@
+{
+  "id": "alysson",
+  "nameAr": "أليسون",
+  "nameEn": "Alysson",
+  "squadName": "Alysson",
+  "clubId": "aston-villa",
+  "birthDate": "2006-05-05",
+  "nationalityAr": "برازيلي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم برازيلي، من مواليد 2006. بدأ مسيرته في غريميو. مرّ بعدها بغريميو. يلعب لدى أستون فيلا منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2018–2025",
+      "clubAr": "غريميو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع غريميو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2026",
+      "clubAr": "غريميو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع غريميو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "أستون فيلا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Alysson_(footballer,_born_2006)"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

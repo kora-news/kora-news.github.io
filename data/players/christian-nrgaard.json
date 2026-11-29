@@ -1,0 +1,103 @@
+{
+  "id": "christian-nrgaard",
+  "nameAr": "كريستيان نورغارد",
+  "nameEn": "Christian Nørgaard",
+  "squadName": "Christian Nørgaard",
+  "clubId": "everton",
+  "birthDate": "1994-03-10",
+  "nationalityAr": "دنماركي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيفرتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط دنماركي، من مواليد 1994. بدأ مسيرته في هايمدال. مرّ بعدها بلينغبي وهامبورغ 2. يلعب لدى إيفرتون منذ 2012.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "هايمدال",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع هايمدال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "–2008",
+      "clubAr": "إسبرغيردي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع إسبرغيردي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2008–2011",
+      "clubAr": "لينغبي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع لينغبي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2012",
+      "clubAr": "لينغبي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لينغبي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2013",
+      "clubAr": "هامبورغ 2",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هامبورغ 2.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/7/Everton/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Christian_N%C3%B8rgaard"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: إيفرتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d3fd31cc/2026-2027/c9/Everton-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "إيفرتون",
+      "appearances": 2,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-23",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة برنتفورد في 23 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

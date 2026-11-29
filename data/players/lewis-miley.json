@@ -1,0 +1,76 @@
+{
+  "id": "lewis-miley",
+  "nameAr": "لويس مايلي",
+  "nameEn": "Lewis Miley",
+  "squadName": "Lewis Miley",
+  "clubId": "newcastle-united",
+  "birthDate": "2006-05-01",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط إنجليزي، من مواليد 2006. بدأ مسيرته في نيوكاسل يونايتد تحت 23 سنة والأكاديمية. يلعب لدى نيوكاسل يونايتد منذ 2023.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2013–2023",
+      "clubAr": "نيوكاسل يونايتد تحت 23 سنة والأكاديمية",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع نيوكاسل يونايتد تحت 23 سنة والأكاديمية.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2023",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Lewis_Miley"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: نيوكاسل يونايتد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b2b47a98/2026-2027/c9/Newcastle-United-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "نيوكاسل يونايتد",
+      "appearances": 9,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

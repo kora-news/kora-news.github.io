@@ -1,0 +1,112 @@
+{
+  "id": "harvey-barnes",
+  "nameAr": "هارفي بارنيس",
+  "nameEn": "Harvey Barnes",
+  "squadName": "Harvey Barnes",
+  "clubId": "newcastle-united",
+  "birthDate": "1997-12-09",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط إنجليزي، من مواليد 1997. بدأ مسيرته في ليستر سيتي. مرّ بعدها بليستر سيتي. يلعب لدى نيوكاسل يونايتد منذ 2023.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2007–2016",
+      "clubAr": "ليستر سيتي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليستر سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2023",
+      "clubAr": "ليستر سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليستر سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017",
+      "clubAr": "ميلتون كينز دونز",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ميلتون كينز دونز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "بارنسلي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بارنسلي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "وست بروميتش ألبيون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع وست بروميتش ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2023",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Harvey_Barnes"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: نيوكاسل يونايتد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b2b47a98/2026-2027/c9/Newcastle-United-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "نيوكاسل يونايتد",
+      "appearances": 11,
+      "goals": 3,
+      "assists": 2,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

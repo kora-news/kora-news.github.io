@@ -1,0 +1,37 @@
+{
+  "id": "odysseas-vlachodimos",
+  "nameAr": "أوديسياس فلاكوديموس",
+  "nameEn": "Odysseas Vlachodimos",
+  "squadName": "Odysseas Vlachodimos",
+  "clubId": "newcastle-united",
+  "birthDate": "1994-04-26",
+  "nationalityAr": "ألماني",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "حارس مرمى ألماني، من مواليد 1994. ضمن الفريق الأول الحالي لدى نيوكاسل يونايتد.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Odysseas_Vlachodimos"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

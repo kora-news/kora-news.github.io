@@ -1,0 +1,74 @@
+{
+  "id": "james-justin",
+  "nameAr": "جيمس جستين",
+  "nameEn": "James Justin",
+  "squadName": "James Justin",
+  "clubId": "leeds-united",
+  "birthDate": "1998-02-23",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع إنجليزي، من مواليد 1998. بدأ مسيرته في لوتون تاون. مرّ بعدها بلوتون تاون وليستر سيتي. يلعب لدى ليدز يونايتد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2015",
+      "clubAr": "لوتون تاون",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع لوتون تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2019",
+      "clubAr": "لوتون تاون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لوتون تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2025",
+      "clubAr": "ليستر سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليستر سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/James_Justin"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

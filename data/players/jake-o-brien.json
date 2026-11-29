@@ -1,0 +1,148 @@
+{
+  "id": "jake-o-brien",
+  "nameAr": "جيك أوبراين",
+  "nameEn": "Jake O'Brien",
+  "squadName": "Jake O'Brien",
+  "clubId": "everton",
+  "birthDate": "2001-05-15",
+  "nationalityAr": "أيرلندي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيفرتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع أيرلندي، من مواليد 2001. بدأ مسيرته في يوغال يونايتد. مرّ بعدها بكورك سيتي وكريستال بالاس وأولمبيك ليون. يلعب لدى إيفرتون منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2010–2013",
+      "clubAr": "يوغال يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع يوغال يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2018",
+      "clubAr": "ليكوود أثلتيك",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليكوود أثلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "كورك سيتي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كورك سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2021",
+      "clubAr": "كورك سيتي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كورك سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2023",
+      "clubAr": "كريستال بالاس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كريستال بالاس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "سويندون تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع سويندون تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "راسينغ وايت ديرنغ مولنبيك 47",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع راسينغ وايت ديرنغ مولنبيك 47.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "أولمبيك ليون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أولمبيك ليون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "إيفرتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/7/Everton/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jake_O'Brien_(footballer)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: إيفرتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d3fd31cc/2026-2027/c9/Everton-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "إيفرتون",
+      "appearances": 7,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-23",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة برنتفورد في 23 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

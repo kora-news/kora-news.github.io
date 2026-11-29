@@ -1,0 +1,130 @@
+{
+  "id": "malick-thiaw",
+  "nameAr": "مالك ثياو",
+  "nameEn": "Malick Thiaw",
+  "squadName": "Malick Thiaw",
+  "clubId": "newcastle-united",
+  "birthDate": "2001-08-08",
+  "nationalityAr": "ألماني",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع ألماني، من مواليد 2001. بدأ مسيرته في كالكوم فيتلار. مرّ بعدها بشالكه 04 وإيه سي ميلان. يلعب لدى نيوكاسل يونايتد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2006–2009",
+      "clubAr": "كالكوم فيتلار",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كالكوم فيتلار.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009–2010",
+      "clubAr": "فورتونا دوسلدورف",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فورتونا دوسلدورف.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2010–2011",
+      "clubAr": "باير 04 ليفركوزن",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع باير 04 ليفركوزن.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2015",
+      "clubAr": "بوروسيا مونشنغلادباخ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بوروسيا مونشنغلادباخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2020",
+      "clubAr": "شالكه 04",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع شالكه 04.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "شالكه 04",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شالكه 04.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "إيه سي ميلان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيه سي ميلان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Malick_Thiaw"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: نيوكاسل يونايتد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b2b47a98/2026-2027/c9/Newcastle-United-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "نيوكاسل يونايتد",
+      "appearances": 10,
+      "goals": 1,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

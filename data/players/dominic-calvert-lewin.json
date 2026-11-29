@@ -1,0 +1,92 @@
+{
+  "id": "dominic-calvert-lewin",
+  "nameAr": "دومينيك كالفيرت ليوين",
+  "nameEn": "Dominic Calvert-Lewin",
+  "squadName": "Dominic Calvert-Lewin",
+  "clubId": "leeds-united",
+  "birthDate": "1997-03-16",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم إنجليزي، من مواليد 1997. بدأ مسيرته في أكاديمية شيفيلد يونايتد. مرّ بعدها بشيفيلد يونايتد وإيفرتون. يلعب لدى ليدز يونايتد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2014",
+      "clubAr": "أكاديمية شيفيلد يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية شيفيلد يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2016",
+      "clubAr": "شيفيلد يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شيفيلد يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2015",
+      "clubAr": "ستاليبريدج سيلتيك",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ستاليبريدج سيلتيك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2016",
+      "clubAr": "نورثامبتون تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع نورثامبتون تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2025",
+      "clubAr": "إيفرتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Dominic_Calvert-Lewin"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

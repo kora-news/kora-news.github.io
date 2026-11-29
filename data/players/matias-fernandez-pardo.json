@@ -1,0 +1,130 @@
+{
+  "id": "matias-fernandez-pardo",
+  "nameAr": "ماتياس فرنانديز باردو",
+  "nameEn": "Matias Fernandez-Pardo",
+  "squadName": "Matias Fernandez-Pardo",
+  "clubId": "newcastle-united",
+  "birthDate": "2005-02-03",
+  "nationalityAr": "بلجيكي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم بلجيكي، من مواليد 2005. بدأ مسيرته في آر إس سي إيه فيوتشرز. مرّ بعدها بخنت وليل. يلعب لدى نيوكاسل يونايتد منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2011-2013",
+      "clubAr": "آر إس سي إيه فيوتشرز",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع آر إس سي إيه فيوتشرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013-2014",
+      "clubAr": "كيه في ميخيلين",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع كيه في ميخيلين.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2020",
+      "clubAr": "ليل",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ليل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "خنت",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع خنت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2024",
+      "clubAr": "خنت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع خنت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "خنت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع خنت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2026",
+      "clubAr": "ليل",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Matias_Fernandez-Pardo"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: نيوكاسل يونايتد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b2b47a98/2026-2027/c9/Newcastle-United-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "نيوكاسل يونايتد",
+      "appearances": 6,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

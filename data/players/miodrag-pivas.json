@@ -1,0 +1,121 @@
+{
+  "id": "miodrag-pivas",
+  "nameAr": "ميودراغ بيفاش",
+  "nameEn": "Miodrag Pivas",
+  "squadName": "Miodrag Pivas",
+  "clubId": "newcastle-united",
+  "birthDate": "2005-05-17",
+  "nationalityAr": "صربي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع صربي، من مواليد 2005. بدأ مسيرته في سيزنهايم. مرّ بعدها بغرودغ الثاني وغروديغ وجيدينستفو. يلعب لدى نيوكاسل يونايتد منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "سيزنهايم",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سيزنهايم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "غروديغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع غروديغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021",
+      "clubAr": "غرودغ الثاني",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع غرودغ الثاني.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2023",
+      "clubAr": "غروديغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع غروديغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "جيدينستفو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع جيدينستفو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "فلم 2 تيلبورخ",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فلم 2 تيلبورخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Miodrag_Piva%C5%A1"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: نيوكاسل يونايتد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b2b47a98/2026-2027/c9/Newcastle-United-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "نيوكاسل يونايتد",
+      "appearances": 0,
+      "goals": null,
+      "assists": null,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

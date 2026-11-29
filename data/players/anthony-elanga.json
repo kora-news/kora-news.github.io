@@ -1,0 +1,121 @@
+{
+  "id": "anthony-elanga",
+  "nameAr": "أنثوني إيلانغا",
+  "nameEn": "Anthony Elanga",
+  "squadName": "Anthony Elanga",
+  "clubId": "newcastle-united",
+  "birthDate": "2002-04-27",
+  "nationalityAr": "سويدي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم سويدي، من مواليد 2002. بدأ مسيرته في إلفسبورغ. مرّ بعدها بمانشستر يونايتد ونوتينغهام فورست. يلعب لدى نيوكاسل يونايتد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2008–2013",
+      "clubAr": "إلفسبورغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع إلفسبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014",
+      "clubAr": "مالمو",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع مالمو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2015",
+      "clubAr": "هاترسلي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع هاترسلي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2021",
+      "clubAr": "أكاديمية مانشستر يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية مانشستر يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2023",
+      "clubAr": "مانشستر يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع مانشستر يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "نوتينغهام فورست",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نوتينغهام فورست.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Elanga"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: نيوكاسل يونايتد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b2b47a98/2026-2027/c9/Newcastle-United-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "نيوكاسل يونايتد",
+      "appearances": 7,
+      "goals": 2,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

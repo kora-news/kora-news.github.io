@@ -1,0 +1,101 @@
+{
+  "id": "leon-goretzka",
+  "nameAr": "ليون غوريتسكا",
+  "nameEn": "Leon Goretzka",
+  "squadName": "Leon Goretzka",
+  "clubId": "aston-villa",
+  "birthDate": "1995-02-06",
+  "nationalityAr": "ألماني",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط ألماني، من مواليد 1995. بدأ مسيرته في فيرنر 06 بوخوم. مرّ بعدها بشالكه 04 وشالكه 04 ب وبايرن ميونخ. يلعب لدى أستون فيلا منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "1999–2001",
+      "clubAr": "فيرنر 06 بوخوم",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فيرنر 06 بوخوم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2001–2012",
+      "clubAr": "بوخوم",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بوخوم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2013",
+      "clubAr": "بوخوم",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بوخوم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2018",
+      "clubAr": "شالكه 04",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شالكه 04.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015",
+      "clubAr": "شالكه 04 ب",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع شالكه 04 ب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2026",
+      "clubAr": "بايرن ميونخ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بايرن ميونخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "أستون فيلا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Leon_Goretzka"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

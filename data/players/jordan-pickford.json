@@ -1,0 +1,139 @@
+{
+  "id": "jordan-pickford",
+  "nameAr": "جوردان بيكفورد",
+  "nameEn": "Jordan Pickford",
+  "squadName": "Jordan Pickford",
+  "clubId": "everton",
+  "birthDate": "1994-03-07",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيفرتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "حارس مرمى إنجليزي، من مواليد 1994. بدأ مسيرته في أكاديمية سندرلاند. مرّ بعدها بسندرلاند. يلعب لدى إيفرتون منذ 2017.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2002–2011",
+      "clubAr": "أكاديمية سندرلاند",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2017",
+      "clubAr": "سندرلاند",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سندرلاند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012",
+      "clubAr": "دارلينغتون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع دارلينغتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013",
+      "clubAr": "الفرتون تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع الفرتون تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013",
+      "clubAr": "بيرتن ألبيون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بيرتن ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014",
+      "clubAr": "كارلايل يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كارلايل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2015",
+      "clubAr": "برادفورد سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع برادفورد سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2016",
+      "clubAr": "بريستون نورث إيند",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بريستون نورث إيند.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2017",
+      "clubAr": "إيفرتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/7/Everton/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jordan_Pickford"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: إيفرتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d3fd31cc/2026-2027/c9/Everton-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "إيفرتون",
+      "appearances": 11,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-23",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة برنتفورد في 23 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "brian-madjo",
+  "nameAr": "برايان مادجو",
+  "nameEn": "Brian Madjo",
+  "squadName": "Brian Madjo",
+  "clubId": "aston-villa",
+  "birthDate": "2009-01-12",
+  "nationalityAr": "لوكسمبورغي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم لوكسمبورغي، من مواليد 2009. بدأ مسيرته في ماريسكا ميرش. مرّ بعدها بمتز. يلعب لدى أستون فيلا منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "ماريسكا ميرش",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ماريسكا ميرش.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2023",
+      "clubAr": "راسينغ يونيون لوكسمبورغ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع راسينغ يونيون لوكسمبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "متز",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع متز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "متز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع متز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "متز",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع متز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "أستون فيلا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Brian_Madjo"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

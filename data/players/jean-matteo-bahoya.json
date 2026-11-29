@@ -1,0 +1,101 @@
+{
+  "id": "jean-matteo-bahoya",
+  "nameAr": "جان ماتيو باهويا",
+  "nameEn": "Jean-Mattéo Bahoya",
+  "squadName": "Jean-Mattéo Bahoya",
+  "clubId": "leeds-united",
+  "birthDate": "2005-05-07",
+  "nationalityAr": "فرنسي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم فرنسي، من مواليد 2005. بدأ مسيرته في تريلازي. مرّ بعدها بأنجيه وآينتراخت فرانكفورت. يلعب لدى ليدز يونايتد منذ 2024.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2011–2012",
+      "clubAr": "تريلازي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع تريلازي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2014",
+      "clubAr": "إي إس أندار برين",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع إي إس أندار برين.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2022",
+      "clubAr": "أنجيه",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أنجيه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "أنجيه",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أنجيه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "أنجيه",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أنجيه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2024",
+      "clubAr": "آينتراخت فرانكفورت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آينتراخت فرانكفورت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Jean-Matt%C3%A9o_Bahoya"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "anton-stach",
+  "nameAr": "أنطون ستاخ",
+  "nameEn": "Anton Stach",
+  "squadName": "Anton Stach",
+  "clubId": "leeds-united",
+  "birthDate": "1998-11-15",
+  "nationalityAr": "ألماني",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط ألماني، من مواليد 1998. بدأ مسيرته في بوخهولتسر. مرّ بعدها بغرويتر فورت وماينتس 05 وهوفنهايم. يلعب لدى ليدز يونايتد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2011",
+      "clubAr": "بوخهولتسر",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بوخهولتسر.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2015",
+      "clubAr": "فيردر بريمن",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فيردر بريمن.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2016",
+      "clubAr": "نوردفيست",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع نوردفيست.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2017",
+      "clubAr": "أوسنابروك",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أوسنابروك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017",
+      "clubAr": "أوسنابروك",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أوسنابروك.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "يدلوه",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع يدلوه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2020",
+      "clubAr": "فولفسبورغ الثاني",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فولفسبورغ الثاني.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "غرويتر فورت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع غرويتر فورت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2023",
+      "clubAr": "ماينتس 05",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ماينتس 05.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "هوفنهايم",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هوفنهايم.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Anton_Stach"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "thierno-barry",
+  "nameAr": "ثيرنو باري",
+  "nameEn": "Thierno Barry",
+  "squadName": "Thierno Barry",
+  "clubId": "everton",
+  "birthDate": "2002-10-21",
+  "nationalityAr": "فرنسي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيفرتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم فرنسي، من مواليد 2002. بدأ مسيرته في مونشا ليون. مرّ بعدها بفاسلاند بيفيرين وبازل وفياريال. يلعب لدى إيفرتون منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2012–2016",
+      "clubAr": "مونشا ليون",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع مونشا ليون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2019",
+      "clubAr": "سانت بريست",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سانت بريست.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2021",
+      "clubAr": "تولون",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع تولون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "سوشو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سوشو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "فاسلاند بيفيرين",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فاسلاند بيفيرين.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "بازل",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بازل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "فياريال",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فياريال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "إيفرتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/7/Everton/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Thierno_Barry_(footballer,_born_2002)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: إيفرتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d3fd31cc/2026-2027/c9/Everton-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "إيفرتون",
+      "appearances": 11,
+      "goals": 6,
+      "assists": 1,
+      "through": "2026-11-23",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة برنتفورد في 23 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

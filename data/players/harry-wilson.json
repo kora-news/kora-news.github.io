@@ -1,0 +1,128 @@
+{
+  "id": "harry-wilson",
+  "nameAr": "هاري ويلسون",
+  "nameEn": "Harry Wilson",
+  "squadName": "Harry Wilson",
+  "clubId": "leeds-united",
+  "birthDate": "1997-03-22",
+  "nationalityAr": "ويلزي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم ويلزي، من مواليد 1997. بدأ مسيرته في أكاديمية ليفربول. مرّ بعدها بليفربول وفولهام. يلعب لدى ليدز يونايتد منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2014",
+      "clubAr": "أكاديمية ليفربول",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية ليفربول.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2022",
+      "clubAr": "ليفربول",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليفربول.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015",
+      "clubAr": "كرو ألكسندرا",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كرو ألكسندرا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018",
+      "clubAr": "هال سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع هال سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "ديربي كاونتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ديربي كاونتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "بورنموث",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بورنموث.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "كارديف سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع كارديف سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "فولهام",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فولهام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2026",
+      "clubAr": "فولهام",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فولهام.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Harry_Wilson_(footballer,_born_1997)"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

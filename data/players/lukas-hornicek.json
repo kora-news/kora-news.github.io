@@ -1,0 +1,121 @@
+{
+  "id": "lukas-hornicek",
+  "nameAr": "لوكاش هورنيتشيك",
+  "nameEn": "Lukás Hornícek",
+  "squadName": "Lukás Hornícek",
+  "clubId": "newcastle-united",
+  "birthDate": "2002-07-13",
+  "nationalityAr": "تشيكي",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "حارس مرمى تشيكي، من مواليد 2002. بدأ مسيرته في سوكول دوبرجيكوف. مرّ بعدها ببراغا بي وسبورتينغ براغا. يلعب لدى نيوكاسل يونايتد منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2008–2009",
+      "clubAr": "سوكول دوبرجيكوف",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سوكول دوبرجيكوف.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009–2020",
+      "clubAr": "باردوبيتسه",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع باردوبيتسه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "سبورتينغ براغا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سبورتينغ براغا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "سبورتينغ براغا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سبورتينغ براغا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2026",
+      "clubAr": "براغا بي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع براغا بي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2026",
+      "clubAr": "سبورتينغ براغا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع سبورتينغ براغا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Luk%C3%A1%C5%A1_Horn%C3%AD%C4%8Dek"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: نيوكاسل يونايتد في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/b2b47a98/2026-2027/c9/Newcastle-United-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "نيوكاسل يونايتد",
+      "appearances": 11,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-21",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة آرسنال في 21 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "matty-cash",
+  "nameAr": "ماتي كاش",
+  "nameEn": "Matty Cash",
+  "squadName": "Matty Cash",
+  "clubId": "aston-villa",
+  "birthDate": "1997-08-07",
+  "nationalityAr": "بولندي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع بولندي، من مواليد 1997. بدأ مسيرته في وايكام واندررز. مرّ بعدها بنوتينغهام فورست. يلعب لدى أستون فيلا منذ 2020.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2010–2012",
+      "clubAr": "وايكام واندررز",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع وايكام واندررز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2014",
+      "clubAr": "أكاديمية إف إيه بي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية إف إيه بي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2016",
+      "clubAr": "نوتينغهام فورست",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع نوتينغهام فورست.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2020",
+      "clubAr": "نوتينغهام فورست",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نوتينغهام فورست.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016",
+      "clubAr": "داغنهام وريدبريدج",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع داغنهام وريدبريدج.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2020",
+      "clubAr": "أستون فيلا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Matty_Cash"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

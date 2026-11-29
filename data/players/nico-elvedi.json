@@ -1,0 +1,92 @@
+{
+  "id": "nico-elvedi",
+  "nameAr": "نيكو إلفيدي",
+  "nameEn": "Nico Elvedi",
+  "squadName": "Nico Elvedi",
+  "clubId": "leeds-united",
+  "birthDate": "1996-09-30",
+  "nationalityAr": "سويسري",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع سويسري، من مواليد 1996. بدأ مسيرته في غرايفنزي. مرّ بعدها بزيورخ وبوروسيا مونشنغلادباخ. يلعب لدى ليدز يونايتد منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2006",
+      "clubAr": "غرايفنزي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع غرايفنزي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2006–2013",
+      "clubAr": "زيورخ",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع زيورخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2015",
+      "clubAr": "زيورخ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع زيورخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2015",
+      "clubAr": "زيورخ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع زيورخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2026",
+      "clubAr": "بوروسيا مونشنغلادباخ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بوروسيا مونشنغلادباخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Nico_Elvedi"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

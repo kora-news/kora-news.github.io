@@ -1,0 +1,101 @@
+{
+  "id": "noah-okafor",
+  "nameAr": "نواه أوكافور",
+  "nameEn": "Noah Okafor",
+  "squadName": "Noah Okafor",
+  "clubId": "leeds-united",
+  "birthDate": "2000-05-24",
+  "nationalityAr": "سويسري",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم سويسري، من مواليد 2000. بدأ مسيرته في أريسدورف. مرّ بعدها ببازل وريد بل سالزبورغ وإيه سي ميلان. يلعب لدى ليدز يونايتد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2008–2009",
+      "clubAr": "أريسدورف",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أريسدورف.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2009–2018",
+      "clubAr": "بازل",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بازل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2020",
+      "clubAr": "بازل",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بازل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2023",
+      "clubAr": "ريد بل سالزبورغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريد بل سالزبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "إيه سي ميلان",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيه سي ميلان.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "نابولي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع نابولي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Noah_Okafor"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

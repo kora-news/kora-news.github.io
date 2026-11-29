@@ -1,0 +1,83 @@
+{
+  "id": "gabriel-gudmundsson",
+  "nameAr": "غابريال غودمونسون",
+  "nameEn": "Gabriel Gudmundsson",
+  "squadName": "Gabriel Gudmundsson",
+  "clubId": "leeds-united",
+  "birthDate": "1999-04-29",
+  "nationalityAr": "سويدي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع سويدي، من مواليد 1999. بدأ مسيرته في هالمستاد. مرّ بعدها بهالمستاد وغرونينغن وليل. يلعب لدى ليدز يونايتد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "هالمستاد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع هالمستاد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2019",
+      "clubAr": "هالمستاد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع هالمستاد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2021",
+      "clubAr": "غرونينغن",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع غرونينغن.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2025",
+      "clubAr": "ليل",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Gabriel_Gudmundsson"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

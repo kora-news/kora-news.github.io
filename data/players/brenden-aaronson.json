@@ -1,0 +1,101 @@
+{
+  "id": "brenden-aaronson",
+  "nameAr": "برندن آرونسون",
+  "nameEn": "Brenden Aaronson",
+  "squadName": "Brenden Aaronson",
+  "clubId": "leeds-united",
+  "birthDate": "2000-10-22",
+  "nationalityAr": "أمريكي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـليدز يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط أمريكي، من مواليد 2000. بدأ مسيرته في مدرسة شوني الثانوية. مرّ بعدها ببثلهام ستييل وفيلادلفيا يونيون وريد بل سالزبورغ. يلعب لدى ليدز يونايتد منذ 2022.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2015–2016",
+      "clubAr": "مدرسة شوني الثانوية",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع مدرسة شوني الثانوية.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "فيلادلفيا يونيون",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع فيلادلفيا يونيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "بثلهام ستييل",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بثلهام ستييل.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2020",
+      "clubAr": "فيلادلفيا يونيون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فيلادلفيا يونيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "ريد بل سالزبورغ",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ريد بل سالزبورغ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2022",
+      "clubAr": "ليدز يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ليدز يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "يونيون برلين",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع يونيون برلين.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/9/Leeds-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Brenden_Aaronson"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

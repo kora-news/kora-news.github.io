@@ -1,0 +1,146 @@
+{
+  "id": "antonito-cordero",
+  "nameAr": "أنتونيو كورديرو",
+  "nameEn": "Antoñito Cordero",
+  "squadName": "Antoñito Cordero",
+  "clubId": "newcastle-united",
+  "birthDate": "2006-11-14",
+  "nationalityAr": "إسباني",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم إسباني، من مواليد 2006. بدأ مسيرته في خيريز ألترناتيفا. مرّ بعدها بأتلتيكو ماليكينيو وملقا. يلعب لدى نيوكاسل يونايتد منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2012–2014",
+      "clubAr": "خيريز ألترناتيفا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع خيريز ألترناتيفا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2016",
+      "clubAr": "خيريز باومبيه",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع خيريز باومبيه.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2017",
+      "clubAr": "قادش",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع قادش.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2017–2020",
+      "clubAr": "إشبيلية (الشباب)",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع إشبيلية (الشباب).",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "ريال بيتيس كانتيرا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريال بيتيس كانتيرا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2022",
+      "clubAr": "ملقا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ملقا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "سان فيليكس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع سان فيليكس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2024",
+      "clubAr": "أتلتيكو ماليكينيو",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أتلتيكو ماليكينيو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2025",
+      "clubAr": "ملقا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع ملقا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "نيوكاسل يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع نيوكاسل يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "فيسترلو",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع فيسترلو.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "قادش",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع قادش.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Cordero"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

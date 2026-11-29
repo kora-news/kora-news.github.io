@@ -1,0 +1,92 @@
+{
+  "id": "alejandro-garnacho",
+  "nameAr": "أليخاندرو غارناتشو",
+  "nameEn": "Alejandro Garnacho",
+  "squadName": "Alejandro Garnacho",
+  "clubId": "aston-villa",
+  "birthDate": "2004-07-01",
+  "nationalityAr": "أرجنتيني",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم أرجنتيني، من مواليد 2004. بدأ مسيرته في خيتافي. مرّ بعدها بمانشستر يونايتد وتشيلسي. يلعب لدى أستون فيلا منذ 2025.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "–2015",
+      "clubAr": "خيتافي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع خيتافي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2020",
+      "clubAr": "أتلتيكو مدريد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أتلتيكو مدريد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2022",
+      "clubAr": "أكاديمية مانشستر يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية مانشستر يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2025",
+      "clubAr": "مانشستر يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع مانشستر يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2025",
+      "clubAr": "تشيلسي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع تشيلسي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "أستون فيلا",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Alejandro_Garnacho"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

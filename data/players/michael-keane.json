@@ -1,0 +1,139 @@
+{
+  "id": "michael-keane",
+  "nameAr": "مايكل كين",
+  "nameEn": "Michael Keane",
+  "squadName": "Michael Keane",
+  "clubId": "everton",
+  "birthDate": "1993-01-11",
+  "nationalityAr": "أيرلندي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيفرتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع أيرلندي، من مواليد 1993. بدأ مسيرته في ناشئو جنوب مانشستر. مرّ بعدها بمانشستر يونايتد وبيرنلي. يلعب لدى إيفرتون منذ 2017.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "غير محدد في المصدر",
+      "clubAr": "ناشئو جنوب مانشستر",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ناشئو جنوب مانشستر.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2004–2011",
+      "clubAr": "أكاديمية مانشستر يونايتد",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أكاديمية مانشستر يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2011–2015",
+      "clubAr": "مانشستر يونايتد",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع مانشستر يونايتد.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2012–2013",
+      "clubAr": "ليستر سيتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ليستر سيتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2013–2014",
+      "clubAr": "ديربي كاونتي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ديربي كاونتي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014",
+      "clubAr": "بلاكبيرن روفرز",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بلاكبيرن روفرز.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2015",
+      "clubAr": "بيرنلي",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بيرنلي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2017",
+      "clubAr": "بيرنلي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع بيرنلي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2017",
+      "clubAr": "إيفرتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/7/Everton/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Michael_Keane_(footballer,_born_1993)"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: إيفرتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d3fd31cc/2026-2027/c9/Everton-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "إيفرتون",
+      "appearances": 4,
+      "goals": 0,
+      "assists": 0,
+      "through": "2026-11-23",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة برنتفورد في 23 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
-  "targetCount": 379,
-  "profileCount": 379,
+  "targetCount": 494,
+  "profileCount": 494,
   "players": [
     {
       "clubId": "ac-milan",
@@ -12,7 +12,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "mike-maignan",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -23,7 +23,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "pietro-terracciano",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -34,7 +34,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "lorenzo-torriani",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -45,7 +45,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "davide-bartesaghi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -56,7 +56,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "koni-de-winter",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -67,7 +67,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "sankhoun-diawara",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -78,7 +78,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "pervis-estupinan",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -89,7 +89,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "matteo-gabbia",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -100,7 +100,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "mario-gila",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -111,7 +111,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "strahinja-pavlovic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -122,7 +122,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "filippo-terracciano",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -133,7 +133,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "fikayo-tomori",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -144,7 +144,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "valeri-vladimirov",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -155,7 +155,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alphadjo-cisse",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -166,7 +166,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "christian-comotto",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -177,7 +177,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "omari-hutchinson",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -188,7 +188,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ardon-jashari",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -199,7 +199,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ruben-loftus-cheek",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -210,7 +210,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "luka-modric",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -221,7 +221,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "diego-moreira",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -232,7 +232,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "yunus-musah",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -243,7 +243,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "christian-pulisic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -254,7 +254,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "adrien-rabiot",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -265,7 +265,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alexis-saelemaekers",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -276,7 +276,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "francesco-camarda",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -287,7 +287,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "samuel-chukwueze",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "ac-milan",
@@ -298,7 +298,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "goncalo-ramos",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -320,7 +320,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "kepa-arrizabalaga",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -331,7 +331,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "illan-meslier",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -353,7 +353,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "cristhian-mosquera",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -364,7 +364,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "ben-white",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -375,7 +375,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "piero-hincapie",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -386,7 +386,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "gabriel-magalhaes",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -397,7 +397,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jurrien-timber",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -408,7 +408,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "ezri-konsa",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -419,7 +419,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "riccardo-calafiori",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -430,7 +430,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "myles-lewis-skelly",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -452,7 +452,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "eberechi-eze",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -463,7 +463,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "mikel-merino",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -474,7 +474,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "martin-zubimendi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -485,7 +485,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "bruno-guimaraes",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -518,7 +518,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "viktor-gyokeres",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -529,7 +529,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "christos-tzolis",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -540,7 +540,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "noni-madueke",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "arsenal",
@@ -554,6 +554,325 @@
       "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
+      "clubId": "aston-villa",
+      "nameEn": "Zion Suzuki",
+      "number": 1,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "zion-suzuki",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Matty Cash",
+      "number": 2,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "matty-cash",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Victor Lindelöf",
+      "number": 3,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "victor-lindelof",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Taylor Harwood-Bellis",
+      "number": 4,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "taylor-harwood-bellis",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Tyrone Mings",
+      "number": 5,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "tyrone-mings",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Ross Barkley",
+      "number": 6,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ross-barkley",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "John McGinn",
+      "number": 7,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "john-mcginn",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Boubacar Kamara",
+      "number": 8,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "boubacar-kamara",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Emiliano Buendía",
+      "number": 10,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "emiliano-buendia",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Nicolas Jackson",
+      "number": 11,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "nicolas-jackson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Matteo Ruggeri",
+      "number": 13,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "matteo-ruggeri",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Pau Torres",
+      "number": 14,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "pau-torres",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Alejandro Garnacho",
+      "number": 17,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "alejandro-garnacho",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Tammy Abraham",
+      "number": 18,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "tammy-abraham",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Ibrahim Mbaye",
+      "number": 19,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ibrahim-mbaye",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Ian Maatsen",
+      "number": 22,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ian-maatsen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Amadou Onana",
+      "number": 24,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "amadou-onana",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Lamare Bogarde",
+      "number": 26,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "lamare-bogarde",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Leon Goretzka",
+      "number": 27,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "leon-goretzka",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Aaron Wan-Bissaka",
+      "number": 29,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "aaron-wan-bissaka",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "João Gomes",
+      "number": 35,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "joao-gomes",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Brian Madjo",
+      "number": 39,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "brian-madjo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Marco Bizot",
+      "number": 40,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "marco-bizot",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "James Wright",
+      "number": 42,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "james-wright",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Johan Manzambi",
+      "number": 44,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "johan-manzambi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Alysson",
+      "number": 47,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "alysson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Modou Kéba Cissé",
+      "number": 48,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "modou-keba-cisse",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "George Hemmings",
+      "number": 53,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "george-hemmings",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "aston-villa",
+      "nameEn": "Owen Asemota",
+      "number": 60,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "owen-asemota",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
       "clubId": "atletico-madrid",
       "nameEn": "J. MUSSO",
       "number": 1,
@@ -562,7 +881,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "juan-musso",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -573,7 +892,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jan-oblak",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -584,7 +903,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "salvador-esquivel",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -595,7 +914,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "david-hancko",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -606,7 +925,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "marc-pubill",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -617,7 +936,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "cristian-romero",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -628,7 +947,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alejandro-grimaldo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -639,7 +958,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "robin-le-normand",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -650,7 +969,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "daniel-martinez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -661,7 +980,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "obed-vargas",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -672,7 +991,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "rodrigo-mendoza",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -683,7 +1002,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "johnny-cardoso",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -694,7 +1013,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "koke",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -705,7 +1024,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "lee-kang-in",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -716,7 +1035,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "pablo-barrios",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -727,7 +1046,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alex-baena",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -738,7 +1057,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "marcos-llorente",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -749,7 +1068,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "arnau-ortiz",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -760,7 +1079,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "giuliano-simeone",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -771,7 +1090,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "morten-hjulmand",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -782,7 +1101,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alexander-sorloth",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -793,7 +1112,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ademola-lookman",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -804,7 +1123,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jonathan-david",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "atletico-madrid",
@@ -815,7 +1134,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "julian-alvarez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -826,7 +1145,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "joan-garcia",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -837,7 +1156,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "wojciech-szczesny",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -848,7 +1167,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "dominik-livakovic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -859,7 +1178,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "joao-cancelo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -870,7 +1189,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alejandro-balde",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -881,7 +1200,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "pau-cubarsi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -892,7 +1211,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "xavi-espart",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -903,7 +1222,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "andreas-christensen",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -914,7 +1233,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "gerard-martin",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -925,7 +1244,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jules-kounde",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -936,7 +1255,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "eric-garcia",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -947,7 +1266,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "brian-farinas",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -958,7 +1277,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "gavi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -969,7 +1288,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "fermin-lopez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -991,7 +1310,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "rodri",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -1002,7 +1321,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "dani-olmo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -1024,7 +1343,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "marc-bernal",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -1035,7 +1354,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "gabriel-jesus",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -1068,7 +1387,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "karim-adeyemi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -1079,7 +1398,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "anthony-gordon",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -1090,7 +1409,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "roony-bardghji",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -1101,7 +1420,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jesse-bisiwu",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "barcelona",
@@ -1112,7 +1431,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "hamza-abdelkarim",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1123,7 +1442,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "manuel-neuer",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1134,7 +1453,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "sven-ulreich",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1145,7 +1464,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jonas-urbig",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1156,7 +1475,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "dayot-upamecano",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1167,7 +1486,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "kim-min-jae",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1178,7 +1497,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jonathan-tah",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1189,7 +1508,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "nathaniel-brown",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1200,7 +1519,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alphonso-davies",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1211,7 +1530,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "hiroki-ito",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1222,7 +1541,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "sacha-boey",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1233,7 +1552,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "josip-stanisic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1244,7 +1563,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "joshua-kimmich",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1255,7 +1574,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "tom-bischof",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1266,7 +1585,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jamal-musiala",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1277,7 +1596,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "konrad-laimer",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1288,7 +1607,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "bara-sapoko-ndiaye",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1299,7 +1618,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "lennart-karl",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1310,7 +1629,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "aleksandar-pavlovic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1321,7 +1640,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "david-santos-daiber",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1332,7 +1651,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "serge-gnabry",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1343,7 +1662,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "harry-kane",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1354,7 +1673,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "luis-diaz",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1365,7 +1684,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "michael-olise",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "bayern-munich",
@@ -1376,7 +1695,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ismael-saibari",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1387,7 +1706,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "gregor-kobel",
       "profileStatus": "published",
-      "photoStatus": "licensed-current-club-archive"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1398,7 +1717,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "waldemar-anton",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1420,7 +1739,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ramy-bensebaini",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1431,7 +1750,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jobe-bellingham",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1442,7 +1761,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "felix-nmecha",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1453,7 +1772,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "serhou-guirassy",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1464,7 +1783,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "maximilian-beier",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1475,7 +1794,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "carney-chukwuemeka",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1486,7 +1805,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ethan-nwaneri",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1497,7 +1816,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "konstantinos-karetsas",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1508,7 +1827,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "marcel-sabitzer",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1519,7 +1838,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "fabio-silva",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1530,7 +1849,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "joane-gadou",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1541,7 +1860,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "emre-can",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1552,7 +1871,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "daniel-svensson",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1563,7 +1882,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "joey-veerman",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1585,7 +1904,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "justin-lerma",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1596,7 +1915,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "patrick-drewes",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1607,7 +1926,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alexander-meyer",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1618,7 +1937,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "kaua-prates",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1629,7 +1948,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "filippo-mane",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1640,7 +1959,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "samuele-inacio",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1651,7 +1970,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "mathis-albert",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1662,7 +1981,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "enzo-dos-santos",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1673,7 +1992,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "giannis-konstantelias",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1684,7 +2003,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "mussa-kaba",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "borussia-dortmund",
@@ -1695,7 +2014,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "luca-reggiani",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1706,7 +2025,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "emiliano-martinez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1717,7 +2036,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "teddy-sharman-lowe",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1728,7 +2047,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "mike-penders",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1739,7 +2058,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "gaga-slonina",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1750,7 +2069,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "marco-palestra",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1761,7 +2080,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "wesley-fofana",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1772,7 +2091,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "maxence-lacroix",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1783,7 +2102,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "levi-colwill",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1794,7 +2113,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jorrel-hato",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1805,7 +2124,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "reece-james",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1816,7 +2135,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "malo-gusto",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1827,7 +2146,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "pep-chavarria",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1838,7 +2157,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "aaron-anselmino",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1849,7 +2168,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "josh-acheampong",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1860,7 +2179,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "olutayo-subuloye",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1871,7 +2190,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "valentin-barco",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1882,7 +2201,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jordan-henderson",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1893,7 +2212,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "moises-caicedo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1904,7 +2223,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "reggie-watson",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1915,7 +2234,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "mahdi-nicoll-jazuli",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1926,7 +2245,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "romeo-lavia",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1937,7 +2256,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "pedro-neto",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1948,7 +2267,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "joao-pedro",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1959,7 +2278,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "cole-palmer",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1970,7 +2289,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jamie-gittens",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1981,7 +2300,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "morgan-rogers",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -1992,7 +2311,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "danny-welbeck",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -2003,7 +2322,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "emmanuel-emegha",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -2014,7 +2333,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "geovany-quenda",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "chelsea",
@@ -2024,6 +2343,281 @@
       "squadSource": "https://www.chelseafc.com/en/teams/mens-profiles",
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "estevao-willian",
+      "profileStatus": "published",
+      "photoStatus": "current-shirt-rights-unconfirmed"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Jordan Pickford",
+      "number": 1,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jordan-pickford",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Ainsley Maitland-Niles",
+      "number": 2,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ainsley-maitland-niles",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Jarrad Branthwaite",
+      "number": 4,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jarrad-branthwaite",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Michael Keane",
+      "number": 5,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "michael-keane",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "James Tarkowski",
+      "number": 6,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "james-tarkowski",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Kiernan Dewsbury-Hall",
+      "number": 8,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "kiernan-dewsbury-hall",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Jack Grealish",
+      "number": 10,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jack-grealish",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Thierno Barry",
+      "number": 11,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "thierno-barry",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Mark Travers",
+      "number": 12,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "mark-travers",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Jake O'Brien",
+      "number": 15,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jake-o-brien",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Vitalii Mykolenko",
+      "number": 16,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "vitalii-mykolenko",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Tyrique George",
+      "number": 19,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "tyrique-george",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Tyler Dibling",
+      "number": 20,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "tyler-dibling",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Brennan Johnson",
+      "number": 22,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "brennan-johnson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Christian Nørgaard",
+      "number": 23,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "christian-nrgaard",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Charly Alcaraz",
+      "number": 24,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "charly-alcaraz",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Hayden Hackney",
+      "number": 30,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "hayden-hackney",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Tom King",
+      "number": 31,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "tom-king",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Merlin Röhl",
+      "number": 34,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "merlin-rohl",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "James Garner",
+      "number": 37,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "james-garner",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Harrison Armstrong",
+      "number": 45,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "harrison-armstrong",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Braiden Graham",
+      "number": 58,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "braiden-graham",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Martin Sherif",
+      "number": 67,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "martin-sherif",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Malik Olayiwola",
+      "number": 76,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "malik-olayiwola",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "everton",
+      "nameEn": "Harvey Foster",
+      "number": 81,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "harvey-foster",
       "profileStatus": "published",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
@@ -2036,7 +2630,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "josep-martinez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2047,7 +2641,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "aleksandar-stankovic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2058,7 +2652,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "john-stones",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2069,7 +2663,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "piotr-zielinski",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2080,7 +2674,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "petar-sucic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2091,7 +2685,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "marcus-thuram",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2102,7 +2696,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "lautaro-martinez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2113,7 +2707,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "luis-henrique",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2124,7 +2718,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "raffaele-di-gennaro",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2135,7 +2729,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ange-yoan-bonny",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2146,7 +2740,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "andy-diouf",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2157,7 +2751,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "hakan-calhanoglu",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2168,7 +2762,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "curtis-jones",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2179,7 +2773,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "henrikh-mkhitaryan",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2190,7 +2784,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "nicolo-barella",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2201,7 +2795,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "manuel-akanji",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2212,7 +2806,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "benjamin-pavard",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2223,7 +2817,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "carlos-augusto",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2234,7 +2828,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "yann-aurel-bisseck",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2245,7 +2839,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "federico-dimarco",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2256,7 +2850,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ivan-provedel",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2267,7 +2861,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "pio-esposito",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2278,7 +2872,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alessandro-bastoni",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "inter",
@@ -2289,7 +2883,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "djed-spence",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2300,7 +2894,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "kamil-grabara",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2311,7 +2905,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "carlo-pinsoglio",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2322,7 +2916,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "guglielmo-vicario",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2333,7 +2927,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "neto",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2344,7 +2938,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "zeki-celik",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2355,7 +2949,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "gleison-bremer",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2366,7 +2960,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "federico-gatti",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2377,7 +2971,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "lloyd-kelly",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2388,7 +2982,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "pierre-kalulu",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2399,7 +2993,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "andrea-cambiaso",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2410,7 +3004,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "daniele-rugani",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2421,7 +3015,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jhon-lucumi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2432,7 +3026,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "juan-cabal",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2443,7 +3037,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "manuel-locatelli",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2454,7 +3048,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "teun-koopmeiners",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2465,7 +3059,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "douglas-luiz",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2476,7 +3070,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "kerim-alajbegovic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2487,7 +3081,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "khephren-thuram",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2498,7 +3092,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "weston-mckennie",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2509,7 +3103,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "pape-matar-sarr",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2520,7 +3114,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "nicolas-gonzalez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2531,7 +3125,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "francisco-conceicao",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2542,7 +3136,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "randal-kolo-muani",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2553,7 +3147,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "kenan-yildiz",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2564,7 +3158,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "edon-zhegrova",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2575,7 +3169,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jeremie-boga",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2586,7 +3180,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "arkadiusz-milik",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2597,7 +3191,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "jeff-ekhator",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "juventus",
@@ -2607,6 +3201,325 @@
       "squadSource": "https://www.juventus.com/en/teams/first-team-men/squad/",
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "nick-woltemade",
+      "profileStatus": "published",
+      "photoStatus": "current-shirt-rights-unconfirmed"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "James Trafford",
+      "number": 1,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "james-trafford",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Jayden Bogle",
+      "number": 2,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jayden-bogle",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Gabriel Gudmundsson",
+      "number": 3,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "gabriel-gudmundsson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Ethan Ampadu",
+      "number": 4,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ethan-ampadu",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Tarik Muharemovic",
+      "number": 5,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "tarik-muharemovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Joe Rodon",
+      "number": 6,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "joe-rodon",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Daniel James",
+      "number": 7,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "daniel-james",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Sean Longstaff",
+      "number": 8,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "sean-longstaff",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Dominic Calvert-Lewin",
+      "number": 9,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "dominic-calvert-lewin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Harry Wilson",
+      "number": 10,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "harry-wilson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Brenden Aaronson",
+      "number": 11,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "brenden-aaronson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Lukas Nmecha",
+      "number": 14,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "lukas-nmecha",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Jaka Bijol",
+      "number": 15,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jaka-bijol",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Michael Zetterer",
+      "number": 16,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "michael-zetterer",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Anton Stach",
+      "number": 18,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "anton-stach",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Noah Okafor",
+      "number": 19,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "noah-okafor",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Alex Cairns",
+      "number": 21,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "alex-cairns",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Ao Tanaka",
+      "number": 22,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ao-tanaka",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Jean-Mattéo Bahoya",
+      "number": 23,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jean-matteo-bahoya",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "James Justin",
+      "number": 24,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "james-justin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Melvin Bard",
+      "number": 26,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "melvin-bard",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Nico Elvedi",
+      "number": 30,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "nico-elvedi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Ilia Gruev",
+      "number": 44,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ilia-gruev",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Rhys Chadwick",
+      "number": 47,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "rhys-chadwick",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Rory Mahady",
+      "number": 48,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "rory-mahady",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Darryl Ombang",
+      "number": 49,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "darryl-ombang",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Alfie Cresswell",
+      "number": 50,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "alfie-cresswell",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Jayden Lienou",
+      "number": 65,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jayden-lienou",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "leeds-united",
+      "nameEn": "Callum Mills",
+      "number": 72,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "callum-mills",
       "profileStatus": "published",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
@@ -2619,7 +3532,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "alexander-isak",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2630,7 +3543,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "federico-chiesa",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2641,7 +3554,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "cody-gakpo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2652,7 +3565,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "hugo-ekitike",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2663,7 +3576,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "victor-munoz",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2674,7 +3587,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "bradley-barcola",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2685,7 +3598,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "lewis-koumas",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2696,7 +3609,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "rio-ngumoha",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2707,7 +3620,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jayden-danns",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2718,7 +3631,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "wataru-endo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2729,7 +3642,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "florian-wirtz",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2751,7 +3664,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "alexis-mac-allister",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2762,7 +3675,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "ryan-gravenberch",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2773,7 +3686,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "trey-nyoni",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2784,7 +3697,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "james-mcconnell",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2795,7 +3708,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "joe-gomez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2817,7 +3730,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jeremy-jacquet",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2828,7 +3741,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "milos-kerkez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2839,7 +3752,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "conor-bradley",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2850,7 +3763,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "giovanni-leoni",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2861,7 +3774,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "kostas-tsimikas",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2872,7 +3785,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jeremie-frimpong",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2883,7 +3796,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "ronald-araujo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2894,7 +3807,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "luke-chambers",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2905,7 +3818,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "alisson-becker",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2916,7 +3829,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "giorgi-mamardashvili",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2927,7 +3840,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "freddie-woodman",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2938,7 +3851,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "vitezslav-jaros",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "liverpool",
@@ -2949,7 +3862,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "harvey-davies",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -2960,7 +3873,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "marcus-bettinelli",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -2982,7 +3895,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "geronimo-rulli",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -2993,7 +3906,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "rayan-ait-nouri",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3004,7 +3917,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "kaden-braithwaite",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3026,7 +3939,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "marc-guehi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3037,7 +3950,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "josko-gvardiol",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3048,7 +3961,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "abdukodir-khusanov",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3059,7 +3972,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "rico-lewis",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3070,7 +3983,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "matheus-nunes",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3081,7 +3994,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "vitor-reis",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3092,7 +4005,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "elliot-anderson",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3103,7 +4016,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "ayyoub-bouaddi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3114,7 +4027,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "rayan-cherki",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3125,7 +4038,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "enzo-fernandez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3147,7 +4060,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "mateo-kovacic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3158,7 +4071,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "nico-oreilly",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3169,7 +4082,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "floyd-samba",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3180,7 +4093,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "allan-elias",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3191,7 +4104,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jeremy-doku",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3213,7 +4126,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "ryan-mcaidoo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3224,7 +4137,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "iliman-ndiaye",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-city",
@@ -3235,7 +4148,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "antoine-semenyo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3246,7 +4159,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "matheus-cunha",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3257,7 +4170,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "amad-diallo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3268,7 +4181,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "shea-lacey",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3279,7 +4192,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "bryan-mbeumo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3290,7 +4203,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "marcus-rashford",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3301,7 +4214,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "benjamin-sesko",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3312,7 +4225,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "joshua-zirkzee",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3323,7 +4236,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "carlos-baleba",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3345,7 +4258,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jack-fletcher",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3356,7 +4269,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "tyler-fletcher",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3367,7 +4280,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "kobbie-mainoo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3378,7 +4291,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "mason-mount",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3389,7 +4302,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "andrey-santos",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3400,7 +4313,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "youri-tielemans",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3411,7 +4324,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "manuel-ugarte",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3422,7 +4335,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "harry-amass",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3433,7 +4346,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "patrick-dorgu",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3444,7 +4357,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "diogo-dalot",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3455,7 +4368,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "matthijs-de-ligt",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3466,7 +4379,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "ayden-heaven",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3477,7 +4390,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "harry-maguire",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3488,7 +4401,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "lisandro-martinez",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3499,7 +4412,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "noussair-mazraoui",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3510,7 +4423,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "luke-shaw",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3521,7 +4434,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "leny-yoro",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3532,7 +4445,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "karl-darlow",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3543,7 +4456,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "tom-heaton",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3554,7 +4467,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "senne-lammens",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "manchester-united",
@@ -3564,6 +4477,358 @@
       "squadSource": "https://www.manutd.com/en/teams/mens-team",
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "dermot-mee",
+      "profileStatus": "published",
+      "photoStatus": "current-shirt-rights-unconfirmed"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Nick Pope",
+      "number": 1,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "nick-pope",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Tino Livramento",
+      "number": 2,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "tino-livramento",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Lewis Hall",
+      "number": 3,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "lewis-hall",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Sven Botman",
+      "number": 4,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "sven-botman",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Fabian Schär",
+      "number": 5,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "fabian-schar",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Nico González",
+      "number": 6,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "nico-gonzalez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Joelinton",
+      "number": 7,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "joelinton",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Aladji Bamba",
+      "number": 8,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "aladji-bamba",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Yoane Wissa",
+      "number": 9,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "yoane-wissa",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "William Osula",
+      "number": 10,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "william-osula",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Harvey Barnes",
+      "number": 11,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "harvey-barnes",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Malick Thiaw",
+      "number": 12,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "malick-thiaw",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Sean Steur",
+      "number": 14,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "sean-steur",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Bazoumana Touré",
+      "number": 17,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "bazoumana-toure",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Anthony Elanga",
+      "number": 19,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "anthony-elanga",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Matias Fernandez-Pardo",
+      "number": 20,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "matias-fernandez-pardo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Lukás Hornícek",
+      "number": 21,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "lukas-hornicek",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Jacob Murphy",
+      "number": 23,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jacob-murphy",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Ewen Jaouen",
+      "number": 24,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "ewen-jaouen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Joe Willock",
+      "number": 28,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "joe-willock",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Mark Gillespie",
+      "number": 29,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "mark-gillespie",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Dan Burn",
+      "number": 33,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "dan-burn",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Amar Dedic",
+      "number": 37,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "amar-dedic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Jacob Ramsey",
+      "number": 41,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "jacob-ramsey",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Kyran Thompson",
+      "number": 44,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "kyran-thompson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Miodrag Pivas",
+      "number": 48,
+      "positionAr": "مدافع",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "miodrag-pivas",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Vakhtang Salia",
+      "number": 49,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "vakhtang-salia",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Lewis Miley",
+      "number": 67,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "lewis-miley",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Mason Miley",
+      "number": 76,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "mason-miley",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Michael Mills",
+      "number": 77,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "michael-mills",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Antoñito Cordero",
+      "number": null,
+      "positionAr": "مهاجم",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "antonito-cordero",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "newcastle-united",
+      "nameEn": "Odysseas Vlachodimos",
+      "number": null,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
+      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
+      "profileId": "odysseas-vlachodimos",
       "profileStatus": "published",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
@@ -3587,7 +4852,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "andriy-lunin",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3598,7 +4863,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "raul-asencio",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3609,7 +4874,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "eder-militao",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3620,7 +4885,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "dean-huijsen",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3631,7 +4896,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "trent-alexander-arnold",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3642,7 +4907,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ibrahima-konate",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3653,7 +4918,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "marc-cucurella",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3664,7 +4929,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "alvaro-carreras",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3675,7 +4940,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "antonio-rudiger",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3686,7 +4951,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ferland-mendy",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3697,7 +4962,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "denzel-dumfries",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3719,7 +4984,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "eduardo-camavinga",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3730,7 +4995,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "federico-valverde",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3741,7 +5006,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "aurelien-tchouameni",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3752,7 +5017,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "arda-guler",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3763,7 +5028,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "bernardo-silva",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3774,7 +5039,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "thiago-pitarch",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3785,7 +5050,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "brahim-diaz",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3807,7 +5072,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "endrick",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3829,7 +5094,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "rodrygo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3840,7 +5105,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "carlos-espi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "real-madrid",
@@ -3851,7 +5116,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "yan-diomande",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3862,7 +5127,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "andy-robertson",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3873,7 +5138,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "tosin-adarabioyo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3884,7 +5149,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "marcos-senesi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3895,7 +5160,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "jan-paul-van-hecke",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3906,7 +5171,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "xavi-simons",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3917,7 +5182,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "conor-gallagher",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3928,7 +5193,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "richarlison",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3939,7 +5204,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "james-maddison",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3950,7 +5215,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "mathys-tel",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3961,7 +5226,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "destiny-udogie",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3972,7 +5237,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "archie-gray",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3983,7 +5248,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "lucas-bergvall",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -3994,7 +5259,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "sandro-tonali",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4005,7 +5270,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "savio",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4016,7 +5281,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "mateus-fernandes",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4027,7 +5292,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "dominic-solanke",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4038,7 +5303,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "mohammed-kudus",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4049,7 +5314,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "dejan-kulusevski",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4071,7 +5336,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "pedro-porro",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4082,7 +5347,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "mykhailo-mudryk",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4093,7 +5358,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "wilson-odobert",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4104,7 +5369,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "rodrigo-bentancur",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4115,7 +5380,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "antonin-kinsky",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4126,7 +5391,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "ben-davies",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4137,7 +5402,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "micky-van-de-ven",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4148,7 +5413,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "martin-dubravka",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4159,7 +5424,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "brandon-austin",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "tottenham",
@@ -4170,7 +5435,7 @@
       "rosterCheckedAt": "2026-11-23T13:37:00+02:00",
       "profileId": "luca-williams-barnett",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     }
   ]
 }

@@ -1,0 +1,92 @@
+{
+  "id": "modou-keba-cisse",
+  "nameAr": "مودو كيبا سيسيه",
+  "nameEn": "Modou Kéba Cissé",
+  "squadName": "Modou Kéba Cissé",
+  "clubId": "aston-villa",
+  "birthDate": "2005-08-04",
+  "nationalityAr": "سنغالي",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مدافع سنغالي، من مواليد 2005. بدأ مسيرته في بي سبورت أكاديمي. مرّ بعدها بلاسك لينتس. يلعب لدى أستون فيلا منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "–2024",
+      "clubAr": "بي سبورت أكاديمي",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع بي سبورت أكاديمي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024",
+      "clubAr": "ريال آبلة",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع ريال آبلة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2024–2025",
+      "clubAr": "لاسك لينتس",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع لاسك لينتس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025",
+      "clubAr": "لاسك لينتس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لاسك لينتس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "لاسك لينتس",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع لاسك لينتس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "أستون فيلا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Modou_K%C3%A9ba_Ciss%C3%A9"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

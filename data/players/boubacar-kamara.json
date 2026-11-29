@@ -1,0 +1,74 @@
+{
+  "id": "boubacar-kamara",
+  "nameAr": "بوبكر كامارا",
+  "nameEn": "Boubacar Kamara",
+  "squadName": "Boubacar Kamara",
+  "clubId": "aston-villa",
+  "birthDate": "1999-11-23",
+  "nationalityAr": "فرنسي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط فرنسي، من مواليد 1999. بدأ مسيرته في أولمبيك مرسيليا. مرّ بعدها بأولمبيك مرسيليا. يلعب لدى أستون فيلا منذ 2022.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2005–2017",
+      "clubAr": "أولمبيك مرسيليا",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع أولمبيك مرسيليا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2018",
+      "clubAr": "أولمبيك مرسيليا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أولمبيك مرسيليا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2016–2022",
+      "clubAr": "أولمبيك مرسيليا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أولمبيك مرسيليا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2022",
+      "clubAr": "أستون فيلا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Boubacar_Kamara"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

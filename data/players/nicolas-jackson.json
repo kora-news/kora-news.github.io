@@ -1,0 +1,110 @@
+{
+  "id": "nicolas-jackson",
+  "nameAr": "نيكولاس جاكسون",
+  "nameEn": "Nicolas Jackson",
+  "squadName": "Nicolas Jackson",
+  "clubId": "aston-villa",
+  "birthDate": "2001-06-20",
+  "nationalityAr": "سنغالي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـأستون فيلا وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "مهاجم سنغالي، من مواليد 2001. بدأ مسيرته في إيه إس سي تيلين. مرّ بعدها بفياريال ب وفياريال وتشيلسي. يلعب لدى أستون فيلا منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2017–2018",
+      "clubAr": "إيه إس سي تيلين",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع إيه إس سي تيلين.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2018–2019",
+      "clubAr": "كاسا سبورت",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع كاسا سبورت.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2019–2022",
+      "clubAr": "فياريال ب",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فياريال ب.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2020–2021",
+      "clubAr": "ميرانديس",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ميرانديس.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021–2023",
+      "clubAr": "فياريال",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع فياريال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2026",
+      "clubAr": "تشيلسي",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع تشيلسي.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2025–2026",
+      "clubAr": "بايرن ميونخ",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع بايرن ميونخ.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "أستون فيلا",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أستون فيلا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/2/Aston-Villa/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Jackson"
+    }
+  ],
+  "stats": [],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}

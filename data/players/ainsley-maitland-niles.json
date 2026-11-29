@@ -1,0 +1,130 @@
+{
+  "id": "ainsley-maitland-niles",
+  "nameAr": "إينسلي مايتلاند نيلز",
+  "nameEn": "Ainsley Maitland-Niles",
+  "squadName": "Ainsley Maitland-Niles",
+  "clubId": "everton",
+  "birthDate": "1997-08-29",
+  "nationalityAr": "إنجليزي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن قائمة الفريق الأول الحالية لـإيفرتون وفق قائمة الدوري الإنجليزي الممتاز.",
+  "summaryAr": "لاعب وسط إنجليزي، من مواليد 1997. بدأ مسيرته في آرسنال. مرّ بعدها بآرسنال وأولمبيك ليون. يلعب لدى إيفرتون منذ 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "2003–2014",
+      "clubAr": "آرسنال",
+      "typeAr": "ناشئون",
+      "textAr": "تدرج في صفوف الناشئين مع آرسنال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2014–2023",
+      "clubAr": "آرسنال",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع آرسنال.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2015–2016",
+      "clubAr": "إيبسويتش تاون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع إيبسويتش تاون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2021",
+      "clubAr": "وست بروميتش ألبيون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع وست بروميتش ألبيون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022",
+      "clubAr": "روما",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع روما.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2022–2023",
+      "clubAr": "ساوثهامبتون",
+      "typeAr": "إعارة",
+      "textAr": "قضى فترة إعارة مع ساوثهامبتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "2023–2026",
+      "clubAr": "أولمبيك ليون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع أولمبيك ليون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "منذ 2026",
+      "clubAr": "إيفرتون",
+      "typeAr": "فريق أول",
+      "textAr": "محطة في مسيرة اللاعب مع إيفرتون.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/7/Everton/overview"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "url": "https://en.wikipedia.org/wiki/Ainsley_Maitland-Niles"
+    },
+    {
+      "id": "stats",
+      "title": "FBref: إيفرتون في الدوري الإنجليزي 2026/27",
+      "url": "https://fbref.com/en/squads/d3fd31cc/2026-2027/c9/Everton-Stats-Premier-League"
+    }
+  ],
+  "stats": [
+    {
+      "competitionAr": "الدوري الإنجليزي الممتاز",
+      "season": "2026/27",
+      "clubAr": "إيفرتون",
+      "appearances": 5,
+      "goals": 1,
+      "assists": 1,
+      "through": "2026-11-23",
+      "checkedAt": "2026-11-29T11:20:57+02:00",
+      "sourceIds": [
+        "stats"
+      ],
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة برنتفورد في 23 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-11-29T11:20:57+02:00"
+  }
+}
