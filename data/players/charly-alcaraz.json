@@ -67,8 +67,16 @@
   ],
   "stats": [],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-11-29T11:20:57+02:00"
+    "file": "charly-alcaraz-everton-official-20261129.png",
+    "status": "current-shirt-rights-unconfirmed",
+    "currentClubId": "everton",
+    "rightsStatus": "reuse-permission-unconfirmed",
+    "sourceUrl": "https://www.premierleague.com/clubs/7/Everton/overview",
+    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/502697.png",
+    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
+    "sourceEdition": "2026/27 Premier League portrait",
+    "sourceEditionNote": "Catalog edition, not verified photography date.",
+    "modifications": "None; official file used as published (small size).",
+    "checkedAt": "2026-11-29T11:43:22+02:00"
   }
 }
