@@ -1,0 +1,484 @@
+{
+  "id": "crystal-palace",
+  "nameAr": "كريستال بالاس",
+  "nameEn": "Crystal Palace",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق."
+  ],
+  "history": {
+    "textAr": "تأسس كريستال بالاس ناديا محترفا عام 1905 في مبنى معرض كريستال بالاس، وجذوره تعود إلى 1861. لعب في ملعب نهائي كأس الاتحاد داخل أرض المعرض بين 1905 و1915، وانتقل عام 1924 إلى ملعبه الحالي سيلهيرست بارك. انتُخب لدوري كرة القدم عام 1920، ومنذ 1964 هبط عن الدرجة الثانية مرة واحدة فقط، لثلاثة مواسم بين 1974 و1977. فاز بكأس الاتحاد 2024/25 ثم بالدرع الخيرية 2025، ثم بدوري المؤتمر الأوروبي 2025/26 بالفوز 1-0 على رايو فاليكانو في لايبزيج. ويلعب الدوري الأوروبي 2026/27.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "كأس الاتحاد الإنجليزي",
+        "count": 1,
+        "seasons": [
+          "2024/25"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدرع الخيرية / درع المجتمع",
+        "count": 1,
+        "seasons": [
+          "2025"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "دوري المؤتمر الأوروبي",
+        "count": 1,
+        "seasons": [
+          "2025/26"
+        ],
+        "noteAr": "الفوز 1-0 على رايو فاليكانو في النهائي بلايبزيج.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الأعضاء الكاملة",
+        "count": 1,
+        "seasons": [
+          "1990/91"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 2,
+        "seasons": [
+          "1978/79",
+          "1993/94"
+        ],
+        "noteAr": "ملاحق الصعود 1989 و1997 و2004 و2013 لا تحسب ألقابا.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 1,
+        "seasons": [
+          "1920/21"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. الوصافات غير محسوبة، وكذلك بطولات لندن وساري وكنت وجنوب إنجلترا المحلية."
+  },
+  "topScorers": {
+    "scopeAr": "المباريات الرسمية الاحترافية فقط بحسب جدول المرجع.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "بيتر سيمبسون",
+        "nameEn": "Peter Simpson",
+        "goals": 165,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "إدوين سميث",
+        "nameEn": "Edwin Smith",
+        "goals": 124,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "إيان رايت",
+        "nameEn": "Ian Wright",
+        "goals": 118,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "مارك برايت",
+        "nameEn": "Mark Bright",
+        "goals": 114,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "كلينتون موريسون",
+        "nameEn": "Clinton Morrison",
+        "goals": 112,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "دوجي فريدمان",
+        "nameEn": "Dougie Freedman",
+        "goals": 108,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "جورج كلارك",
+        "nameEn": "George Clarke",
+        "goals": 106,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "جوني بيرن",
+        "nameEn": "Johnny Byrne",
+        "goals": 101,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "ألبرت دوز",
+        "nameEn": "Albert Dawes",
+        "goals": 92,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "ويلفريد زاها",
+        "nameEn": "Wilfried Zaha",
+        "goals": 90,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": ""
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-26",
+    "competitionAr": "الدوري الأوروبي (مرحلة الدوري)",
+    "homeTeamAr": "كريستال بالاس",
+    "awayTeamAr": "ريال سوسيداد",
+    "homeScore": 2,
+    "awayScore": 1,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في كل المسابقات وقت الفحص (بعد آخر مباراة لها في الدوري)؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "دوري المؤتمر الأوروبي",
+    "season": "2025/26",
+    "wonOn": "2026-05-27",
+    "noteAr": "الفوز 1-0 على رايو فاليكانو في لايبزيج بهدف ماتيتا؛ أحدث لقب في جدول الألقاب.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Dean Henderson",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Tyrick Mitchell",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Chadi Riad",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Axel Disasi",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jaydee Canvot",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ismaïla Sarr",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Jefferson Lerma",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Eddie Nketiah",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Yéremy Pino",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Dwight McNeil",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Zavier Gozo",
+        "number": 12,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Jean-Philippe Mateta",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Takehiro Tomiyasu",
+        "number": 17,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Daichi Kamada",
+        "number": 18,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Will Hughes",
+        "number": 19,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Adam Wharton",
+        "number": 20,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Honest Ahanor",
+        "number": 21,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jørgen Strand Larsen",
+        "number": 22,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Quinten Timber",
+        "number": 23,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Darío Osorio",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Anan Khalaili",
+        "number": 25,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Chris Richards",
+        "number": 26,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Cheick Doucouré",
+        "number": 28,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Evann Guessand",
+        "number": 29,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Óscar Mingueza",
+        "number": 30,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Remi Matthews",
+        "number": 31,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Ben Chilwell",
+        "number": 33,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Caleb Kporha",
+        "number": 38,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Sebastian Williams",
+        "number": 43,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Walter Benítez",
+        "number": 44,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Dean Benamar",
+        "number": 54,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Charlie Walker-Smith",
+        "number": 56,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "George King",
+        "number": 60,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nathanael James Kalembo",
+        "number": 65,
+        "positionAr": "مدافع"
+      }
+    ]
+  },
+  "crest": {
+    "file": "crystal-palace.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Crystal Palace: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Crystal Palace: honours",
+      "url": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Crystal Palace F.C. records and statistics: top goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Crystal_Palace_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Crystal Palace 2-1 Real Sociedad",
+      "url": "https://www.uefa.com/uefaeuropaleague/match/2050139/",
+      "publisher": "UEFA",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "تقرير المباراة في موقع الاتحاد الأوروبي."
+    },
+    {
+      "id": "final",
+      "title": "2025-26 UEFA Conference League: final",
+      "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/6/Crystal-Palace/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t31.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

@@ -1317,6 +1317,181 @@
         }
       ],
       "noteAr": "يشمل الدرجة الثانية والدرع الخيرية."
+    },
+    {
+      "id": "nottingham-forest",
+      "total": 17,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الأولى والممتاز",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس أوروبا / دوري أبطال أوروبا",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الإنجليزي",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الرابطة الإنجليزية",
+          "count": 4,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الأوروبي",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدرع الخيرية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الأعضاء الكاملة",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 3,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجتين الثانية والثالثة وكأس الأعضاء الكاملة، ولا يشمل فوتبول ألاينس ولا الكأس الأنجلو اسكتلندية ولا بطولة المئوية."
+    },
+    {
+      "id": "fulham",
+      "total": 6,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 3,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Fulham_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Fulham_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس إنترتوتو",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Fulham_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجتين الثانية والثالثة وإنترتوتو، ولا يشمل لقبي دوري الجنوب ولا ملحقي الصعود."
+    },
+    {
+      "id": "brighton",
+      "total": 6,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 3,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الرابعة",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدرع الخيرية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجتين الثالثة والرابعة والدرع الخيرية، ولا يشمل دوري الجنوب 1909/10 ولا كأس ساسكس."
+    },
+    {
+      "id": "crystal-palace",
+      "total": 7,
+      "items": [
+        {
+          "labelAr": "كأس الاتحاد الإنجليزي",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدرع الخيرية / درع المجتمع",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "دوري المؤتمر الأوروبي",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الأعضاء الكاملة",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجتين الثانية والثالثة وكأس الأعضاء الكاملة، ولا يشمل البطولات الإقليمية ولا ملاحق الصعود."
     }
   ]
 }

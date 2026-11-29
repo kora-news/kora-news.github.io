@@ -1,0 +1,428 @@
+{
+  "id": "fulham",
+  "nameAr": "فولهام",
+  "nameEn": "Fulham",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق.",
+    "قائمة الهدافين ثمانية أسماء فقط بدل عشرة."
+  ],
+  "history": {
+    "textAr": "تأسس فولهام عام 1879 ويلعب على ملعب كرافن كوتيدج منذ 1896، وهو أقدم نادٍ محترف في لندن بحسب المرجع. فاز بلقبي الدرجة الأولى في دوري الجنوب (1905/06 و1906/07) قبل انتخابه لدوري كرة القدم عام 1907، ويرتدي القميص الأبيض والسروال الأسود منذ 1896. خسر نهائي الدوري الأوروبي 2009/10 وفاز بإنترتوتو 2002، وآخر ألقابه الدرجة الثانية 2021/22.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 3,
+        "seasons": [
+          "1948/49",
+          "2000/01",
+          "2021/22"
+        ],
+        "noteAr": "ملحقا الصعود 2018 و2020 لا يحسبان ألقابا.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 2,
+        "seasons": [
+          "1931/32",
+          "1998/99"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس إنترتوتو",
+        "count": 1,
+        "seasons": [
+          "2002"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "دوري الجنوب، الدرجة الأولى",
+        "count": 2,
+        "seasons": [
+          "1905/06",
+          "1906/07"
+        ],
+        "noteAr": "دوري تاريخي خارج دوري كرة القدم؛ لا يحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. وصافة كأس الاتحاد 1975 والدوري الأوروبي 2010 غير محسوبتين."
+  },
+  "topScorers": {
+    "scopeAr": "اللاعبون الثمانية الذين تجاوزوا 100 هدف مع النادي بحسب المرجع.",
+    "asOf": "2026-11-29",
+    "complete": false,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "جوردون ديفيز",
+        "nameEn": "Gordon Davies",
+        "goals": 178,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "جوني هاينز",
+        "nameEn": "Johnny Haynes",
+        "goals": 158,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "بيدفورد جيزارد",
+        "nameEn": "Bedford Jezzard",
+        "goals": 154,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "جيم هاموند",
+        "nameEn": "Jim Hammond",
+        "goals": 150,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "جراهام ليجات",
+        "nameEn": "Graham Leggat",
+        "goals": 134,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "آرثر ستيفنز",
+        "nameEn": "Arthur Stevens",
+        "goals": 124,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "ألكسندر ميتروفيتش",
+        "nameEn": "Aleksandar Mitrovic",
+        "goals": 111,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "ستيف إيرل",
+        "nameEn": "Steve Earle",
+        "goals": 108,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "المرجع لا يقدم جدولا بعشرة أسماء ولا يوضح نطاق العد، فالقائمة ثمانية أسماء فقط ولم يكتمل الترتيب العاشر."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-21",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "مانشستر سيتي",
+    "awayTeamAr": "فولهام",
+    "homeScore": 1,
+    "awayScore": 1,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الإنجليزي، الدرجة الثانية (التشامبيونشيب)",
+    "season": "2021/22",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول الألقاب. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Bernd Leno",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Kenny Tete",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Calvin Bassey",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jorge Cuenca",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Joachim Andersen",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Harrison Reed",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Gonzalo García",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "César Palacios",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Rodrigo Muniz",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Tom Cairney",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Kevin",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Oscar Bobb",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Hugo Larsson",
+        "number": 15,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Sander Berge",
+        "number": 16,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Alex Iwobi",
+        "number": 17,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Jonah Kusi-Asare",
+        "number": 18,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Shea Charles",
+        "number": 19,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Manuel Ángel",
+        "number": 20,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Timothy Castagne",
+        "number": 21,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "David Affengruber",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Benjamin Lecomte",
+        "number": 23,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Josh King",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ryan Sessegnon",
+        "number": 30,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Emile Smith Rowe",
+        "number": 32,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Antonee Robinson",
+        "number": 33,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Chibby Nwoko",
+        "number": 34,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Macaulay Zepa",
+        "number": 35,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Alex Borto",
+        "number": 36,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Dino Kaiser",
+        "number": 37,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Bradley Slade",
+        "number": 40,
+        "positionAr": "مدافع"
+      }
+    ]
+  },
+  "crest": {
+    "file": "fulham.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Fulham: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Fulham_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Fulham: honours",
+      "url": "https://en.wikipedia.org/wiki/Fulham_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Fulham F.C. records and statistics: goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Manchester City 1-1 Fulham",
+      "url": "https://www.premierleague.com/match/129030",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "2021-22 EFL Championship",
+      "url": "https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Championship",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/34/Fulham/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t54.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

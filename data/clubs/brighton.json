@@ -1,0 +1,443 @@
+{
+  "id": "brighton",
+  "nameAr": "برايتون",
+  "nameEn": "Brighton & Hove Albion",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق.",
+    "قائمة الهدافين سبعة أسماء فقط في المرجع، وليست أول عشرة."
+  ],
+  "history": {
+    "textAr": "تأسس برايتون آند هوف ألبيون عام 1901 ويلعب على ملعب فالمر منذ 2011، بعد أن لعب معظم القرن العشرين على جولدستون جراوند. انتُخب لدوري كرة القدم عام 1920، ولعب في الدرجة الأولى بين 1979 و1983 وبلغ نهائي كأس الاتحاد 1983، وخسر أمام مانشستر يونايتد بعد إعادة. في أواخر التسعينيات كان في الدرجة الرابعة ويعاني مشاكل مالية. ألقابه الوطنية هي الدرع الخيرية 1910 وألقاب الدرجتين الثالثة والرابعة. ويلعب في دوري المؤتمر الأوروبي 2026/27.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 3,
+        "seasons": [
+          "1957/58",
+          "2001/02",
+          "2010/11"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الرابعة",
+        "count": 2,
+        "seasons": [
+          "1964/65",
+          "2000/01"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدرع الخيرية",
+        "count": 1,
+        "seasons": [
+          "1910"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "دوري الجنوب",
+        "count": 1,
+        "seasons": [
+          "1909/10"
+        ],
+        "noteAr": "دوري تاريخي خارج دوري كرة القدم؛ لا يحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. وصافة الدرجة الثانية (1978/79 و2016/17) ووصافة كأس الاتحاد 1983 غير محسوبة. كأس ساسكس المحلية لا تحسب."
+  },
+  "topScorers": {
+    "scopeAr": "المباريات الرسمية الاحترافية فقط بحسب جدول المرجع. كوك هو الهداف المعتمد رسميا من النادي.",
+    "asOf": "2026-11-29",
+    "complete": false,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "تومي كوك",
+        "nameEn": "Tommy Cook",
+        "goals": 123,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "جلين موراي",
+        "nameEn": "Glenn Murray",
+        "goals": 111,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "كيت نابير",
+        "nameEn": "Kit Napier",
+        "goals": 99,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "بيتر وارد",
+        "nameEn": "Peter Ward",
+        "goals": 95,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "بيرت ستيفنز",
+        "nameEn": "Bert Stephens",
+        "goals": 94,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "ألبرت ماندي",
+        "nameEn": "Albert Mundy",
+        "goals": 90,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "بوبي زامورا",
+        "nameEn": "Bobby Zamora",
+        "goals": 90,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "جدول المرجع يعرض سبعة أسماء فقط (حتى التعادل على المركز السادس). ستيفنز سجل 174 هدفا في 1935-1948، منها 86 في الدوري و94 في المباريات الرسمية بحسب الجدول والباقي في زمن الحرب."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-26",
+    "competitionAr": "دوري المؤتمر الأوروبي (مرحلة الدوري)",
+    "homeTeamAr": "برايتون",
+    "awayTeamAr": "أونيفرسيتاتيا كرايوفا",
+    "homeScore": 4,
+    "awayScore": 0,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في كل المسابقات وقت الفحص (بعد آخر مباراة لها في الدوري)؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة (الدوري الأول)",
+    "season": "2010/11",
+    "wonOn": null,
+    "noteAr": "أحدث لقب وطني في جدول الألقاب. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Bart Verbruggen",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Jaouen Hadjam",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Pascal Struijk",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Lewis Dunk",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Kaoru Mitoma",
+        "number": 7,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jack Hinshelwood",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Georginio Rutter",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Yankuba Minteh",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Promise David",
+        "number": 12,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Pascal Groß",
+        "number": 13,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Chema Andrés",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ibrahim Osman",
+        "number": 15,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Charalampos Kostoulas",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Costinha",
+        "number": 20,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Olivier Boscagli",
+        "number": 21,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jason Steele",
+        "number": 23,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Ferdi Kadıoğlu",
+        "number": 24,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Diego Gómez",
+        "number": 25,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Yasin Ayari",
+        "number": 26,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Mats Wieffer",
+        "number": 27,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Evan Ferguson",
+        "number": 28,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Maxim De Cuyper",
+        "number": 29,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Michael Svoboda",
+        "number": 30,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Matt O'Riley",
+        "number": 33,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Malick Yalcouyé",
+        "number": 35,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Zadok Yohanna",
+        "number": 36,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Tom McGill",
+        "number": 38,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Femi Azeez",
+        "number": 39,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Luka Vuskovic",
+        "number": 44,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "George Munday",
+        "number": 46,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Nehemiah Oriola",
+        "number": 49,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Shane Nti",
+        "number": 51,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Younes Ibrahim",
+        "number": 59,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Steven Hall",
+        "number": 61,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Brajan Gruda",
+        "number": null,
+        "positionAr": "لاعب وسط"
+      }
+    ]
+  },
+  "crest": {
+    "file": "brighton.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Brighton & Hove Albion: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Brighton & Hove Albion: honours",
+      "url": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Brighton & Hove Albion F.C. records and statistics: top goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Brighton & Hove Albion 4-0 Universitatea Craiova",
+      "url": "https://www.uefa.com/uefaconferenceleague/match/2050368/",
+      "publisher": "UEFA",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "تقرير المباراة في موقع الاتحاد الأوروبي."
+    },
+    {
+      "id": "final",
+      "title": "2010-11 Football League One",
+      "url": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Football_League_One",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t36.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

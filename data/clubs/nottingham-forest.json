@@ -1,0 +1,512 @@
+{
+  "id": "nottingham-forest",
+  "nameAr": "نوتنجهام فورست",
+  "nameEn": "Nottingham Forest",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق."
+  ],
+  "history": {
+    "textAr": "تأسس نوتنجهام فورست عام 1865 ويلعب على ملعب سيتي جراوند منذ 1898. فاز بكأس أوروبا مرتين (1978/79 و1979/80) وبالسوبر الأوروبي 1979، وهو النادي الوحيد في أوروبا الذي فاز بكأس أوروبا أو دوري الأبطال أكثر من مرات فوزه بالدوري المحلي، الذي أحرزه مرة واحدة. وفاز أيضا بكأس الاتحاد مرتين وكأس الرابطة أربع مرات والدرع الخيرية مرة. أنجح فتراته كانت بقيادة براين كلوف وبيتر تايلور في أواخر السبعينيات وأوائل الثمانينيات.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الأولى / الممتاز",
+        "count": 1,
+        "seasons": [
+          "1977/78"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس أوروبا",
+        "count": 2,
+        "seasons": [
+          "1978/79",
+          "1979/80"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الإنجليزي",
+        "count": 2,
+        "seasons": [
+          "1897/98",
+          "1958/59"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الرابطة الإنجليزية",
+        "count": 4,
+        "seasons": [
+          "1977/78",
+          "1978/79",
+          "1988/89",
+          "1989/90"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الأوروبي",
+        "count": 1,
+        "seasons": [
+          "1979"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدرع الخيرية",
+        "count": 1,
+        "seasons": [
+          "1978"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الأعضاء الكاملة",
+        "count": 2,
+        "seasons": [
+          "1988/89",
+          "1991/92"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 3,
+        "seasons": [
+          "1906/07",
+          "1921/22",
+          "1997/98"
+        ],
+        "noteAr": "صعود 1976/77 وملحق 2022 لا يحسبان ألقابا.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 1,
+        "seasons": [
+          "1950/51"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "دوري فوتبول ألاينس",
+        "count": 1,
+        "seasons": [
+          "1891/92"
+        ],
+        "noteAr": "دوري تاريخي خارج دوري كرة القدم؛ لا يحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الكأس الأنجلو اسكتلندية",
+        "count": 1,
+        "seasons": [
+          "1976/77"
+        ],
+        "noteAr": "بطولة صغيرة؛ لا تحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "بطولة المئوية لدوري كرة القدم",
+        "count": 1,
+        "seasons": [
+          "1988"
+        ],
+        "noteAr": "بطولة احتفالية؛ لا تحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. وصيف الإنتركونتيننتال 1980 غير محسوب."
+  },
+  "topScorers": {
+    "scopeAr": "المباريات الرسمية الاحترافية فقط (الدوري والكؤوس والمسابقات الأخرى) بحسب جدول المرجع.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "جرينفيل موريس",
+        "nameEn": "Grenville Morris",
+        "goals": 217,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "نايجل كلوف",
+        "nameEn": "Nigel Clough",
+        "goals": 131,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "والي أردرون",
+        "nameEn": "Wally Ardron",
+        "goals": 124,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "جوني دنت",
+        "nameEn": "Johnny Dent",
+        "goals": 122,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "إيان ستوري مور",
+        "nameEn": "Ian Storey-Moore",
+        "goals": 118,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "إينوك ويست",
+        "nameEn": "Enoch West",
+        "goals": 100,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "جاري بيرتلز",
+        "nameEn": "Garry Birtles",
+        "goals": 96,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "إيان باوير",
+        "nameEn": "Ian Bowyer",
+        "goals": 96,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "جون روبرتسون",
+        "nameEn": "John Robertson",
+        "goals": 95,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "تومي ويلسون",
+        "nameEn": "Tommy Wilson",
+        "goals": 89,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": ""
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-27",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "نوتنجهام فورست",
+    "awayTeamAr": "تشيلسي",
+    "homeScore": 3,
+    "awayScore": 2,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "كأس الأعضاء الكاملة",
+    "season": "1991/92",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول الألقاب. آخر لقب كبير هو كأس الرابطة 1989/90. تاريخ النهائي غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Ousmane Diomande",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Neco Williams",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Murillo",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ibrahim Sangaré",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Callum Hudson-Odoi",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Nicolás Domínguez",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Chris Wood",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Morgan Gibbs-White",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Igor Jesus",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "John Victor",
+        "number": 12,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Dan Ndoye",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Arnaud Kalimuendo",
+        "number": 15,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Liam Delap",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Xaver Schlager",
+        "number": 21,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ryan Yates",
+        "number": 22,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jair Cunha",
+        "number": 23,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "James McAtee",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Luca Netz",
+        "number": 25,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Matz Sels",
+        "number": 26,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Daniel Muñoz",
+        "number": 27,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nikola Milenkovic",
+        "number": 31,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Steven Benda",
+        "number": 33,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Ola Aina",
+        "number": 34,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nicolò Savona",
+        "number": 37,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Douglas Luiz",
+        "number": null,
+        "positionAr": "لاعب وسط"
+      }
+    ]
+  },
+  "crest": {
+    "file": "nottingham-forest.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Nottingham Forest: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Nottingham Forest: honours",
+      "url": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Nottingham Forest F.C. records and statistics: top ten goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Nottingham Forest 3-2 Chelsea",
+      "url": "https://www.premierleague.com/match/129041",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "1991-92 Full Members' Cup",
+      "url": "https://en.wikipedia.org/wiki/1991%E2%80%9392_Full_Members%27_Cup",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t17.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}
