@@ -12,15 +12,15 @@
       "competitionAr": "الدوري الإنجليزي الممتاز",
       "season": "2026/27",
       "clubAr": "ليفربول",
-      "appearances": 9,
-      "goals": 2,
+      "appearances": 10,
+      "goals": 3,
       "assists": 1,
-      "through": "2026-11-22",
-      "checkedAt": "2026-11-23T19:56:46+02:00",
+      "through": "2026-11-29",
+      "checkedAt": "2026-11-29T18:04:01+02:00",
       "sourceIds": [
-        "stats-current"
+        "pl-stats"
       ],
-      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة مانشستر يونايتد في 22 نوفمبر 2026. لا تشمل الكؤوس أو البطولات الأوروبية أو المنتخب."
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة إيفرتون في 29 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
     }
   ],
   "id": "dominik-szoboszlai",
@@ -82,6 +82,11 @@
       "id": "stats-current",
       "title": "FBref: أرقام الدوري الإنجليزي 2026/27 المحدثة",
       "url": "https://fbref.com/en/squads/822bd0ba/Liverpool-Stats"
+    },
+    {
+      "id": "pl-stats",
+      "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
+      "url": "https://www.premierleague.com/stats"
     }
   ],
   "career": [

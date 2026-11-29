@@ -71,6 +71,11 @@
       "id": "match",
       "title": "توتنهام: تقرير مباراة إبسويتش",
       "url": "https://www.tottenhamhotspur.com/news/1267151/williams-barnett-and-solanke-combine-to-see-off-ipswich"
+    },
+    {
+      "id": "pl-stats",
+      "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
+      "url": "https://www.premierleague.com/stats"
     }
   ],
   "stats": [
@@ -78,16 +83,15 @@
       "competitionAr": "الدوري الإنجليزي الممتاز",
       "season": "2026/27",
       "clubAr": "توتنهام",
-      "appearances": 3,
+      "appearances": 4,
       "goals": 1,
       "assists": 1,
-      "through": "2026-11-21",
-      "checkedAt": "2026-11-25T18:05:00+02:00",
+      "through": "2026-11-29",
+      "checkedAt": "2026-11-29T18:04:01+02:00",
       "sourceIds": [
-        "stats",
-        "match"
+        "pl-stats"
       ],
-      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة إبسويتش تاون في 21 نوفمبر 2026. لا تشمل الكؤوس أو البطولات الأوروبية أو المنتخب."
+      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة سندرلاند في 29 نوفمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
     }
   ],
   "photo": {
