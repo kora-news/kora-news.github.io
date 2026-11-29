@@ -1,0 +1,483 @@
+{
+  "id": "sunderland",
+  "nameAr": "سندرلاند",
+  "nameEn": "Sunderland",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق.",
+    "قائمة الهدافين خمسة أسماء فقط في المرجع."
+  ],
+  "history": {
+    "textAr": "تأسس سندرلاند عام 1879، وفاز بستة ألقاب في الدرجة الأولى (1892 و1893 و1895 و1902 و1913 و1936)، وبكأس الاتحاد مرتين (1937 و1973) وبالدرع الخيرية 1936. يلعب على ملعب ستاديوم أوف لايت منذ 1997 بعد أن انتقل من روكر بارك، وبينه وبين نيوكاسل يونايتد ديربي التاين والوير منذ 1898. ويلعب الدوري الأوروبي 2026/27.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الأولى / الممتاز",
+        "count": 6,
+        "seasons": [
+          "1891/92",
+          "1892/93",
+          "1894/95",
+          "1901/02",
+          "1912/13",
+          "1935/36"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 5,
+        "seasons": [
+          "1975/76",
+          "1995/96",
+          "1998/99",
+          "2004/05",
+          "2006/07"
+        ],
+        "noteAr": "ملاحق الصعود 1990 و2025 لا تحسب ألقابا.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 1,
+        "seasons": [
+          "1987/88"
+        ],
+        "noteAr": "ملحق 2022 لا يحسب لقبا.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الإنجليزي",
+        "count": 2,
+        "seasons": [
+          "1936/37",
+          "1972/73"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدرع الخيرية",
+        "count": 1,
+        "seasons": [
+          "1936"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس EFL Trophy",
+        "count": 1,
+        "seasons": [
+          "2020/21"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "درع شريف لندن الخيرية",
+        "count": 1,
+        "seasons": [
+          "1903"
+        ],
+        "noteAr": "مسابقة تاريخية.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "بطولة العالم لكرة القدم (تاريخية)",
+        "count": 3,
+        "seasons": [
+          "1892",
+          "1893",
+          "1895"
+        ],
+        "noteAr": "مباريات ودية بين أبطال الدوريين الإنجليزي والاسكتلندي؛ لا تحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. الوصافات غير محسوبة."
+  },
+  "topScorers": {
+    "scopeAr": "المباريات الرسمية فقط بحسب جدول المرجع.",
+    "asOf": "2026-11-29",
+    "complete": false,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "بوبي غورني",
+        "nameEn": "Bobby Gurney",
+        "goals": 228,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "تشارلي بوكان",
+        "nameEn": "Charlie Buchan",
+        "goals": 222,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "ديف هاليداي",
+        "nameEn": "Dave Halliday",
+        "goals": 165,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "جورج هولي",
+        "nameEn": "George Holley",
+        "goals": 159,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "جوني كامبل",
+        "nameEn": "Johnny Campbell",
+        "goals": 154,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "جدول المرجع يعرض خمسة أسماء فقط، فلم يكتمل ترتيب العشرة الأوائل."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-26",
+    "competitionAr": "الدوري الأوروبي (مرحلة الدوري)",
+    "homeTeamAr": "سندرلاند",
+    "awayTeamAr": "ياجيلونيا بياليستوك",
+    "homeScore": 1,
+    "awayScore": 1,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في كل المسابقات وقت الفحص (بعد آخر مباراة لها في الدوري)؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "كأس EFL Trophy",
+    "season": "2020/21",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول الألقاب. تاريخ النهائي غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Kevin Danso",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Dan Ballard",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Dayann Méthalie",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Chemsdine Talbi",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Alan Browne",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Brian Brobbey",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Nilson Angulo",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Chris Rigg",
+        "number": 11,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Thomas Meunier",
+        "number": 12,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Luke O'Nien",
+        "number": 13,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Romaine Mundle",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Omar Alderete",
+        "number": 15,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Reinildo Mandava",
+        "number": 17,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Wilson Isidor",
+        "number": 18,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Habib Diarra",
+        "number": 19,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nordi Mukiele",
+        "number": 20,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Simon Moore",
+        "number": 21,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Robin Roefs",
+        "number": 22,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Noah Sadiki",
+        "number": 27,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Enzo Le Fée",
+        "number": 28,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jules Ahoka",
+        "number": 29,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Melker Ellborg",
+        "number": 31,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Trai Hume",
+        "number": 32,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Granit Xhaka",
+        "number": 34,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jocelin Ta Bi",
+        "number": 37,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Malick Fofana",
+        "number": 39,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Jack Whittaker",
+        "number": 40,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Aji Alese",
+        "number": 42,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Abdoullah Ba",
+        "number": 46,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Trey Samuel-Ogunsuyi",
+        "number": 47,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Jenson Jones",
+        "number": 48,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Felix Scott",
+        "number": 49,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Juan Angulo",
+        "number": 50,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Tymur Tutierov",
+        "number": 57,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Joe Cowan",
+        "number": 60,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Tom Proctor",
+        "number": 77,
+        "positionAr": "لاعب وسط"
+      }
+    ]
+  },
+  "crest": {
+    "file": "sunderland.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Sunderland: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Sunderland: honours",
+      "url": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Sunderland A.F.C. records and statistics: top goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Sunderland 1-1 Jagiellonia Białystok",
+      "url": "https://www.uefa.com/uefaeuropaleague/match/2050140/",
+      "publisher": "UEFA",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "تقرير المباراة في موقع الاتحاد الأوروبي."
+    },
+    {
+      "id": "final",
+      "title": "2021 EFL Trophy final",
+      "url": "https://en.wikipedia.org/wiki/2021_EFL_Trophy_final",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/29/Sunderland/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t56.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

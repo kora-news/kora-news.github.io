@@ -1,0 +1,432 @@
+{
+  "id": "bournemouth",
+  "nameAr": "بورنموث",
+  "nameEn": "AFC Bournemouth",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق.",
+    "نطاق عد الهدافين غير مذكور صراحة في المرجع."
+  ],
+  "history": {
+    "textAr": "تأسس بورنموث عام 1899 باسم بوسكومب، وتبنى اسمه الحالي عام 1971، ويلعب على ملعب دين كورت منذ 1910. انتُخب لدوري كرة القدم عام 1923 وبقي 35 عاما في الدرجة الثالثة جنوب. فاز بكأس الأعضاء المنتسبين 1983/84 وبدوري الدرجة الثالثة 1986/87، وبالتشامبيونشيب 2014/15. ويلعب الدوري الأوروبي 2026/27.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية (التشامبيونشيب)",
+        "count": 1,
+        "seasons": [
+          "2014/15"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 1,
+        "seasons": [
+          "1986/87"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الأعضاء المنتسبين / كأس دوري المحترفين",
+        "count": 1,
+        "seasons": [
+          "1983/84"
+        ],
+        "noteAr": "تُعرف اليوم بكأس EFL Trophy.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الدرجة الثالثة جنوب",
+        "count": 1,
+        "seasons": [
+          "1945/46"
+        ],
+        "noteAr": "مسابقة إقليمية زمن الحرب؛ لا تحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. الوصافات وملاحق الصعود غير محسوبة."
+  },
+  "topScorers": {
+    "scopeAr": "جدول الهدافين في صفحة الأرقام القياسية للنادي، ولا يحدد المرجع نطاق المسابقات صراحة.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "رون إير",
+        "nameEn": "Ron Eyre",
+        "goals": 229,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "تيد ماكدوجال",
+        "nameEn": "Ted MacDougall",
+        "goals": 142,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "ستيف فليتشر",
+        "nameEn": "Steve Fletcher",
+        "goals": 122,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "جيمس هايتر",
+        "nameEn": "James Hayter",
+        "goals": 108,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "بريت بيتمان",
+        "nameEn": "Brett Pitman",
+        "goals": 102,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "ديكي داوست",
+        "nameEn": "Dickie Dowsett",
+        "goals": 85,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "ستان نيوشام",
+        "nameEn": "Stan Newsham",
+        "goals": 78,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "دومينيك سولانكي",
+        "nameEn": "Dominic Solanke",
+        "goals": 77,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "دوج ماكجيبون",
+        "nameEn": "Doug McGibbon",
+        "goals": 68,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "جاك كروس",
+        "nameEn": "Jack Cross",
+        "goals": 67,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": ""
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-26",
+    "competitionAr": "الدوري الأوروبي (مرحلة الدوري)",
+    "homeTeamAr": "سيلتا فيغو",
+    "awayTeamAr": "بورنموث",
+    "homeScore": 1,
+    "awayScore": 2,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في كل المسابقات وقت الفحص (بعد آخر مباراة لها في الدوري)؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الإنجليزي، الدرجة الثانية (التشامبيونشيب)",
+    "season": "2014/15",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول الألقاب. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Djordje Petrovic",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Julián Araujo",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Adrien Truffert",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Lewis Cook",
+        "number": 4,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "James Hill",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Julio Soler",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "David Brooks",
+        "number": 7,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Alex Scott",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Evanilson",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ryan Christie",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ben Gannon-Doak",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Tyler Adams",
+        "number": 12,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "António Silva",
+        "number": 14,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Adam Smith",
+        "number": 15,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Marcus Tavernier",
+        "number": 16,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Fraser Forster",
+        "number": 17,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Bafodé Diakité",
+        "number": 18,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Justin Kluivert",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Michele Di Gregorio",
+        "number": 20,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Amine Adli",
+        "number": 21,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Juanlu Sánchez",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Alex Tóth",
+        "number": 27,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Max Aarons",
+        "number": 28,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Daniel Jebbison",
+        "number": 29,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Álvaro Rodríguez",
+        "number": 30,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Rayan",
+        "number": 37,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Veljko Milosavljevic",
+        "number": 44,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Mack Allan",
+        "number": 55,
+        "positionAr": "حارس مرمى"
+      }
+    ]
+  },
+  "crest": {
+    "file": "bournemouth.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "AFC Bournemouth: history and overview",
+      "url": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "AFC Bournemouth: honours",
+      "url": "https://en.wikipedia.org/wiki/AFC_Bournemouth#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of AFC Bournemouth records and statistics: top goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Celta Vigo 1-2 Bournemouth",
+      "url": "https://www.uefa.com/uefaeuropaleague/match/2050141/",
+      "publisher": "UEFA",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "تقرير المباراة في موقع الاتحاد الأوروبي."
+    },
+    {
+      "id": "final",
+      "title": "2014-15 Football League Championship",
+      "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Championship",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t91.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

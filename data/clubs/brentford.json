@@ -1,0 +1,429 @@
+{
+  "id": "brentford",
+  "nameAr": "برينتفورد",
+  "nameEn": "Brentford",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق.",
+    "جدول الهدافين في المرجع محدث حتى 28 مايو 2023 فقط."
+  ],
+  "history": {
+    "textAr": "تأسس برينتفورد عام 1889 ولعب على ملعب جريفين بارك منذ 1904 قبل الانتقال إلى ملعب برينتفورد كوميونيتي عام 2020. انتُخب لدوري كرة القدم عام 1920. فاز بدوري الدرجة الثالثة جنوب 1932/33 وبالدرجة الثانية 1934/35، وبلغ المركز الخامس في الدرجة الأولى 1935/36 وهو أعلى مركز له. وفاز لاحقا بدوري الدرجة الرابعة ثلاث مرات (1962/63 و1998/99 و2008/09) وبالدرجة الثالثة 1991/92.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 1,
+        "seasons": [
+          "1934/35"
+        ],
+        "noteAr": "ملحق الصعود 2021 لا يحسب لقبا.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 2,
+        "seasons": [
+          "1932/33",
+          "1991/92"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الرابعة",
+        "count": 3,
+        "seasons": [
+          "1962/63",
+          "1998/99",
+          "2008/09"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. ألقاب لندن وميدلسكس وجنوب إنجلترا المحلية والحربية لا تُدرج. الوصافات في كأس EFL Trophy غير محسوبة."
+  },
+  "topScorers": {
+    "scopeAr": "المباريات الرسمية فقط بحسب جدول المرجع.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "جيم تاورز",
+        "nameEn": "Jim Towers",
+        "goals": 163,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "جورج فرانسيس",
+        "nameEn": "George Francis",
+        "goals": 136,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "جاك هوليداي",
+        "nameEn": "Jack Holliday",
+        "goals": 121,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "جاري بليسيت",
+        "nameEn": "Gary Blissett",
+        "goals": 105,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "ديف ماكولوك",
+        "nameEn": "Dave McCulloch",
+        "goals": 90,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "بيلي لين",
+        "nameEn": "Billy Lane",
+        "goals": 89,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "لويد أووسو",
+        "nameEn": "Lloyd Owusu",
+        "goals": 87,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "جاك لين",
+        "nameEn": "Jack Lane",
+        "goals": 86,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "بيلي سكوت",
+        "nameEn": "Billy Scott",
+        "goals": 86,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "أيدريس هوبكنز",
+        "nameEn": "Idris Hopkins",
+        "goals": 80,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "جدول المرجع محدث حتى مباراة 28 مايو 2023، فلا يشمل ما بعدها."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-28",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "مانشستر يونايتد",
+    "awayTeamAr": "برينتفورد",
+    "homeScore": 0,
+    "awayScore": 4,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الإنجليزي، الدرجة الرابعة",
+    "season": "2008/09",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول الألقاب. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Caoimhín Kelleher",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Aaron Hickey",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Rico Henry",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Sepp van den Berg",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Yehor Yarmoliuk",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Kevin Schade",
+        "number": 7,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Mathias Jensen",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Igor Thiago",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Josh Dasilva",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Dango Ouattara",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Hákon Valdimarsson",
+        "number": 12,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Callum Wilson",
+        "number": 13,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Fábio Carvalho",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Antoni Milambo",
+        "number": 17,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Mamadou Sangaré",
+        "number": 18,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jaidon Anthony",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Kristoffer Ajer",
+        "number": 20,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nathan Collins",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Keane Lewis-Potter",
+        "number": 23,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Mikkel Damsgaard",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "El Hadji Malick Diouf",
+        "number": 25,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Vitaly Janelt",
+        "number": 27,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ellery Balcombe",
+        "number": 31,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Michael Kayode",
+        "number": 33,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Kim Ji-Soo",
+        "number": 36,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Gustavo Nunes",
+        "number": 39,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Jannik Schuster",
+        "number": 44,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Kaye Furo",
+        "number": 47,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Benjamin Fredrick",
+        "number": 48,
+        "positionAr": "مدافع"
+      }
+    ]
+  },
+  "crest": {
+    "file": "brentford.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Brentford: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Brentford_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Brentford: honours",
+      "url": "https://en.wikipedia.org/wiki/Brentford_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Brentford F.C. records and statistics: top goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Brentford_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Manchester United 0-4 Brentford",
+      "url": "https://www.premierleague.com/match/129040",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "2008-09 Football League Two",
+      "url": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Football_League_Two",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/130/Brentford/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t94.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

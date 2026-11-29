@@ -1492,6 +1492,118 @@
         }
       ],
       "noteAr": "يشمل الدرجتين الثانية والثالثة وكأس الأعضاء الكاملة، ولا يشمل البطولات الإقليمية ولا ملاحق الصعود."
+    },
+    {
+      "id": "bournemouth",
+      "total": 3,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/AFC_Bournemouth#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/AFC_Bournemouth#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الأعضاء المنتسبين / كأس EFL Trophy",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/AFC_Bournemouth#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجتين الثانية والثالثة وكأس الأعضاء المنتسبين، ولا يشمل كأس الدرجة الثالثة جنوب الإقليمية."
+    },
+    {
+      "id": "brentford",
+      "total": 6,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Brentford_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Brentford_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الرابعة",
+          "count": 3,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Brentford_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجات الثانية والثالثة والرابعة، ولا يشمل البطولات الإقليمية ولا ملحق الصعود 2021."
+    },
+    {
+      "id": "sunderland",
+      "total": 17,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الأولى والممتاز",
+          "count": 6,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Sunderland_A.F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 5,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Sunderland_A.F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Sunderland_A.F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الإنجليزي",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Sunderland_A.F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدرع الخيرية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Sunderland_A.F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس EFL Trophy",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Sunderland_A.F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "درع شريف لندن الخيرية",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Sunderland_A.F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجتين الثانية والثالثة وكأس EFL Trophy ودرع شريف لندن، ولا يشمل بطولة العالم التاريخية الودية ولا ملاحق الصعود."
     }
   ]
 }
