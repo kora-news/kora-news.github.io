@@ -1,0 +1,441 @@
+{
+  "id": "hull-city",
+  "nameAr": "هال سيتي",
+  "nameEn": "Hull City",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق.",
+    "قائمة الهدافين أهداف دوري فقط."
+  ],
+  "history": {
+    "textAr": "تأسس هال سيتي عام 1904 وانضم إلى دوري كرة القدم بعد عام. يلعب على ملعب إم كيه إم منذ 2002 بعد أن غادر بووثفيري بارك، ولقبه \"النمور\" بسبب قمصانه السوداء والكهرمانية. فاز بدوري الدرجة الثالثة شمال 1932/33 و1948/49، وبالدرجة الثالثة 1965/66 و2020/21. وصعد عبر ملحق الدرجة الثانية أعوام 2008 و2016 و2026، وبلغ نهائي كأس الاتحاد 2013/14 وخسره.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 4,
+        "seasons": [
+          "1932/33",
+          "1948/49",
+          "1965/66",
+          "2020/21"
+        ],
+        "noteAr": "تشمل الدرجة الثالثة شمال.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. لا ألقاب كبرى للنادي. الوصافات وملاحق الصعود (2008 و2016 و2026) وكأس واتني غير محسوبة."
+  },
+  "topScorers": {
+    "scopeAr": "أهداف الدوري فقط بحسب جدول المرجع، لا كل المسابقات.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "كريس تشيلتون",
+        "nameEn": "Chris Chilton",
+        "goals": 193,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "كين واجستاف",
+        "nameEn": "Ken Wagstaff",
+        "goals": 173,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "بادي ميلز",
+        "nameEn": "Paddy Mills",
+        "goals": 101,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "جون سميث",
+        "nameEn": "John Smith",
+        "goals": 98,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "كيث إدواردز",
+        "nameEn": "Keith Edwards",
+        "goals": 86,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "سامي ستيفنز",
+        "nameEn": "Sammy Stevens",
+        "goals": 84,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "بيل برادبري",
+        "nameEn": "Bill Bradbury",
+        "goals": 82,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "كين هوتون",
+        "nameEn": "Ken Houghton",
+        "goals": 79,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "دوج كلارك",
+        "nameEn": "Doug Clarke",
+        "goals": 79,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "آرثر تمبل",
+        "nameEn": "Arthur Temple",
+        "goals": 77,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 11,
+        "nameAr": "دين ويندس",
+        "nameEn": "Dean Windass",
+        "goals": 77,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "الجدول أهداف دوري فقط، وفيه تعادل في المركز الثامن والعاشر فذُكر 11 اسما."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-22",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "هال سيتي",
+    "awayTeamAr": "برايتون",
+    "homeScore": 2,
+    "awayScore": 0,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+    "season": "2020/21",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول الألقاب. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Jack Butland",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Lewie Coyle",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ryan Giles",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Charlie Hughes",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Hidemasa Morita",
+        "number": 5,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Semi Ajayi",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Sorba Thomas",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Eliot Matazo",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Oliver McBurnie",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Mohamed Belloumi",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Joe Gelhardt",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Dillon Phillips",
+        "number": 12,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Jens Hjertø-Dahl",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "John Egan",
+        "number": 15,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Paddy McNair",
+        "number": 17,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Brooke Norton-Cuffy",
+        "number": 18,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Konstantinos Tzolakis",
+        "number": 19,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Óscar Zambrano",
+        "number": 20,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Elliot Stroud",
+        "number": 21,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Lucas Herrington",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Matt Targett",
+        "number": 23,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Darko Gyabi",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Matt Crooks",
+        "number": 25,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Kieran Dowell",
+        "number": 26,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Regan Slater",
+        "number": 27,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ilyas Ansah",
+        "number": 28,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Lucas Gourna-Douath",
+        "number": 29,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nobel Mendy",
+        "number": 32,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Abdülkadir Ömür",
+        "number": 33,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Christos Mouzakitis",
+        "number": 36,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Tim Iroegbunam",
+        "number": 42,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Robinio Vaz",
+        "number": 47,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Mohamed-Ali Cho",
+        "number": 50,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Archie Howard",
+        "number": 55,
+        "positionAr": "حارس مرمى"
+      }
+    ]
+  },
+  "crest": {
+    "file": "hull-city.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Hull City: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Hull City: honours",
+      "url": "https://en.wikipedia.org/wiki/Hull_City_A.F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Hull City A.F.C. records and statistics: most league goals",
+      "url": "https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Hull City 2-0 Brighton & Hove Albion",
+      "url": "https://www.premierleague.com/match/129028",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "2026 EFL Championship play-off final",
+      "url": "https://en.wikipedia.org/wiki/2026_EFL_Championship_play-off_final",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/41/Hull-City/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t88.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

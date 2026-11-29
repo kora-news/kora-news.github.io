@@ -1,0 +1,451 @@
+{
+  "id": "coventry-city",
+  "nameAr": "كوفنتري سيتي",
+  "nameEn": "Coventry City",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق.",
+    "جدول الهدافين محدث حتى 21 أبريل 2026 فقط."
+  ],
+  "history": {
+    "textAr": "تأسس كوفنتري سيتي عام 1883 باسم سينجرز، وتبنى اسمه الحالي عام 1898، وانتُخب لدوري كرة القدم عام 1919. فاز بكأس الاتحاد الإنجليزي 1986/87، وهو لقبه الكبير الوحيد، وبدوري الدرجة الثانية 1966/67 و2025/26، وبالدرجة الثالثة 1935/36 و1963/64 و2019/20. يرتدي اللون السماوي بشكل متواصل منذ 1962، ولقبه \"السكاي بلوز\".",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية (التشامبيونشيب)",
+        "count": 2,
+        "seasons": [
+          "1966/67",
+          "2025/26"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 3,
+        "seasons": [
+          "1935/36",
+          "1963/64",
+          "2019/20"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الإنجليزي",
+        "count": 1,
+        "seasons": [
+          "1986/87"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس EFL Trophy",
+        "count": 1,
+        "seasons": [
+          "2016/17"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الدرجة الثالثة جنوب",
+        "count": 1,
+        "seasons": [
+          "1935/36"
+        ],
+        "noteAr": "مسابقة إقليمية؛ لا تحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. الوصافات وملحق الصعود 2018 غير محسوبة، وألقاب برمنجهام الإقليمية وكأس الأضواء الكاشفة الجنوبي لا تُدرج."
+  },
+  "topScorers": {
+    "scopeAr": "كل المسابقات بحسب جدول المرجع.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "كلاري بورتون",
+        "nameEn": "Clarrie Bourton",
+        "goals": 182,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "ويليام ليك",
+        "nameEn": "William Lake",
+        "goals": 123,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "تيد روبرتس",
+        "nameEn": "Ted Roberts",
+        "goals": 87,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "فريد هربرت",
+        "nameEn": "Fred Herbert",
+        "goals": 85,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "راي سترو",
+        "nameEn": "Ray Straw",
+        "goals": 85,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "بيتر هيل",
+        "nameEn": "Peter Hill",
+        "goals": 77,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "جورج هدسون",
+        "nameEn": "George Hudson",
+        "goals": 75,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "ليزلي جونز",
+        "nameEn": "Leslie Jones",
+        "goals": 73,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "ديون دوبلن",
+        "nameEn": "Dion Dublin",
+        "goals": 72,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "جاري ماكشيفري",
+        "nameEn": "Gary McSheffrey",
+        "goals": 72,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "جدول المرجع محدث حتى مباراة 21 أبريل 2026، وفيه تعادل في المركز الرابع والتاسع."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-28",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "ليدز يونايتد",
+    "awayTeamAr": "كوفنتري سيتي",
+    "homeScore": 3,
+    "awayScore": 0,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الإنجليزي، الدرجة الثانية (التشامبيونشيب)",
+    "season": "2025/26",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول الألقاب. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Ethan Pinnock",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jay Dasilva",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Bobby Thomas",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jack Rudoni",
+        "number": 5,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Matt Grimes",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Tatsuhiro Sakamoto",
+        "number": 7,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Caleb Yirenkyi",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ellis Simms",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ephron Mason-Clark",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Haji Wright",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Stephen Mfuni",
+        "number": 12,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ben Wilson",
+        "number": 13,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Taiwo Awoniyi",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Frank Onyeka",
+        "number": 16,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Loum Tchaouna",
+        "number": 17,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Carl Rushworth",
+        "number": 19,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Kaine Kesler-Hayden",
+        "number": 20,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jake Bidwell",
+        "number": 21,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Joël Latibeaudiere",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Brandon Thomas-Asante",
+        "number": 23,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Aurèle Amenda",
+        "number": 24,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Dan Bentley",
+        "number": 25,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Luke Woolfenden",
+        "number": 26,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Milan van Ewijk",
+        "number": 27,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Josh Eccles",
+        "number": 28,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Victor Torp",
+        "number": 29,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Yann Gboho",
+        "number": 34,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Gustavo Hamer",
+        "number": 38,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Sidiki Cherif",
+        "number": 49,
+        "positionAr": "مهاجم"
+      }
+    ]
+  },
+  "crest": {
+    "file": "coventry-city.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Coventry City: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Coventry_City_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Coventry City: honours",
+      "url": "https://en.wikipedia.org/wiki/Coventry_City_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Coventry City F.C. records and statistics: most goals",
+      "url": "https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Leeds United 3-0 Coventry City",
+      "url": "https://www.premierleague.com/match/129039",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "2025-26 EFL Championship",
+      "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Championship",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/5/Coventry-City/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t9.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}

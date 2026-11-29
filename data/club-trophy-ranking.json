@@ -1604,6 +1604,97 @@
         }
       ],
       "noteAr": "يشمل الدرجتين الثانية والثالثة وكأس EFL Trophy ودرع شريف لندن، ولا يشمل بطولة العالم التاريخية الودية ولا ملاحق الصعود."
+    },
+    {
+      "id": "coventry-city",
+      "total": 7,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Coventry_City_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 3,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Coventry_City_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الإنجليزي",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Coventry_City_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس EFL Trophy",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Coventry_City_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل الدرجتين الثانية والثالثة وكأس EFL Trophy، ولا يشمل كأس الدرجة الثالثة جنوب الإقليمية ولا ملحق الصعود."
+    },
+    {
+      "id": "ipswich-town",
+      "total": 8,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الأولى والممتاز",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثانية",
+          "count": 3,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 2,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الإنجليزي",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.#Honours"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الأوروبي",
+          "count": 1,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "يشمل كل الدرجات حتى الثالثة وكأس الاتحاد الإنجليزي وكأس الاتحاد الأوروبي، ولا يشمل كأس تكساكو ولا دوري الجنوب ولا ملحق الصعود."
+    },
+    {
+      "id": "hull-city",
+      "total": 4,
+      "items": [
+        {
+          "labelAr": "الدوري الإنجليزي، الدرجة الثالثة",
+          "count": 4,
+          "urls": [
+            "https://en.wikipedia.org/wiki/Hull_City_A.F.C.#Honours"
+          ]
+        }
+      ],
+      "noteAr": "ألقاب الدرجة الثالثة فقط؛ لا يشمل الوصافات ولا ملاحق الصعود."
     }
   ]
 }

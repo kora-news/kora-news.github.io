@@ -1,0 +1,482 @@
+{
+  "id": "ipswich-town",
+  "nameAr": "إيبسويتش تاون",
+  "nameEn": "Ipswich Town",
+  "leagueAr": "إنجلترا",
+  "checkedAt": "2026-11-29T11:12:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النبذة والألقاب والهدافون من مرجع غير رسمي (ويكيبيديا)، ولم تُقابل بصفحة ألقاب رسمية للنادي بعد.",
+    "سجل الأكثر تتويجا مع النادي غير موثق."
+  ],
+  "history": {
+    "textAr": "تأسس إيبسويتش تاون عام 1878 ولم يحترف إلا في 1936، وانتُخب لدوري كرة القدم عام 1938. فاز بالدوري الإنجليزي الممتاز 1961/62 في موسمه الأول بالدرجة الأولى، ووصيفا 1980/81 و1981/82، وبكأس الاتحاد 1978 وكأس الاتحاد الأوروبي 1981. يلعب على ملعب بورتمان رود منذ 1884، وبينه وبين نوريتش سيتي ديربي قديم.",
+    "sourceIds": [
+      "history",
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية مع الدرجات الأدنى والدروع؛ البطولات الإقليمية والمحلية والودية المذكورة في المرجع لا تُدرج ولا تُحسب.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الأولى",
+        "count": 1,
+        "seasons": [
+          "1961/62"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+        "count": 3,
+        "seasons": [
+          "1960/61",
+          "1967/68",
+          "1991/92"
+        ],
+        "noteAr": "ملحق الصعود 2000 لا يحسب لقبا.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإنجليزي، الدرجة الثالثة",
+        "count": 2,
+        "seasons": [
+          "1953/54",
+          "1956/57"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الإنجليزي",
+        "count": 1,
+        "seasons": [
+          "1977/78"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الأوروبي (يوروبا ليج حاليا)",
+        "count": 1,
+        "seasons": [
+          "1980/81"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس تكساكو",
+        "count": 1,
+        "seasons": [
+          "1972/73"
+        ],
+        "noteAr": "مسابقة ودية بين أندية إنجلترا واسكتلندا وأيرلندا؛ لا تحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "دوري الجنوب",
+        "count": 1,
+        "seasons": [
+          "1936/37"
+        ],
+        "noteAr": "مسابقة إقليمية؛ لا تحسب في المقارنة.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "المصدر مرجع غير رسمي. الوصافات وملحق الصعود غير محسوبة."
+  },
+  "topScorers": {
+    "scopeAr": "المباريات الرسمية فقط بحسب جدول المرجع.",
+    "asOf": "2026-11-29",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "راي كروفورد",
+        "nameEn": "Ray Crawford",
+        "goals": 218,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "جون وارك",
+        "nameEn": "John Wark",
+        "goals": 190,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "تيد فيليبس",
+        "nameEn": "Ted Phillips",
+        "goals": 181,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "توم جارنيز",
+        "nameEn": "Tom Garneys",
+        "goals": 143,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "بول مارينر",
+        "nameEn": "Paul Mariner",
+        "goals": 135,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "تريفور وايمارك",
+        "nameEn": "Trevor Whymark",
+        "goals": 104,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "إيريك جيتس",
+        "nameEn": "Eric Gates",
+        "goals": 96,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "تومي باركر",
+        "nameEn": "Tommy Parker",
+        "goals": 95,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "آلان برازيل",
+        "nameEn": "Alan Brazil",
+        "goals": 80,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "جيسون دوزيل",
+        "nameEn": "Jason Dozzell",
+        "goals": 72,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": ""
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-11-29",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحصي ألقاب كل لاعب مع النادي ويحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت. القسم يبقى مفتوحا حتى يوجد مصدر رسمي أو سجل مفصل."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-11-28",
+    "competitionAr": "الدوري الإنجليزي الممتاز",
+    "homeTeamAr": "إيبسويتش تاون",
+    "awayTeamAr": "أستون فيلا",
+    "homeScore": 2,
+    "awayScore": 2,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "آخر مباراة مكتملة في الدوري الإنجليزي الممتاز وقت الفحص؛ ليست نتيجة مباشرة. لقطة مؤرخة وليست خدمة تحديث حي.",
+    "sourceIds": [
+      "result"
+    ],
+    "checkedAt": "2026-11-29T11:12:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الإنجليزي، الدرجة الثانية",
+    "season": "1991/92",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول الألقاب. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "final"
+    ]
+  },
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-11-29T11:12:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Alex Palmer",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Darnell Furlong",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Leif Davis",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Cédric Kipré",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Azor Matusiwa",
+        "number": 5,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Issa Diop",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Abdul Fatawu Issahaku",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Sindre Egeli",
+        "number": 8,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Zian Flemming",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Julio Enciso",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jaden Philogene",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Florentino",
+        "number": 12,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jack Taylor",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Emersonn",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Kasey McAteer",
+        "number": 20,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Sasa Lukic",
+        "number": 23,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jacob Greaves",
+        "number": 24,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Exequiel Palacios",
+        "number": 25,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Dara O'Shea",
+        "number": 26,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "David Button",
+        "number": 27,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Christian Walton",
+        "number": 28,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Chuba Akpom",
+        "number": 29,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Marcelino Núñez",
+        "number": 32,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Anis Mehmeti",
+        "number": 33,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Kjell Scherpen",
+        "number": 37,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Daizen Maeda",
+        "number": 38,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Charlie Compton",
+        "number": 40,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Abdoul Ouattara",
+        "number": 42,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jack Clarke",
+        "number": 47,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Dan Neil",
+        "number": null,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jorja Fox",
+        "number": null,
+        "positionAr": "مدافع"
+      }
+    ]
+  },
+  "crest": {
+    "file": "ipswich-town.png",
+    "sourceIds": [
+      "club-crest"
+    ]
+  },
+  "sources": [
+    {
+      "id": "history",
+      "title": "Ipswich Town: history and overview",
+      "url": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "honors",
+      "title": "Ipswich Town: honours",
+      "url": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.#Honours",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "جدول الألقاب في المرجع؛ لم يُقابل بصفحة ألقاب رسمية للنادي."
+    },
+    {
+      "id": "scorers",
+      "title": "List of Ipswich Town F.C. records and statistics: top goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_Ipswich_Town_F.C._records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "result",
+      "title": "Ipswich Town 2-2 Aston Villa",
+      "url": "https://www.premierleague.com/match/129038",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "سجل المباراة في موقع الدوري الإنجليزي الممتاز."
+    },
+    {
+      "id": "final",
+      "title": "1981 UEFA Cup final",
+      "url": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": ""
+    },
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
+      "url": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "قائمة اللاعبين من واجهة بيانات الدوري الإنجليزي الممتاز الرسمية لموسم 2026/27."
+    },
+    {
+      "id": "club-crest",
+      "title": "شعار النادي من موقع الدوري الإنجليزي الممتاز",
+      "url": "https://resources.premierleague.com/premierleague/badges/100/t40.png",
+      "publisher": "Premier League",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-11-29T11:12:00+02:00",
+      "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    }
+  ]
+}
