@@ -151,6 +151,7 @@ function footer(rel) {
     <div class="footer-brand">${LOGO_SVG}<span>${SITE_NAME} <small>${SITE_NAME_LATIN}</small></span></div>
     <p>${SITE_DESC}</p>
     <a class="fb-link" href="${FB_PAGE}" target="_blank" rel="noopener">صفحتنا على فيسبوك</a>
+    <p><a href="${BASE_URL}/privacy.html">سياسة الخصوصية / Privacy Policy</a></p>
     <p class="copy">© ${new Date().getFullYear()} ${SITE_NAME} - جميع الحقوق محفوظة</p>
   </div>
 </footer>
@@ -279,6 +280,51 @@ const about = head('عن الموقع | ' + SITE_NAME, SITE_DESC, '', 'about.htm
 ` + footer('');
 fs.writeFileSync(path.join(DIST, 'about.html'), about);
 
+// privacy
+const privacy = head('سياسة الخصوصية | Privacy Policy | ' + SITE_NAME, 'سياسة الخصوصية لموقع كورة نيوز: لا حسابات ولا بيانات شخصية. Privacy policy for Kora News.', '', 'privacy.html') + header('', 'privacy') + `
+<main class="container">
+  <article class="post about" lang="ar" dir="rtl">
+    <h1>سياسة الخصوصية</h1>
+    <div class="post-body">
+      <p>آخر تحديث: 30 نوفمبر 2026.</p>
+      <p>${SITE_NAME} موقع أخبار كرة قدم. نحن لا نطلب منك أي بيانات شخصية ولا نجمعها عمدا.</p>
+      <h2>ما الذي نجمعه</h2>
+      <ul>
+        <li>لا توجد حسابات أو تسجيل دخول أو نماذج اشتراك أو تعليقات على الموقع.</li>
+        <li>لا نستخدم أدوات تحليلات أو إعلانات أو ملفات تعريف ارتباط (كوكيز) خاصة بنا.</li>
+        <li>الموقع مستضاف على GitHub Pages، وقد تسجل الاستضافة بيانات تقنية قياسية مثل عنوان الشبكة (IP) ونوع المتصفح ووقت الزيارة. هذه السجلات عند الجهة المستضيفة وليست لدينا، وتخضع لسياسة GitHub.</li>
+        <li>تُحمّل صفحاتنا خط Cairo من Google Fonts، فقد يستقبل هذا المزود عنوان الشبكة لزائر الموقع لتحميل الخط.</li>
+      </ul>
+      <h2>الروابط الخارجية</h2>
+      <p>تحتوي المقالات على روابط لمصادر خارجية وصفحتنا على فيسبوك. هذه المواقع لها سياسات خصوصية مستقلة لا نتحكم فيها.</p>
+      <h2>التواصل وحذف البيانات</h2>
+      <p>لا نحتفظ ببيانات شخصية عنك على الموقع، فلا يوجد ما نحذفه عادة. إذا راسلتنا عبر <a href="${FB_PAGE}" target="_blank" rel="noopener">صفحة Kora News على فيسبوك</a> وطلبت حذف رسالتك أو أي بيانات متعلقة بك لدينا، سنحذفها عند الطلب. لحذف بيانات تخص فيسبوك نفسه، استخدم إعدادات حسابك على فيسبوك.</p>
+      <p>قد نحدّث هذه السياسة، ويظهر تاريخ آخر تحديث أعلاه.</p>
+    </div>
+  </article>
+  <article class="post about" lang="en" dir="ltr" style="text-align:left">
+    <h1>Privacy Policy</h1>
+    <div class="post-body">
+      <p>Last updated: 30 November 2026.</p>
+      <p>${SITE_NAME_LATIN} is a football news website. We do not ask for personal data and do not collect it on purpose.</p>
+      <h2>What we collect</h2>
+      <ul>
+        <li>The site has no accounts, sign-in, subscription forms or comments.</li>
+        <li>We do not run our own analytics, advertising or cookies.</li>
+        <li>The site is hosted on GitHub Pages. The host may record standard technical logs such as IP address, browser type and visit time. Those logs are kept by the host, not by us, and fall under GitHub's policy.</li>
+        <li>Our pages load the Cairo font from Google Fonts, so that provider may receive a visitor's IP address to serve the font.</li>
+      </ul>
+      <h2>External links</h2>
+      <p>Articles link to outside sources and to our Facebook page. Those sites have their own privacy policies that we do not control.</p>
+      <h2>Contact and data deletion</h2>
+      <p>We hold no personal data about you on this site, so there is normally nothing to delete. If you message us through the <a href="${FB_PAGE}" target="_blank" rel="noopener">Kora News Facebook page</a> and ask us to delete your message or any data we hold about you, we will delete it on request. To delete data held by Facebook itself, use your Facebook account settings.</p>
+      <p>We may update this policy. The date above shows the latest update.</p>
+    </div>
+  </article>
+</main>
+` + footer('');
+fs.writeFileSync(path.join(DIST, 'privacy.html'), privacy);
+
 // 404
 const nf = head('الصفحة غير موجودة | ' + SITE_NAME, SITE_DESC, '') + header('', '') + `
 <main class="container"><article class="post about"><h1>الصفحة غير موجودة</h1><div class="post-body"><p>الرابط الذي تحاول الوصول إليه غير موجود. <a href="${BASE_URL}/">العودة للرئيسية</a></p></div></article></main>
@@ -302,6 +348,7 @@ fs.writeFileSync(path.join(DIST, 'feed.xml'), feed);
 const sm = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>${base}/</loc></url>
+<url><loc>${base}/privacy.html</loc></url>
 ${[...clubPages,...playerPages,...fixturePages].map(url=>`<url><loc>${base}/${url}</loc></url>`).join('\n')}
 ${posts.map(p => `<url><loc>${base}/posts/${p.slug}.html</loc></url>`).join('\n')}
 </urlset>`;
