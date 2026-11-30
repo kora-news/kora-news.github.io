@@ -233,6 +233,7 @@ const home = head(SITE_NAME + ' | أخبار الكرة العالمية', SITE_
 ` + '<script src="assets/news-search.js" defer></script>' + footer('');
 fs.writeFileSync(path.join(DIST, 'index.html'), home);
 fs.copyFileSync(path.join(ROOT,'assets/news-search.js'),path.join(DIST,'assets/news-search.js'));
+fs.cpSync(path.join(ROOT,'assets/video'),path.join(DIST,'assets/video'),{recursive:true});
 
 // post pages
 for (const p of posts) {
