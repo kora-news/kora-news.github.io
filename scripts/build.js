@@ -346,14 +346,22 @@ const feed = `<?xml version="1.0" encoding="UTF-8"?>
 ${posts.map(p => `<item><title>${esc(p.title)}</title><link>${base}/posts/${p.slug}.html</link><pubDate>${new Date(p.date).toUTCString()}</pubDate><description>${esc(p.excerpt || '')}</description></item>`).join('\n')}
 </channel></rss>`;
 fs.writeFileSync(path.join(DIST, 'feed.xml'), feed);
-const sm = `<?xml version="1.0" encoding="UTF-8"?>
+const smWrap = body => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>${base}/</loc></url>
-<url><loc>${base}/privacy.html</loc></url>
-${[...clubPages,...playerPages,...fixturePages].map(url=>`<url><loc>${base}/${url}</loc></url>`).join('\n')}
-${posts.map(p => `<url><loc>${base}/posts/${p.slug}.html</loc></url>`).join('\n')}
+${body}
 </urlset>`;
-fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sm);
+const smUrl = (url, lastmod) => `<url><loc>${base}/${url}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`;
+const day = d => new Date(d).toISOString().slice(0, 10);
+const smFiles = [];
+const addSm = (name, body, lastmod) => { fs.writeFileSync(path.join(DIST, name), smWrap(body)); smFiles.push([name, lastmod]); };
+const postsLast = posts.map(p => day(p.date)).sort().pop();
+addSm('sitemap-pages.xml', ['', 'privacy.html', ...clubPages, ...fixturePages].map(u => smUrl(u)).join('\n'));
+addSm('sitemap-posts.xml', posts.map(p => smUrl('posts/' + p.slug + '.html', day(p.date))).join('\n'), postsLast);
+for (let i = 0; i * 500 < playerPages.length; i++) addSm('sitemap-players-' + (i + 1) + '.xml', playerPages.slice(i * 500, i * 500 + 500).map(u => smUrl(u)).join('\n'));
+fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${smFiles.map(([n, lm]) => `<sitemap><loc>${base}/${n}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ''}</sitemap>`).join('\n')}
+</sitemapindex>`);
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
 fs.writeFileSync(path.join(DIST, 'googled832250a486ad6bd.html'), 'google-site-verification: googled832250a486ad6bd.html\n');
 
