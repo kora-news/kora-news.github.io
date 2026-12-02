@@ -139,6 +139,7 @@ function header(rel, active) {
       ${a('matches', 'matches.html', 'المباريات والترتيب')}
       ${a('clubs', 'clubs.html', 'الأندية')}
       ${a('about', 'about.html', 'عن الموقع')}
+      ${a('contact', 'contact.html', 'اتصل بنا')}
       <a href="${FB_PAGE}" target="_blank" rel="noopener" class="nav-fb">تابعنا على فيسبوك</a>
     </nav>
   </div>
@@ -151,7 +152,7 @@ function footer(rel) {
     <div class="footer-brand">${LOGO_SVG}<span>${SITE_NAME} <small>${SITE_NAME_LATIN}</small></span></div>
     <p>${SITE_DESC}</p>
     <a class="fb-link" href="${FB_PAGE}" target="_blank" rel="noopener">صفحتنا على فيسبوك</a>
-    <p><a href="${BASE_URL}/privacy.html">سياسة الخصوصية / Privacy Policy</a></p>
+    <p><a href="${BASE_URL}/about.html">عن الموقع</a> · <a href="${BASE_URL}/contact.html">اتصل بنا</a> · <a href="${BASE_URL}/privacy.html">سياسة الخصوصية / Privacy Policy</a></p>
     <p class="copy">© ${new Date().getFullYear()} ${SITE_NAME} - جميع الحقوق محفوظة</p>
   </div>
 </footer>
@@ -281,6 +282,32 @@ const about = head('عن الموقع | ' + SITE_NAME, SITE_DESC, '', 'about.htm
 ` + footer('');
 fs.writeFileSync(path.join(DIST, 'about.html'), about);
 
+// contact
+const contact = head('اتصل بنا | Contact | ' + SITE_NAME, 'تواصل مع فريق كورة نيوز لإرسال تصحيح أو ملاحظة أو اقتراح عبر صفحتنا على فيسبوك. Contact Kora News.', '', 'contact.html') + header('', 'contact') + `
+<main class="container">
+  <article class="post about" lang="ar" dir="rtl">
+    <h1>اتصل بنا</h1>
+    <div class="post-body">
+      <p>يسعدنا أن نسمع منك: تصحيح خبر، ملاحظة على مقال، اقتراح، أو طلب إزالة صورة أو محتوى.</p>
+      <h2>كيف تتواصل معنا</h2>
+      <p>أسرع طريق هو رسالة على صفحتنا الرسمية على فيسبوك:</p>
+      <p><a class="fb-source" href="${FB_PAGE}" target="_blank" rel="noopener">راسلنا على صفحة Kora News على فيسبوك</a></p>
+      <h2>التصحيحات</h2>
+      <p>نذكر المصدر في كل مقال. إذا وجدت معلومة غير دقيقة، أرسل لنا رابط المقال وما تراه خطأ مع المصدر إن وجد، وسنراجعه ونصحح المقال إذا ثبت الخطأ.</p>
+      <h2>حقوق الصور والمحتوى</h2>
+      <p>إذا كنت صاحب حقوق في صورة أو نص ظهر على الموقع وتريد إزالته أو تعديل نسبته، راسلنا مع رابط الصفحة وسنرد ونتصرف في أقرب وقت.</p>
+    </div>
+  </article>
+  <article class="post about" lang="en" dir="ltr" style="text-align:left">
+    <h1>Contact us</h1>
+    <div class="post-body">
+      <p>To report a correction, send feedback, or ask us to remove a photo or text, message us on the <a href="${FB_PAGE}" target="_blank" rel="noopener">Kora News Facebook page</a>. Please include the article link and the source for any correction. We review every message and fix errors we can confirm.</p>
+    </div>
+  </article>
+</main>
+` + footer('');
+fs.writeFileSync(path.join(DIST, 'contact.html'), contact);
+
 // privacy
 const privacy = head('سياسة الخصوصية | Privacy Policy | ' + SITE_NAME, 'سياسة الخصوصية لموقع كورة نيوز: لا حسابات ولا بيانات شخصية. Privacy policy for Kora News.', '', 'privacy.html') + header('', 'privacy') + `
 <main class="container">
@@ -355,7 +382,7 @@ const day = d => new Date(d).toISOString().slice(0, 10);
 const smFiles = [];
 const addSm = (name, body, lastmod) => { fs.writeFileSync(path.join(DIST, name), smWrap(body)); smFiles.push([name, lastmod]); };
 const postsLast = posts.map(p => day(p.date)).sort().pop();
-addSm('sitemap-pages.xml', ['', 'privacy.html', ...clubPages, ...fixturePages].map(u => smUrl(u)).join('\n'));
+addSm('sitemap-pages.xml', ['', 'about.html', 'contact.html', 'privacy.html', ...clubPages, ...fixturePages].map(u => smUrl(u)).join('\n'));
 addSm('sitemap-posts.xml', posts.map(p => smUrl('posts/' + p.slug + '.html', day(p.date))).join('\n'), postsLast);
 for (let i = 0; i * 500 < playerPages.length; i++) addSm('sitemap-players-' + (i + 1) + '.xml', playerPages.slice(i * 500, i * 500 + 500).map(u => smUrl(u)).join('\n'));
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
