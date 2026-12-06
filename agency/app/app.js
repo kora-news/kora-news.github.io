@@ -15,6 +15,7 @@ const MAX_BYTES  = 16 * 1024 * 1024;      // 16 ميجا للملف
 const PUBLISH_URL = 'https://kora-news-publisher.ww8m3a.workers.dev/publish'; // Worker النشر المباشر (مفيش أي سر هنا)
 const REWRITE_URL = PUBLISH_URL.replace(/\/publish$/, '/rewrite');   // نفس الـ Worker، إعادة صياغة بـ Workers AI
 const MEDIA_URL   = PUBLISH_URL.replace(/\/publish$/, '/media');    // رفع صورة/فيديو من الموبايل
+const DATA_API    = PUBLISH_URL.replace(/\/publish$/, '/data');     // أرقام الصفحة (محتاجة مفتاح النشر)
 const LS_PUBKEY  = 'kn-studio:publish-key';           // كود النشر بيتحفظ على الجهاز بس
 
 const $  = (s) => document.querySelector(s);
@@ -62,16 +63,44 @@ let attachments = [];   // { file, url, kind }
 async function loadData(manual) {
   const btn = $('#refreshBtn');
   btn.classList.add('spin');
+  const key = getPubKey();
   try {
-    const res = await fetch(DATA_URL + '?t=' + Date.now(), { cache: 'no-store' });
+    if (!key) throw new Error('NO_KEY');
+    const res = await fetch(DATA_API, { headers: { 'x-publish-key': key }, cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    DATA = await res.json();
+    const json = await res.json();
+    DATA = (json && json.data && (json.data.page || json.data.metrics)) ? json.data : json;
     lastOkAt = Date.now();
     try { localStorage.setItem(LS_DATA, JSON.stringify(DATA)); } catch (e) {}
     render();
     if (manual) toast('اتحدثت · ' + clock(lastOkAt));
   } catch (err) {
+    const msg = err && err.message ? err.message : '';
+    const noKey = msg === 'NO_KEY';
+    const badKey = msg === 'HTTP 401' || msg === 'HTTP 403';
     const cached = localStorage.getItem(LS_DATA);
+    if (noKey) {
+      if (cached) {
+        try { DATA = JSON.parse(cached); render(); } catch (e) {}
+        setStatus('حط كود النشر عشان تشوف أرقام الصفحة — دي آخر أرقام محفوظة.', 'old');
+      } else if (SNAP) {
+        DATA = SNAP; render();
+        setStatus('حط كود النشر عشان تشوف أرقام الصفحة — دي أرقام محفوظة من وقت التثبيت.', 'old');
+      } else {
+        setStatus('حط كود النشر في شاشة «بوست جديد» عشان تشوف أرقام الصفحة.', 'old');
+        $('#kpiGrid').innerHTML = '';
+      }
+      showBanner('أرقام الصفحة بقت محتاجة كود النشر. حطه مرة واحدة في شاشة «بوست جديد» وهو بيتحفظ على الجهاز.', true);
+      return;
+    }
+    if (badKey) {
+      if (cached) {
+        try { DATA = JSON.parse(cached); render(); } catch (e) {}
+      }
+      setStatus('كود النشر غلط أو انتهى — اضغط «تحديث» بعد ما تحطه من جديد.', 'err');
+      showBanner('السيرفر رفض الكود. اضغط «تغيير» في شاشة «بوست جديد» وحط الكود الصح.', true);
+      return;
+    }
     if (cached) {
       try { DATA = JSON.parse(cached); render(); } catch (e) {}
       setStatus('مفيش اتصال — دي آخر أرقام محفوظة' + (lastOkAt ? ' · ' + clock(lastOkAt) : '') + '.', 'old');
@@ -332,6 +361,7 @@ function setPubKey(v) {
   renderKeyState();
   syncPublish();
   syncMedia();
+  if (v && typeof loadData === 'function') loadData(false);
 }
 function renderKeyState() {
   const row = $('#pubKeyRow');
@@ -472,7 +502,8 @@ function resetRewrite() {
 }
 
 /* ---------------- نشر صورة أو فيديو من الموبايل ---------------- */
-const MAX_MEDIA_BYTES = 60 * 1024 * 1024;
+const MAX_IMG_BYTES = 10 * 1024 * 1024;    // 10 ميجا للصورة (حد الـ Worker)
+const MAX_VID_BYTES = 25 * 1024 * 1024;    // 25 ميجا للفيديو
 let mediaFile = null, mediaObjectUrl = null, mediaPublishing = false;
 
 function pmStatus(text, kind, link) {
@@ -520,7 +551,9 @@ function renderMedia() {
 function setMedia(file) {
   if (!file) return;
   if (!/^(image|video)\//.test(file.type || '')) return toast('صور وفيديو بس');
-  if (file.size > MAX_MEDIA_BYTES) return toast('الملف أكبر من ٦٠ ميجا — اختار ملف أصغر');
+  const isVid = (file.type || '').startsWith('video/');
+  const limit = isVid ? MAX_VID_BYTES : MAX_IMG_BYTES;
+  if (file.size > limit) return toast(isVid ? 'الفيديو أكبر من ٢٥ ميجا — قصّره أو اختار فيديو أصغر' : 'الصورة أكبر من ١٠ ميجا — صغّرها أو اختار صورة أصغر');
   clearMedia(true);
   mediaFile = file;
   mediaObjectUrl = URL.createObjectURL(file);
@@ -574,6 +607,10 @@ async function publishMedia() {
     const msg = data.error || data.message || data.detail ||
       (raw && raw.length < 300 ? raw : '') || ('HTTP ' + res.status);
 
+    if (res.status === 401 || res.status === 403) {
+      pmStatus('كود النشر غلط — اضغط «تغيير» وحط الكود الصح.', 'err');
+      return;
+    }
     if (!res.ok || !data.ok) {
       pmStatus('فشل النشر: ' + msg, 'err');
       return;
