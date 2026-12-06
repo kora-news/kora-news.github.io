@@ -7,6 +7,7 @@ const DATA_URL   = '../data.json';
 const LS_DATA    = 'kn-studio:data';
 const LS_DRAFT   = 'kn-studio:draft';
 const STALE_MIN  = 45;                    // بعد كده بنقول إن البيانات ممكن تكون قديمة
+const SNAP       = (typeof window !== 'undefined' && window.__KN_SNAPSHOT__) || null; // نسخة مدمجة في تطبيق الأندرويد
 
 const $  = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
@@ -53,6 +54,10 @@ async function loadData(manual) {
       try { DATA = JSON.parse(cached); render(); } catch (e) {}
       setStatus('مش قادر أحدّث دلوقتي — دي آخر أرقام محفوظة.', 'old');
       showBanner('النت قطع؟ التطبيق شغال بالبيانات المحفوظة.', false);
+    } else if (SNAP) {
+      DATA = SNAP; render();
+      setStatus('مفيش نت — دي أرقام محفوظة من آخر تحديث.', 'old');
+      showBanner('التطبيق شغال أوفلاين بالبيانات المحفوظة، وهيتحدث أول ما النت يرجع.', false);
     } else {
       setStatus('مش قادر أحمّل الأرقام.', 'err');
       showBanner('اتأكد من النت وجرب زر التحديث.', true);
