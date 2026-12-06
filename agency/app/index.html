@@ -16,7 +16,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=9">
+<link rel="stylesheet" href="app.css?v=10">
 </head>
 <body>
 
@@ -189,6 +189,24 @@
   </section>
 </main>
 
+  <section id="screen-inbox" class="screen" aria-label="الرسايل والتعليقات" hidden>
+    <h2 class="screen-title">الرسايل والتعليقات</h2>
+
+    <div class="ib-tabs" role="tablist" aria-label="نوع القائمة">
+      <button type="button" class="ib-tab is-on" data-kind="comments" role="tab" aria-selected="true">تعليقات <span class="ib-count" id="ibCountC"></span></button>
+      <button type="button" class="ib-tab" data-kind="conversations" role="tab" aria-selected="false">رسايل <span class="ib-count" id="ibCountM"></span></button>
+      <button type="button" class="ib-refresh" id="inboxRefresh" aria-label="تحديث">تحديث</button>
+    </div>
+
+    <div class="status" id="inboxStatus">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="inboxStatusText">لسه محمّلش</span>
+    </div>
+    <div class="banner" id="inboxBanner" hidden></div>
+
+    <ul class="ib-list" id="inboxList"></ul>
+  </section>
+
 <nav class="tabbar" aria-label="التنقل">
   <button type="button" class="tab is-on" data-screen="home">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/></svg>
@@ -198,11 +216,15 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10a2.8 2.8 0 0 0-4-4L4 16v4z"/></svg>
     <span>بوست جديد</span>
   </button>
+  <button type="button" class="tab" data-screen="inbox">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-8 8H5l-1.5 1.5V12a8 8 0 0 1 8-8h.5a8 8 0 0 1 8 8z"/></svg>
+    <span>الرسايل</span>
+  </button>
 </nav>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <noscript><p class="wrap">التطبيق محتاج JavaScript.</p></noscript>
-<script src="app.js?v=9" defer></script>
+<script src="app.js?v=10" defer></script>
 </body>
 </html>

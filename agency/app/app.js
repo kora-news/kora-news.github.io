@@ -16,6 +16,8 @@ const PUBLISH_URL = 'https://kora-news-publisher.ww8m3a.workers.dev/publish'; //
 const REWRITE_URL = PUBLISH_URL.replace(/\/publish$/, '/rewrite');   // نفس الـ Worker، إعادة صياغة بـ Workers AI
 const MEDIA_URL   = PUBLISH_URL.replace(/\/publish$/, '/media');    // رفع صورة/فيديو من الموبايل
 const DATA_API    = PUBLISH_URL.replace(/\/publish$/, '/data');     // أرقام الصفحة (محتاجة مفتاح النشر)
+const INBOX_URL   = PUBLISH_URL.replace(/\/publish$/, '/inbox');    // التعليقات والمحادثات
+const REPLY_URL   = PUBLISH_URL.replace(/\/publish$/, '/reply');    // الرد على تعليق أو رسالة
 const LS_PUBKEY  = 'kn-studio:publish-key';           // كود النشر بيتحفظ على الجهاز بس
 
 const $  = (s) => document.querySelector(s);
@@ -626,6 +628,220 @@ async function publishMedia() {
   }
 }
 
+/* ---------------- الرسايل والتعليقات ---------------- */
+let inboxKind = 'comments';   // comments | conversations
+let inbox = null;
+let inboxBusy = false;
+let replyOpen = null;         // { type, id }
+let replying = false;
+
+function agoText(t) {
+  const ms = Date.parse(t || '');
+  if (!ms) return '';
+  const d = Date.now() - ms;
+  if (d < 60000) return 'دلوقتي';
+  const m = Math.round(d / 60000);
+  if (m < 60) return 'قبل ' + num(m) + ' دقيقة';
+  const h = Math.round(m / 60);
+  if (h < 24) return 'قبل ' + num(h) + ' ساعة';
+  const days = Math.round(h / 24);
+  if (days < 30) return 'قبل ' + num(days) + ' يوم';
+  return clock(ms);
+}
+
+function inboxSay(text, cls) {
+  const el = $('#inboxStatus');
+  if (!el) return;
+  el.className = 'status' + (cls ? ' is-' + cls : '');
+  $('#inboxStatusText').textContent = text;
+}
+
+function inboxBanner(text) {
+  const b = $('#inboxBanner');
+  if (!b) return;
+  if (!text) { b.hidden = true; b.textContent = ''; return; }
+  b.className = 'banner err';
+  b.textContent = text;
+  b.hidden = false;
+}
+
+function inboxItems() {
+  if (!inbox) return [];
+  return inboxKind === 'comments' ? (inbox.comments || []) : (inbox.conversations || []);
+}
+
+function renderInbox() {
+  const list = $('#inboxList');
+  if (!list) return;
+  const items = inboxItems();
+  const cc = $('#ibCountC'), cm = $('#ibCountM');
+  if (cc) cc.textContent = inbox && inbox.comments ? '(' + num(inbox.comments.length) + ')' : '';
+  if (cm) cm.textContent = inbox && inbox.conversations ? '(' + num(inbox.conversations.length) + ')' : '';
+  $$('.ib-tab').forEach(t => {
+    const on = t.dataset.kind === inboxKind;
+    t.classList.toggle('is-on', on);
+    t.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+
+  if (!inbox) { list.innerHTML = ''; return; }
+  if (!items.length) {
+    list.innerHTML = '<li class="ib-empty">مفيش حاجة هنا دلوقتي.</li>';
+    return;
+  }
+
+  list.innerHTML = items.map((it) => {
+    const type = inboxKind === 'comments' ? 'comment' : 'message';
+    const name = inboxKind === 'comments' ? (it.from_name || 'متابع') : (it.name || 'محادثة');
+    const text = inboxKind === 'comments' ? (it.message || '') : (it.last_message || '');
+    const when = inboxKind === 'comments' ? it.created_time : it.updated_time;
+    const unread = inboxKind === 'conversations' && it.unread;
+    const open = replyOpen && replyOpen.type === type && replyOpen.id === it.id;
+    return '<li class="ib-item' + (unread ? ' is-unread' : '') + '">' +
+      '<div class="ib-head"><span class="ib-name">' + esc(name) + '</span>' +
+      '<span class="ib-time mut small">' + esc(agoText(when)) + '</span></div>' +
+      '<p class="ib-text">' + esc(text) + '</p>' +
+      (inboxKind === 'comments' && it.permalink_url
+        ? '<a class="ib-link" href="' + esc(it.permalink_url) + '" target="_blank" rel="noopener">افتح البوست</a>' : '') +
+      (open
+        ? '<div class="ib-reply">' +
+            '<textarea class="ib-input" id="ibText" rows="3" placeholder="اكتب الرد…" aria-label="نص الرد"></textarea>' +
+            '<div class="ib-actions">' +
+              '<button type="button" class="btn-pub' + (replying ? ' is-off' : '') + '" id="ibSend">' +
+                (replying ? 'بيبعت…' : 'ابعت الرد') + '</button>' +
+              '<button type="button" class="link-btn" id="ibCancel">إلغاء</button>' +
+            '</div>' +
+            '<p class="pub-status" id="ibStatus" hidden></p>' +
+          '</div>'
+        : '<button type="button" class="ib-reply-btn" data-type="' + type + '" data-id="' + esc(it.id) + '">رد</button>') +
+      '</li>';
+  }).join('');
+
+  list.querySelectorAll('.ib-reply-btn').forEach(b => b.addEventListener('click', () => openReply(b.dataset.type, b.dataset.id)));
+  const cancel = $('#ibCancel');
+  if (cancel) cancel.addEventListener('click', () => { replyOpen = null; replying = false; renderInbox(); });
+  const send = $('#ibSend');
+  if (send) send.addEventListener('click', sendReply);
+  const box = $('#ibText');
+  if (box) {
+    box.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); sendReply(); }
+    });
+  }
+}
+
+function openReply(type, id) {
+  replyOpen = { type: type, id: id };
+  replying = false;
+  renderInbox();
+  const box = $('#ibText');
+  if (box) {
+    box.focus();
+    if (box.scrollIntoView) box.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }
+}
+
+function ibStatus(text, cls) {
+  const el = $('#ibStatus');
+  if (!el) return;
+  if (!text) { el.hidden = true; el.textContent = ''; return; }
+  el.hidden = false;
+  el.className = 'pub-status' + (cls ? ' is-' + cls : '');
+  el.textContent = text;
+}
+
+async function sendReply() {
+  const box = $('#ibText');
+  const text = ((box && box.value) || '').trim();
+  if (!text) return toast('اكتب الرد الأول');
+  const key = getPubKey();
+  if (!key) return toast('حط كود النشر الأول');
+  if (!replyOpen || replying) return;
+
+  const target = replyOpen;
+  replying = true;
+  const btn = $('#ibSend');
+  if (btn) { btn.classList.add('is-off'); btn.textContent = 'بيبعت…'; }
+  ibStatus('بيبعت الرد…', 'busy');
+
+  try {
+    const res = await fetch(REPLY_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key },
+      body: JSON.stringify({ type: target.type, id: target.id, text: text })
+    });
+    const raw = await res.text();
+    let data = {};
+    try { data = JSON.parse(raw); } catch (e) {}
+    const msg = data.message || data.error || (raw && raw.length < 300 ? raw : '') || ('HTTP ' + res.status);
+
+    if (res.status === 401 || res.status === 403) {
+      ibStatus('كود النشر غلط — اضغط «تغيير» في «بوست جديد» وحط الكود الصح.', 'err');
+      return;
+    }
+    if (!res.ok || !data.ok) {
+      ibStatus('فشل الرد: ' + msg, 'err');
+      return;
+    }
+    ibStatus('اتبعت الرد', 'ok');
+    toast('اتبعت الرد');
+    if (inbox) {
+      const arr = target.type === 'comment' ? inbox.comments : inbox.conversations;
+      if (arr) inbox = Object.assign({}, inbox, target.type === 'comment'
+        ? { comments: arr.filter(x => x.id !== target.id) }
+        : { conversations: arr.filter(x => x.id !== target.id) });
+    }
+    replyOpen = null;
+    setTimeout(() => { renderInbox(); }, 900);
+  } catch (err) {
+    ibStatus('فشل الرد: مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
+  } finally {
+    replying = false;
+  }
+}
+
+async function loadInbox(manual) {
+  if (inboxBusy) return;
+  const key = getPubKey();
+  if (!key) {
+    inboxSay('حط كود النشر عشان تشوف التعليقات والرسايل.', 'old');
+    inboxBanner('التعليقات والرسايل محتاجة كود النشر — حطه مرة واحدة في شاشة «بوست جديد».');
+    return;
+  }
+  inboxBusy = true;
+  inboxBanner('');
+  inboxSay('بيجيب الجديد…', '');
+  const btn = $('#inboxRefresh');
+  if (btn) btn.disabled = true;
+
+  try {
+    const res = await fetch(INBOX_URL, { headers: { Authorization: 'Bearer ' + key }, cache: 'no-store' });
+    const raw = await res.text();
+    let data = {};
+    try { data = JSON.parse(raw); } catch (e) {}
+
+    if (res.status === 401 || res.status === 403) {
+      inboxSay('كود النشر غلط — اضغط «تغيير» في «بوست جديد».', 'err');
+      return;
+    }
+    if (!res.ok || !data.ok) {
+      const msg = data.message || data.error || (raw && raw.length < 300 ? raw : '') || ('HTTP ' + res.status);
+      inboxSay('فشل التحميل: ' + msg, 'err');
+      return;
+    }
+    inbox = { comments: data.comments || [], conversations: data.conversations || [] };
+    replyOpen = null;
+    renderInbox();
+    inboxSay('آخر تحديث ' + clock(Date.now()), 'ok');
+    if (manual) toast('اتحدثت');
+  } catch (err) {
+    inboxSay('مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
+    inboxBanner('اتأكد من النت وجرب «تحديث».');
+  } finally {
+    inboxBusy = false;
+    if (btn) btn.disabled = false;
+  }
+}
+
 /* ---------------- ui plumbing ---------------- */
 let toastT;
 function toast(msg) {
@@ -636,21 +852,28 @@ function toast(msg) {
   toastT = setTimeout(() => t.classList.remove('show'), 2200);
 }
 
+function screenFromHash() {
+  const h = location.hash || '';
+  if (h === '#/new') return 'new';
+  if (h === '#/inbox') return 'inbox';
+  return 'home';
+}
+
 function go(screen) {
   $$('.screen').forEach(s => { s.hidden = s.id !== 'screen-' + screen; });
   $$('.tab').forEach(t => t.classList.toggle('is-on', t.dataset.screen === screen));
-  if (location.hash !== '#/' + (screen === 'new' ? 'new' : '')) {
-    history.replaceState(null, '', screen === 'new' ? '#/new' : '#/');
-  }
+  const want = screen === 'home' ? '#/' : '#/' + screen;
+  if (location.hash !== want) history.replaceState(null, '', want);
   window.scrollTo({ top: 0 });
+  if (screen === 'inbox') loadInbox(false);
 }
 
 function init() {
   /* tabs + hash routing */
   $$('.tab').forEach(t => t.addEventListener('click', () => go(t.dataset.screen)));
-  go(location.hash === '#/new' ? 'new' : 'home');
+  go(screenFromHash());
   window.addEventListener('hashchange', () => {
-    const target = location.hash === '#/new' ? 'new' : 'home';
+    const target = screenFromHash();
     const el = document.getElementById('screen-' + target);
     if (el && el.hidden) go(target);
   });
@@ -742,6 +965,14 @@ function init() {
   });
   const rwReset = $('#rwReset');
   if (rwReset) rwReset.addEventListener('click', resetRewrite);
+
+  $$('.ib-tab').forEach(t => t.addEventListener('click', () => {
+    inboxKind = t.dataset.kind;
+    replyOpen = null;
+    renderInbox();
+  }));
+  const ibRef = $('#inboxRefresh');
+  if (ibRef) ibRef.addEventListener('click', () => loadInbox(true));
 
   $('#sendBtn').addEventListener('click', sendPost);
 
