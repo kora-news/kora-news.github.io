@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="theme-color" content="#0d0b1a">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="استوديو كورة نيوز">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="كورة نيوز">
+<meta name="format-detection" content="telephone=no">
+<title>كورة نيوز · الاستوديو</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header class="appbar">
+  <div class="brand">
+    <img src="icons/icon-192.png" alt="" class="brand-logo" width="34" height="34">
+    <div>
+      <div class="brand-name">كورة نيوز</div>
+      <div class="brand-sub">الاستوديو</div>
+    </div>
+  </div>
+  <div class="appbar-actions">
+    <button class="icon-btn" id="installBtn" type="button" hidden aria-label="ثبّت التطبيق على الشاشة">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/><path d="M12 6v5m0 0 2-2m-2 2-2-2"/></svg>
+    </button>
+    <button class="icon-btn" id="refreshBtn" type="button" aria-label="تحديث البيانات">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.4M20 4v7h-7"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= الرئيسية ================= -->
+  <section id="screen-home" class="screen" aria-label="الرئيسية">
+
+    <div class="status" id="status">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="statusText">جاري تحميل الأرقام…</span>
+    </div>
+    <div class="banner" id="staleBanner" hidden></div>
+
+    <div class="kpi-grid" id="kpiGrid" aria-live="polite">
+      <div class="kpi skeleton"></div><div class="kpi skeleton"></div>
+      <div class="kpi skeleton"></div><div class="kpi skeleton"></div>
+      <div class="kpi skeleton"></div><div class="kpi skeleton"></div>
+    </div>
+
+    <div class="chips" id="chips"></div>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>الوصول آخر ٧ أيام</h2>
+        <span class="mut" id="reachSum"></span>
+      </div>
+      <div class="bars" id="bars" aria-hidden="true"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>آخر البوستات</h2><span class="mut">أحدث ٥</span></div>
+      <ul class="list" id="postsList"><li class="empty">جاري التحميل…</li></ul>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>آخر الريلز</h2></div>
+      <ul class="list" id="reelsList"><li class="empty">جاري التحميل…</li></ul>
+    </section>
+
+    <div class="ios-hint card" id="iosHint" hidden>
+      <b>ثبّت التطبيق:</b> من سفاري اضغط زر المشاركة ← «إضافة إلى الشاشة الرئيسية».
+    </div>
+
+    <p class="foot" id="foot">الأرقام من Graph API مباشرة · أي رقم مش ظاهر مش صفر.</p>
+  </section>
+
+  <!-- ================= بوست جديد ================= -->
+  <section id="screen-new" class="screen" aria-label="بوست جديد" hidden>
+    <h2 class="screen-title">بوست جديد</h2>
+    <p class="screen-sub">اكتب الفكرة، اختار الطريقة، وابعتها على واتساب.</p>
+
+    <div class="compose">
+      <textarea id="draft" rows="7" maxlength="3000"
+        placeholder="اكتب هنا… خبر، ستات، أو رأي"
+        aria-label="نص البوست"></textarea>
+      <div class="compose-meta">
+        <span class="mut" id="counter">0 حرف</span>
+        <button type="button" class="link-btn" id="clearBtn">امسح</button>
+      </div>
+    </div>
+
+    <div class="modes" role="radiogroup" aria-label="طريقة الإرسال">
+      <button type="button" class="mode is-on" data-mode="rephrase" role="radio" aria-checked="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"/></svg>
+        أعد صياغته
+      </button>
+      <button type="button" class="mode" data-mode="asis" role="radio" aria-checked="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-3-6-7-2z"/></svg>
+        انشره زي ما هو
+      </button>
+    </div>
+
+    <p class="hint" id="modeHint">هبعت النص على واتساب، وأعيد صياغته، وأرجعهولك توافق عليه قبل النشر.</p>
+
+    <a class="btn-wa is-off" id="sendWa" href="#" target="_blank" rel="noopener" aria-disabled="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M8.6 8.2c.3-.1.6 0 .8.3l.9 1.5c.1.2.1.5-.1.7l-.5.6c-.1.2-.2.4 0 .6.5.8 1.4 1.6 2.3 2 .3.1.5.1.7-.1l.6-.6c.2-.2.4-.2.6-.1l1.5.8c.3.2.4.5.3.8-.3.9-1.2 1.4-2.2 1.3-2.6-.3-5-2.7-5.3-5.3-.1-1 .4-1.9 1.4-2.2z"/></svg>
+      ابعته على واتساب
+    </a>
+
+    <button type="button" class="btn-ghost" id="copyBtn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5H6a2 2 0 0 0-2 2v9"/></svg>
+      انسخ النص
+    </button>
+
+    <p class="hint mut small">المسودة بتتحفظ على جهازك تلقائيًا.</p>
+  </section>
+</main>
+
+<nav class="tabbar" aria-label="التنقل">
+  <button type="button" class="tab is-on" data-screen="home">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/></svg>
+    <span>الرئيسية</span>
+  </button>
+  <button type="button" class="tab" data-screen="new">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10a2.8 2.8 0 0 0-4-4L4 16v4z"/></svg>
+    <span>بوست جديد</span>
+  </button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p class="wrap">التطبيق محتاج JavaScript.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>

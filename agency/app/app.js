@@ -1,0 +1,319 @@
+/* كورة نيوز · الاستوديو — PWA shell
+   ممنوع أي توكن أو سر في الملف ده. الأرقام بتتقرأ من ../data.json اللي الجوب بيكتبه. */
+'use strict';
+
+const WA_NUMBER = '16508702892';          // رقم واتساب الاستوديو (اللي بيستقبل البوستات)
+const DATA_URL   = '../data.json';
+const LS_DATA    = 'kn-studio:data';
+const LS_DRAFT   = 'kn-studio:draft';
+const STALE_MIN  = 45;                    // بعد كده بنقول إن البيانات ممكن تكون قديمة
+
+const $  = (s) => document.querySelector(s);
+const $$ = (s) => Array.from(document.querySelectorAll(s));
+
+const nf = new Intl.NumberFormat('ar-EG-u-nu-latn');
+const num = (v) => (v == null || isNaN(v)) ? '—' : nf.format(v);
+
+function timeAr(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return '';
+  return d.toLocaleString('ar-EG-u-nu-latn', {
+    timeZone: 'Africa/Cairo', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit'
+  });
+}
+function ago(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return '';
+  const m = Math.round((Date.now() - d.getTime()) / 60000);
+  if (m < 1) return 'الآن';
+  if (m < 60) return `قبل ${m} دقيقة`;
+  const h = Math.round(m / 60);
+  if (h < 24) return `قبل ${h} ساعة`;
+  const dd = Math.round(h / 24);
+  return dd === 1 ? 'امبارح' : `قبل ${dd} أيام`;
+}
+
+/* ---------------- state ---------------- */
+let DATA = null;
+
+/* ---------------- data ---------------- */
+async function loadData(manual) {
+  const btn = $('#refreshBtn');
+  btn.classList.add('spin');
+  try {
+    const res = await fetch(DATA_URL + '?t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    DATA = await res.json();
+    try { localStorage.setItem(LS_DATA, JSON.stringify(DATA)); } catch (e) {}
+    render();
+    if (manual) toast('الأرقام اتحدثت');
+  } catch (err) {
+    const cached = localStorage.getItem(LS_DATA);
+    if (cached) {
+      try { DATA = JSON.parse(cached); render(); } catch (e) {}
+      setStatus('مش قادر أحدّث دلوقتي — دي آخر أرقام محفوظة.', 'old');
+      showBanner('النت قطع؟ التطبيق شغال بالبيانات المحفوظة.', false);
+    } else {
+      setStatus('مش قادر أحمّل الأرقام.', 'err');
+      showBanner('اتأكد من النت وجرب زر التحديث.', true);
+      $('#kpiGrid').innerHTML = '';
+    }
+  } finally {
+    btn.classList.remove('spin');
+  }
+}
+
+function setStatus(text, cls) {
+  const el = $('#status');
+  el.className = 'status' + (cls ? ' is-' + cls : '');
+  $('#statusText').textContent = text;
+}
+function showBanner(text, isErr) {
+  const b = $('#staleBanner');
+  b.textContent = text;
+  b.className = 'banner' + (isErr ? ' err' : '');
+  b.hidden = false;
+}
+
+/* ---------------- render ---------------- */
+const ICONS = {
+  users: '<path d="M16 19v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V19M9.5 9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6M21 19v-1.5a4 4 0 0 0-3-3.8M16.5 4.2a3 3 0 0 1 0 5.6"/>',
+  eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
+  layers: '<path d="m12 3 9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/>',
+  heart: '<path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20z"/>',
+  comment: '<path d="M20 12a8 8 0 0 1-8 8H5l-1.5 1.5V12a8 8 0 0 1 8-8h.5a8 8 0 0 1 8 8z"/>',
+  chat: '<path d="M4 5h16v11H9l-5 4V5z"/>'
+};
+
+function render() {
+  const d = DATA || {};
+  const page = d.page || {};
+  const m = d.metrics || {};
+  const notes = d.metric_notes || {};
+  const followers = page.followers != null ? page.followers : d.followers;
+
+  /* status line */
+  const upd = d.updated_at ? new Date(d.updated_at) : null;
+  if (upd && !isNaN(upd)) {
+    const mins = Math.round((Date.now() - upd.getTime()) / 60000);
+    const fresh = mins <= STALE_MIN;
+    setStatus(`آخر تحديث ${ago(d.updated_at)} · ${timeAr(d.updated_at)}`, fresh ? '' : 'old');
+    if (fresh) {
+      $('#staleBanner').hidden = true;
+    } else {
+      showBanner(`البيانات من ${Math.round(mins / 60)} ساعة تقريبًا. الجوب بيكتب كل ٣٠ دقيقة — اضغط التحديث.`, false);
+    }
+  }
+
+  /* KPIs */
+  const items = [
+    { label: 'المتابعين', icon: 'users', v: followers, note: 'إجمالي متابعي الصفحة', cls: 'is-gold' },
+    { label: 'الوصول', icon: 'eye', v: m.reach, note: notes.reach || 'مستخدمين فريدين', cls: 'is-blue' },
+    { label: 'مرات الظهور', icon: 'layers', v: m.impressions, note: notes.impressions || '', cls: '' },
+    { label: 'التفاعل', icon: 'heart', v: m.engagement, note: notes.engagement || '', cls: 'is-red' },
+    { label: 'التعليقات', icon: 'comment', v: m.comments, note: notes.comments || '', cls: '' },
+    { label: 'محادثات ماسنجر', icon: 'chat', v: m.messages, note: notes.messages || '', cls: 'is-blue' }
+  ];
+  $('#kpiGrid').innerHTML = items.map(it => `
+    <div class="kpi ${it.cls}">
+      <div class="k-label"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[it.icon]}</svg>${it.label}</div>
+      <div class="k-value">${num(it.v)}</div>
+      <div class="k-note">${esc(it.note)}</div>
+    </div>`).join('');
+
+  /* extra chips */
+  const chips = [];
+  if (m.reel_views != null) chips.push(`<span class="chip">مشاهدات الفيديو <b>${num(m.reel_views)}</b></span>`);
+  if (m.page_views != null) chips.push(`<span class="chip">زيارات الصفحة <b>${num(m.page_views)}</b></span>`);
+  if (d.window) chips.push(`<span class="chip">${esc(d.window)}</span>`);
+  $('#chips').innerHTML = chips.join('');
+
+  /* 7-day bars */
+  const daily = Array.isArray(d.daily) ? d.daily : [];
+  const bars = $('#bars');
+  if (daily.length) {
+    const max = Math.max(1, ...daily.map(x => x.reach || 0));
+    bars.innerHTML = daily.map((x, i) => {
+      const v = x.reach || 0;
+      const h = Math.max(6, Math.round(v / max * 52));
+      const day = (x.date || '').slice(8) + '/' + (x.date || '').slice(5, 7);
+      return `<div class="b ${i === daily.length - 1 ? 'today' : ''}"><b>${num(v)}</b><i style="height:${h}px"></i><span>${day}</span></div>`;
+    }).join('');
+    const sum = daily.reduce((a, x) => a + (x.reach || 0), 0);
+    $('#reachSum').textContent = 'إجمالي ' + num(sum);
+  } else {
+    bars.innerHTML = '<span class="mut small">مفيش بيانات يومية</span>';
+    $('#reachSum').textContent = '';
+  }
+
+  /* posts */
+  const posts = Array.isArray(d.posts) ? d.posts.slice(0, 5) : [];
+  $('#postsList').innerHTML = posts.length ? posts.map(p => {
+    const isReel = /\/reel\//.test(p.url || '');
+    return `<li>
+      <span class="badge ${isReel ? 'reel' : ''}">${isReel ? 'ريل' : 'بوست'}</span>
+      <span class="txt"><span class="title">${isReel ? 'ريل على الصفحة' : 'بوست على الصفحة'}</span>
+        <span class="when">${timeAr(p.created)} · ${ago(p.created)}</span></span>
+      <a class="open" href="${esc(p.url)}" target="_blank" rel="noopener">افتح</a>
+    </li>`;
+  }).join('') : '<li class="empty">مفيش بوستات في البيانات</li>';
+
+  /* reels */
+  const reels = Array.isArray(d.reels) ? d.reels : [];
+  $('#reelsList').innerHTML = reels.length ? reels.map(r => {
+    const url = /^https?:/.test(r.url || '') ? r.url : 'https://www.facebook.com' + (r.url || '');
+    return `<li>
+      <span class="txt"><span class="title">${esc(r.title || 'ريل')}</span>
+        <span class="when">${timeAr(r.created_time)} · ${ago(r.created_time)}</span></span>
+      <a class="open" href="${esc(url)}" target="_blank" rel="noopener">شوف</a>
+    </li>`;
+  }).join('') : '<li class="empty">مفيش ريلز في البيانات</li>';
+
+  /* footer */
+  $('#foot').textContent = (d.source || 'Graph API') + ' · أي رقم مش ظاهر مش صفر.';
+}
+
+function esc(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+/* ---------------- compose ---------------- */
+let mode = 'rephrase';
+
+const PREFIX = {
+  rephrase: '✍️ عايزك تعيد صياغة البوست ده وتجيبه لي للموافقة:\n\n',
+  asis: '📤 انشر البوست ده زي ما هو (بعد موافقتي):\n\n'
+};
+const HINTS = {
+  rephrase: 'هبعت النص على واتساب، وأعيد صياغته، وأرجعهولك توافق عليه قبل النشر.',
+  asis: 'هيتبعت زي ما هو، وأرجعهولك للموافقة قبل النشر.'
+};
+
+function waHref(text) {
+  return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(PREFIX[mode] + text)}`;
+}
+
+function syncCompose() {
+  const text = $('#draft').value.trim();
+  $('#counter').textContent = num($('#draft').value.length) + ' حرف';
+  const a = $('#sendWa');
+  if (text) {
+    a.href = waHref(text);
+    a.classList.remove('is-off');
+    a.removeAttribute('aria-disabled');
+  } else {
+    a.href = '#';
+    a.classList.add('is-off');
+    a.setAttribute('aria-disabled', 'true');
+  }
+}
+
+/* ---------------- ui plumbing ---------------- */
+let toastT;
+function toast(msg) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastT);
+  toastT = setTimeout(() => t.classList.remove('show'), 1800);
+}
+
+function go(screen) {
+  $$('.screen').forEach(s => { s.hidden = s.id !== 'screen-' + screen; });
+  $$('.tab').forEach(t => t.classList.toggle('is-on', t.dataset.screen === screen));
+  if (location.hash !== '#/' + (screen === 'new' ? 'new' : '')) {
+    history.replaceState(null, '', screen === 'new' ? '#/new' : '#/');
+  }
+  window.scrollTo({ top: 0 });
+}
+
+function init() {
+  /* tabs + hash routing */
+  $$('.tab').forEach(t => t.addEventListener('click', () => go(t.dataset.screen)));
+  go(location.hash === '#/new' ? 'new' : 'home');
+
+  /* refresh */
+  $('#refreshBtn').addEventListener('click', () => loadData(true));
+
+  /* compose */
+  const draft = $('#draft');
+  try {
+    const saved = localStorage.getItem(LS_DRAFT);
+    if (saved) draft.value = saved;
+  } catch (e) {}
+  syncCompose();
+
+  let saveT;
+  draft.addEventListener('input', () => {
+    syncCompose();
+    clearTimeout(saveT);
+    saveT = setTimeout(() => { try { localStorage.setItem(LS_DRAFT, draft.value); } catch (e) {} }, 300);
+  });
+
+  $$('.mode').forEach(btn => btn.addEventListener('click', () => {
+    mode = btn.dataset.mode;
+    $$('.mode').forEach(b => {
+      const on = b === btn;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-checked', on ? 'true' : 'false');
+    });
+    $('#modeHint').textContent = HINTS[mode];
+    syncCompose();
+  }));
+
+  $('#clearBtn').addEventListener('click', () => {
+    if (!draft.value.trim() || confirm('تمسح النص؟')) {
+      draft.value = '';
+      try { localStorage.removeItem(LS_DRAFT); } catch (e) {}
+      syncCompose();
+      draft.focus();
+    }
+  });
+
+  $('#copyBtn').addEventListener('click', async () => {
+    const text = draft.value.trim();
+    if (!text) return toast('اكتب حاجة الأول');
+    try {
+      await navigator.clipboard.writeText(text);
+      toast('النص اتنسخ');
+    } catch (e) {
+      draft.select();
+      document.execCommand && document.execCommand('copy');
+      toast('النص اتنسخ');
+    }
+  });
+
+  /* iOS install hint */
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  if (isIOS && !standalone) $('#iosHint').hidden = false;
+
+  /* install prompt (Android/Chrome) */
+  let deferred = null;
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferred = e;
+    $('#installBtn').hidden = false;
+  });
+  $('#installBtn').addEventListener('click', async () => {
+    if (!deferred) return;
+    deferred.prompt();
+    await deferred.userChoice;
+    deferred = null;
+    $('#installBtn').hidden = true;
+  });
+  window.addEventListener('appinstalled', () => { $('#installBtn').hidden = true; });
+
+  /* service worker */
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+
+  loadData(false);
+}
+
+document.addEventListener('DOMContentLoaded', init);
