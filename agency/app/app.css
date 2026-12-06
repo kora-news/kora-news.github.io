@@ -181,6 +181,22 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 }
 .btn-ghost svg{width:18px;height:18px}
 .btn-ghost:active{transform:scale(.985)}
+/* ---------- attachments ---------- */
+.attach{margin-top:10px}
+.attach .btn-ghost{margin-top:0}
+.limit{font-size:11px;color:var(--mut);margin:8px 2px 0;line-height:1.6}
+.files{display:grid;gap:8px;margin-top:10px}
+.files:empty{display:none}
+.file{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px}
+.file .thumb{width:48px;height:48px;border-radius:11px;overflow:hidden;background:#0a0918;flex:0 0 auto}
+.file .thumb img,.file .thumb video{width:100%;height:100%;object-fit:cover;display:block}
+.file .fmeta{flex:1;min-width:0;display:flex;flex-direction:column}
+.file .fname{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.file .fsize{font-size:11px;color:var(--mut)}
+.file .rm{width:30px;height:30px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--mut);font-size:12px;cursor:pointer;flex:0 0 auto}
+.file .rm:active{color:var(--red);border-color:rgba(229,56,59,.5)}
+.note{margin:10px 2px 0;font-size:11.5px;line-height:1.65;color:#f6d98a;background:rgba(242,193,78,.09);border:1px solid rgba(242,193,78,.35);padding:9px 11px;border-radius:12px}
+
 
 /* ---------- tab bar ---------- */
 .tabbar{

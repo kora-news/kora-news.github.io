@@ -1,13 +1,16 @@
 /* كورة نيوز · الاستوديو — PWA shell
-   ممنوع أي توكن أو سر في الملف ده. الأرقام بتتقرأ من ../data.json اللي الجوب بيكتبه. */
+   ممنوع أي توكن أو سر في الملف ده. الأرقام بتتقرأ من ../data.json اللي الجوب بيكتبه،
+   والصور/الريلز بتتبعت من جهاز المستخدم عن طريق قائمة المشاركة — مفيش أي رفع على سيرفر. */
 'use strict';
 
-const WA_NUMBER = '16508702892';          // رقم واتساب الاستوديو (اللي بيستقبل البوستات)
+const WA_NUMBER  = '16508702892';         // رقم واتساب الاستوديو (اللي بيستقبل البوستات)
 const DATA_URL   = '../data.json';
 const LS_DATA    = 'kn-studio:data';
 const LS_DRAFT   = 'kn-studio:draft';
 const STALE_MIN  = 45;                    // بعد كده بنقول إن البيانات ممكن تكون قديمة
 const SNAP       = (typeof window !== 'undefined' && window.__KN_SNAPSHOT__) || null; // نسخة مدمجة في تطبيق الأندرويد
+const MAX_FILES  = 3;                     // أقصى عدد ملفات في البوست
+const MAX_BYTES  = 16 * 1024 * 1024;      // 16 ميجا للملف
 
 const $  = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
@@ -33,9 +36,16 @@ function ago(iso) {
   const dd = Math.round(h / 24);
   return dd === 1 ? 'امبارح' : `قبل ${dd} أيام`;
 }
+function fmtSize(b) {
+  if (b < 1024) return b + ' بايت';
+  if (b < 1024 * 1024) return (b / 1024).toFixed(0) + ' ك.ب';
+  return (b / (1024 * 1024)).toFixed(1) + ' ميجا';
+}
 
 /* ---------------- state ---------------- */
 let DATA = null;
+let mode = 'rephrase';
+let attachments = [];   // { file, url, kind }
 
 /* ---------------- data ---------------- */
 async function loadData(manual) {
@@ -185,8 +195,6 @@ function esc(s) {
 }
 
 /* ---------------- compose ---------------- */
-let mode = 'rephrase';
-
 const PREFIX = {
   rephrase: '✍️ عايزك تعيد صياغة البوست ده وتجيبه لي للموافقة:\n\n',
   asis: '📤 انشر البوست ده زي ما هو (بعد موافقتي):\n\n'
@@ -196,23 +204,103 @@ const HINTS = {
   asis: 'هيتبعت زي ما هو، وأرجعهولك للموافقة قبل النشر.'
 };
 
-function waHref(text) {
-  return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(PREFIX[mode] + text)}`;
+function composeText() {
+  return PREFIX[mode] + $('#draft').value.trim();
 }
 
-function syncCompose() {
+function nativeShareAvailable() {
+  if (window.KNShare && typeof window.KNShare.sharePicked === 'function') return true;
+  return !!(navigator.canShare && navigator.share);
+}
+
+function canShareFiles(files) {
+  try { return !!(navigator.canShare && navigator.canShare({ files })); } catch (e) { return false; }
+}
+
+function syncSend() {
   const text = $('#draft').value.trim();
   $('#counter').textContent = num($('#draft').value.length) + ' حرف';
-  const a = $('#sendWa');
-  if (text) {
-    a.href = waHref(text);
-    a.classList.remove('is-off');
-    a.removeAttribute('aria-disabled');
+
+  const btn = $('#sendBtn');
+  const ready = !!(text || attachments.length);
+  btn.classList.toggle('is-off', !ready);
+  if (ready) btn.removeAttribute('aria-disabled');
+  else btn.setAttribute('aria-disabled', 'true');
+
+  const note = $('#shareNote');
+  if (attachments.length && !nativeShareAvailable()) {
+    note.hidden = false;
+    note.textContent = 'واتساب من المتصفح بياخد الكلام بس. لما الشات يفتح، اضغط 📎 وارفع الملف من عندك.';
   } else {
-    a.href = '#';
-    a.classList.add('is-off');
-    a.setAttribute('aria-disabled', 'true');
+    note.hidden = true;
   }
+}
+
+function renderFiles() {
+  const ul = $('#fileList');
+  ul.innerHTML = attachments.map((a, i) => `
+    <li class="file">
+      <span class="thumb">${a.kind === 'video'
+        ? `<video src="${a.url}" muted playsinline preload="metadata"></video>`
+        : `<img src="${a.url}" alt="">`}</span>
+      <span class="fmeta"><span class="fname">${esc(a.file.name)}</span>
+        <span class="fsize">${fmtSize(a.file.size)} · ${a.kind === 'video' ? 'ريل' : 'صورة'}</span></span>
+      <button type="button" class="rm" data-i="${i}" aria-label="امسح الملف">✕</button>
+    </li>`).join('');
+  ul.querySelectorAll('.rm').forEach(b => b.addEventListener('click', () => removeFile(+b.dataset.i)));
+  $('#limitNote').hidden = attachments.length >= MAX_FILES;
+}
+
+function addFiles(list) {
+  let problem = '';
+  for (const f of list) {
+    if (attachments.length >= MAX_FILES) { problem = 'الحد ' + num(MAX_FILES) + ' ملفات'; break; }
+    const kind = (f.type || '').startsWith('video/') ? 'video' : (f.type || '').startsWith('image/') ? 'image' : '';
+    if (!kind) { problem = 'النوع ده مش مدعوم — صور وفيديو بس'; continue; }
+    if (f.size > MAX_BYTES) { problem = f.name + ' أكبر من ١٦ ميجا'; continue; }
+    attachments.push({ file: f, url: URL.createObjectURL(f), kind });
+  }
+  renderFiles();
+  syncSend();
+  if (problem) toast(problem);
+}
+
+function removeFile(i) {
+  const a = attachments[i];
+  if (!a) return;
+  try { URL.revokeObjectURL(a.url); } catch (e) {}
+  attachments.splice(i, 1);
+  renderFiles();
+  syncSend();
+}
+
+async function sendPost() {
+  const text = $('#draft').value.trim();
+  const msg = composeText();
+  const files = attachments.map(a => a.file);
+  if (!text && !files.length) return;
+
+  /* 1) تطبيق الأندرويد: المشاركة بتتم من جوه التطبيق */
+  if (files.length && window.KNShare && typeof window.KNShare.sharePicked === 'function') {
+    try {
+      if (window.KNShare.sharePicked(msg)) { toast('اختار واتساب من قائمة المشاركة'); return; }
+    } catch (e) {}
+  }
+
+  /* 2) Web Share API (كروم أندرويد / سفاري) */
+  if (files.length && canShareFiles(files)) {
+    try {
+      await navigator.share({ files, text: msg });
+      toast('اختار واتساب من قائمة المشاركة');
+      return;
+    } catch (e) {
+      if (e && e.name === 'AbortError') return;
+    }
+  }
+
+  /* 3) الاحتياطي: واتساب بالكلام + تنبيه إن الملف يترفع من الشات */
+  if (files.length) $('#shareNote').hidden = false;
+  window.location.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
 }
 
 /* ---------------- ui plumbing ---------------- */
@@ -222,7 +310,7 @@ function toast(msg) {
   t.textContent = msg;
   t.classList.add('show');
   clearTimeout(toastT);
-  toastT = setTimeout(() => t.classList.remove('show'), 1800);
+  toastT = setTimeout(() => t.classList.remove('show'), 2200);
 }
 
 function go(screen) {
@@ -253,15 +341,24 @@ function init() {
     const saved = localStorage.getItem(LS_DRAFT);
     if (saved) draft.value = saved;
   } catch (e) {}
-  syncCompose();
+  syncSend();
 
   let saveT;
   draft.addEventListener('input', () => {
-    syncCompose();
+    syncSend();
     clearTimeout(saveT);
     saveT = setTimeout(() => { try { localStorage.setItem(LS_DRAFT, draft.value); } catch (e) {} }, 300);
   });
 
+  /* files */
+  const input = $('#fileInput');
+  $('#pickBtn').addEventListener('click', () => input.click());
+  input.addEventListener('change', () => {
+    addFiles(Array.from(input.files || []));
+    input.value = '';
+  });
+
+  /* modes */
   $$('.mode').forEach(btn => btn.addEventListener('click', () => {
     mode = btn.dataset.mode;
     $$('.mode').forEach(b => {
@@ -270,14 +367,18 @@ function init() {
       b.setAttribute('aria-checked', on ? 'true' : 'false');
     });
     $('#modeHint').textContent = HINTS[mode];
-    syncCompose();
+    syncSend();
   }));
 
+  $('#sendBtn').addEventListener('click', sendPost);
+
   $('#clearBtn').addEventListener('click', () => {
-    if (!draft.value.trim() || confirm('تمسح النص؟')) {
+    if (!draft.value.trim() && !attachments.length) return;
+    if (confirm('تمسح النص والملفات؟')) {
       draft.value = '';
+      attachments.slice().forEach((a, i) => removeFile(0));
       try { localStorage.removeItem(LS_DRAFT); } catch (e) {}
-      syncCompose();
+      syncSend();
       draft.focus();
     }
   });

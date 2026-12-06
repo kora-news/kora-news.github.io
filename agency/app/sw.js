@@ -2,7 +2,7 @@
    بيكاش الواجهة عشان التطبيق يفتح أوفلاين، وبيجيب ../data.json من النت الأول. */
 'use strict';
 
-const CACHE = 'kn-studio-v1';
+const CACHE = 'kn-studio-v2';
 const SHELL = [
   './',
   './index.html',
