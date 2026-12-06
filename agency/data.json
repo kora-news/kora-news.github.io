@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T02:15:00+02:00",
-  "source": "Graph API (Kora News Publisher), قراءة مباشرة",
+  "updated_at": "2026-12-06T02:36:04+02:00",
+  "source": "Graph API v27.0 (Kora News Publisher) - قراءة مباشرة",
   "page": {
     "name": "Kora News",
     "api_id": "122316284294859",
@@ -8,21 +8,15 @@
     "fans": 2880
   },
   "metrics": {
-    "reach": null,
-    "impressions": null,
-    "engagement": null,
-    "reel_views": null,
-    "comments": null,
-    "messages": null
+    "reach": 452,
+    "impressions": 1771,
+    "engagement": 59,
+    "reel_views": 6,
+    "page_views": 81,
+    "comments": 0,
+    "messages": 9
   },
-  "blocked": {
-    "reach": "يحتاج read_insights",
-    "impressions": "يحتاج read_insights",
-    "engagement": "يحتاج pages_read_engagement على مستوى الأب",
-    "reel_views": "يحتاج read_insights",
-    "comments": "يحتاج pages_read_user_content",
-    "messages": "يحتاج pages_messaging"
-  },
+  "blocked": {},
   "reels": [
     {
       "id": "2137879543506006",
@@ -46,7 +40,28 @@
   "posts": [
     {
       "id": "122316284294859_122328870626020302",
-      "created": "2026-12-05T21:53:49+02:00"
+      "created": "2026-12-05T19:53:49+0000",
+      "url": "https://www.facebook.com/reel/2137879543506006/"
+    },
+    {
+      "id": "122316284294859_122328866372020302",
+      "created": "2026-12-05T19:01:25+0000",
+      "url": "https://www.facebook.com/122328134054020302/posts/122328866372020302"
+    },
+    {
+      "id": "122316284294859_122328866000020302",
+      "created": "2026-12-05T18:59:35+0000",
+      "url": "https://www.facebook.com/122328134054020302/posts/122328866000020302"
+    },
+    {
+      "id": "122316284294859_122328856214020302",
+      "created": "2026-12-05T17:08:17+0000",
+      "url": "https://www.facebook.com/122328134054020302/posts/122328856214020302"
+    },
+    {
+      "id": "122316284294859_122328854654020302",
+      "created": "2026-12-05T16:43:24+0000",
+      "url": "https://www.facebook.com/122328134054020302/posts/122328854654020302"
     }
   ],
   "approvals": [],
@@ -78,13 +93,13 @@
     },
     {
       "name": "المحلل",
-      "status": "محجوب",
-      "role": "يحتاج Insights"
+      "status": "شغال",
+      "role": "Insights: وصول وتفاعل"
     },
     {
       "name": "مدير المجتمع",
-      "status": "محجوب",
-      "role": "يحتاج صلاحيات تعليقات ورسائل"
+      "status": "جزئي",
+      "role": "بيقرأ التعليقات والرسائل - الرد لسه مش متفعّل"
     },
     {
       "name": "الإعلانات",
@@ -93,5 +108,59 @@
     }
   ],
   "followers": 2880,
-  "fetched_at": "2026-12-06T00:34:47Z"
+  "window": "آخر 7 أيام",
+  "window_end": "2026-12-05",
+  "metric_notes": {
+    "reach": "مستخدمين فريدين شافوا المحتوى (7 أيام)",
+    "impressions": "إجمالي مرات ظهور المحتوى (7 أيام)",
+    "engagement": "لايك + كومنت + شير على البوستات (7 أيام)",
+    "reel_views": "مشاهدات فيديو أكثر من 3 ثواني (7 أيام)",
+    "page_views": "زيارات الصفحة (7 أيام)",
+    "comments": "تعليقات على آخر 25 بوست",
+    "messages": "محادثات ماسنجر مفتوحة"
+  },
+  "daily": [
+    {
+      "date": "2026-11-29",
+      "reach": 30,
+      "impressions": 104,
+      "engagement": 4
+    },
+    {
+      "date": "2026-11-30",
+      "reach": 84,
+      "impressions": 339,
+      "engagement": 7
+    },
+    {
+      "date": "2026-12-01",
+      "reach": 48,
+      "impressions": 225,
+      "engagement": 13
+    },
+    {
+      "date": "2026-12-02",
+      "reach": 80,
+      "impressions": 252,
+      "engagement": 4
+    },
+    {
+      "date": "2026-12-03",
+      "reach": 60,
+      "impressions": 168,
+      "engagement": 3
+    },
+    {
+      "date": "2026-12-04",
+      "reach": 72,
+      "impressions": 288,
+      "engagement": 16
+    },
+    {
+      "date": "2026-12-05",
+      "reach": 78,
+      "impressions": 395,
+      "engagement": 12
+    }
+  ]
 }
