@@ -66,6 +66,7 @@ button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer
 .screen>*{flex-shrink:0}
 @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
 .screen.noHud{padding-top:16px}
+#s-chat{padding-bottom:14px}
 .topbar{display:flex;align-items:center;gap:10px;margin-bottom:14px}
 .back{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;font-size:17px;
   background:rgba(255,255,255,.07);border:1px solid var(--line);backdrop-filter:blur(4px);transition:.15s}
@@ -250,13 +251,18 @@ button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer
 .msg .good{margin-top:6px;color:#8ef0c4;font-size:11.5px;direction:rtl;text-align:right;font-family:var(--f)}
 .chips{display:flex;gap:7px;overflow-x:auto;padding:8px 0;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
+#chatChips{flex-wrap:wrap;overflow:visible;row-gap:7px;justify-content:flex-start;padding-bottom:2px}
 .chip{white-space:nowrap;padding:8px 13px;border-radius:999px;font-size:12px;background:rgba(255,255,255,.07);
   border:1px solid var(--line);direction:ltr;flex:0 0 auto}
 .chip:active{background:rgba(255,209,102,.2)}
 .chatInput{display:flex;gap:8px;align-items:center;margin-top:8px;background:rgba(255,255,255,.06);
   border:1px solid var(--line);border-radius:18px;padding:6px 6px 6px 12px}
 .chatInput input{flex:1;background:none;border:0;outline:none;color:var(--ink);font-size:14px;direction:ltr;font-family:Georgia,serif}
-.chatInput input::placeholder{color:#7d74a8;direction:rtl;font-family:var(--f)}
+.chatInput .inWrap{position:relative;flex:1;min-width:0;display:flex;align-items:center}
+.chatInput input{flex:1;min-width:0;width:100%}
+.chatInput .ph{position:absolute;top:50%;transform:translateY(-50%);right:4px;left:4px;font-size:14px;color:#7d74a8;
+  font-family:var(--f);direction:rtl;text-align:right;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chatInput .inWrap.has .ph{display:none}
 .sendBtn{width:38px;height:38px;border-radius:14px;display:grid;place-items:center;font-size:16px;
   background:linear-gradient(135deg,#3ce8c4,#0ea5a0);color:#04211f;flex:0 0 auto}
 .typing{display:flex;gap:4px;align-self:flex-start;padding:12px 14px;border-radius:16px;background:rgba(58,45,120,.9);border:1px solid var(--line)}
@@ -549,7 +555,7 @@ button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer
       <span class="pill teal" style="margin-right:auto">AI</span></div>
     <div class="chatLog" id="chatLog"></div>
     <div class="chips" id="chatChips"></div>
-    <div class="chatInput"><input id="chatIn" placeholder="اكتب بالإنجليزي..." autocomplete="off"><button class="sendBtn" onclick="sendChat()">➤</button></div>
+    <div class="chatInput"><div class="inWrap" id="chatWrap"><input id="chatIn" autocomplete="off" aria-label="اكتب بالإنجليزي"><span class="ph">اكتب بالإنجليزي...</span></div><button class="sendBtn" onclick="sendChat()">➤</button></div>
   </section>
   <!-- ============ GAMES TAB ============ -->
   <section class="screen" id="s-games" data-tab="games">
@@ -1052,7 +1058,7 @@ function sendChat(txt){
   var inp=$('#chatIn');
   var t=(txt||inp.value||'').trim();
   if(!t) return;
-  inp.value=''; meSay(t); buzz(8);
+  inp.value=''; $('#chatWrap').classList.remove('has'); meSay(t); buzz(8);
   var hit=null;
   for(var i=0;i<FIX.length;i++){ if(FIX[i].re.test(t)){ hit=FIX[i]; break; } }
   setTimeout(function(){
@@ -1192,6 +1198,7 @@ paintXp(); renderLevels(); renderLessonWords(); paintSrs(); renderMap(); renderB
 buildMatch(); buildScramble(); initChat();
 $('#srsCard').addEventListener('click',function(){ srs(true) });
 $('#chatIn').addEventListener('keydown',function(e){ if(e.key==='Enter') sendChat(); });
+$('#chatIn').addEventListener('input',function(){ $('#chatWrap').classList.toggle('has',!!this.value); });
 if(location.hash){ var hh=location.hash.slice(1);
   if(hh==='quest'){ qStep=0; renderQuest(); }
   if(hh==='boss'){ bPhase=0; bossHp=4; heroHp=3; renderBoss(); }
