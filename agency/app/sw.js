@@ -1,8 +1,8 @@
 /* كورة نيوز · الاستوديو — service worker
-   بيكاش الواجهة عشان التطبيق يفتح أوفلاين، وبيجيب ../data.json من النت الأول. */
+   بيجيب الملفات من النت الأول (عشان التحديثات تظهر فورًا) ويرجع للكاش لو النت قطع. */
 'use strict';
 
-const CACHE = 'kn-studio-v2';
+const CACHE = 'kn-studio-v3';
 const SHELL = [
   './',
   './index.html',
@@ -31,30 +31,8 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-
-  if (url.pathname.endsWith('/agency/data.json')) {
-    e.respondWith(networkFirst(req, false));
-    return;
-  }
-  if (req.mode === 'navigate') {
-    e.respondWith(networkFirst(req, true));
-    return;
-  }
-  e.respondWith(cacheFirst(req));
+  e.respondWith(networkFirst(req, req.mode === 'navigate'));
 });
-
-async function cacheFirst(req) {
-  const cache = await caches.open(CACHE);
-  const hit = await cache.match(req, { ignoreSearch: true });
-  if (hit) return hit;
-  try {
-    const res = await fetch(req);
-    if (res && res.ok) cache.put(req, res.clone());
-    return res;
-  } catch (e) {
-    return new Response('', { status: 504, statusText: 'offline' });
-  }
-}
 
 async function networkFirst(req, isNav) {
   const cache = await caches.open(CACHE);
