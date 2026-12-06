@@ -16,7 +16,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=10">
+<link rel="stylesheet" href="app.css?v=11">
 </head>
 <body>
 
@@ -49,6 +49,7 @@
       <button type="button" class="status-refresh" id="statusRefresh">تحديث</button>
     </div>
     <div class="banner" id="staleBanner" hidden></div>
+    <div class="retry-row" id="dataRetry" hidden><button type="button" class="retry-btn">إعادة المحاولة</button></div>
 
     <div class="kpi-grid" id="kpiGrid" aria-live="polite">
       <div class="kpi skeleton"></div><div class="kpi skeleton"></div>
@@ -153,12 +154,14 @@
           <span>انشر</span>
         </button>
         <p class="pub-status" id="pmStatus" hidden></p>
+        <div class="retry-row" id="pmRetry" hidden><button type="button" class="retry-btn">إعادة المحاولة</button></div>
       </div>
       <button class="btn-pub is-off" id="publishBtn" type="button" aria-disabled="true">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-3-6-7-2z"/></svg>
         <span id="pubBtnLabel">أعد صياغته</span>
       </button>
       <p class="pub-status" id="pubStatus" hidden></p>
+      <div class="retry-row" id="pubRetry" hidden><button type="button" class="retry-btn">إعادة المحاولة</button></div>
 
       <div class="rw" id="rwWrap" hidden>
         <label class="rw-label" for="rwText">النسخة المعاد صياغتها — عدّلها زي ما تحب قبل النشر</label>
@@ -201,6 +204,7 @@
       <span id="inboxStatusText">لسه محمّلش</span>
     </div>
     <div class="banner" id="inboxBanner" hidden></div>
+    <div class="retry-row" id="inboxRetry" hidden><button type="button" class="retry-btn">إعادة المحاولة</button></div>
 
     <ul class="ib-list" id="inboxList"></ul>
   </section>
@@ -225,6 +229,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <noscript><p class="wrap">التطبيق محتاج JavaScript.</p></noscript>
-<script src="app.js?v=10" defer></script>
+<script src="app.js?v=11" defer></script>
 </body>
 </html>

@@ -18,6 +18,35 @@ const MEDIA_URL   = PUBLISH_URL.replace(/\/publish$/, '/media');    // رفع ص
 const DATA_API    = PUBLISH_URL.replace(/\/publish$/, '/data');     // أرقام الصفحة (محتاجة مفتاح النشر)
 const INBOX_URL   = PUBLISH_URL.replace(/\/publish$/, '/inbox');    // التعليقات والمحادثات
 const REPLY_URL   = PUBLISH_URL.replace(/\/publish$/, '/reply');    // الرد على تعليق أو رسالة
+
+/* ---------------- timeout لكل الطلبات ---------------- */
+const T_READ  = 15000;   // أرقام / صندوق الوارد
+const T_WRITE = 45000;   // نشر / إعادة صياغة / رفع / رد
+const MSG_TIMEOUT = 'السيرفر ماردّش في الوقت المتوقع. جرّب تاني.';
+const MSG_PUB_UNSURE = 'مش متأكد إن البوست اتنشر. افتح الصفحة قبل ما تعيد المحاولة.';
+const MSG_REPLY_UNSURE = 'مش متأكد إن الرد اتبعت. افتح الصفحة قبل ما تعيد المحاولة.';
+function isTimeout(e) { return !!(e && e.isTimeout); }
+async function tfetch(url, opts, ms) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), ms);
+  try {
+    const res = await fetch(url, Object.assign({}, opts || {}, { signal: ctl.signal }));
+    const raw = await res.text();   // الـ timer شغال لحد ما الجسم يوصل كله
+    return { ok: res.ok, status: res.status, text: async () => raw, json: async () => JSON.parse(raw) };
+  } catch (e) {
+    if (e && e.name === 'AbortError') { const t = new Error('TIMEOUT'); t.isTimeout = true; throw t; }
+    throw e;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+function showRetry(id, on, fn) {
+  const row = $('#' + id);
+  if (!row) return;
+  row.hidden = !on;
+  const b = row.querySelector('button');
+  if (b) b.onclick = on ? () => { row.hidden = true; fn(); } : null;
+}
 const LS_PUBKEY  = 'kn-studio:publish-key';           // كود النشر بيتحفظ على الجهاز بس
 
 const $  = (s) => document.querySelector(s);
@@ -68,7 +97,8 @@ async function loadData(manual) {
   const key = getPubKey();
   try {
     if (!key) throw new Error('NO_KEY');
-    const res = await fetch(DATA_API, { headers: { 'x-publish-key': key }, cache: 'no-store' });
+    showRetry('dataRetry', false);
+    const res = await tfetch(DATA_API, { headers: { 'x-publish-key': key }, cache: 'no-store' }, T_READ);
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const json = await res.json();
     DATA = (json && json.data && (json.data.page || json.data.metrics)) ? json.data : json;
@@ -77,6 +107,16 @@ async function loadData(manual) {
     render();
     if (manual) toast('اتحدثت · ' + clock(lastOkAt));
   } catch (err) {
+    if (isTimeout(err)) {
+      const cachedT = localStorage.getItem(LS_DATA);
+      if (cachedT) { try { DATA = JSON.parse(cachedT); render(); } catch (e) {} }
+      else if (SNAP) { DATA = SNAP; render(); }
+      else { $('#kpiGrid').innerHTML = ''; }
+      setStatus(MSG_TIMEOUT, 'err');
+      showBanner(MSG_TIMEOUT + (DATA ? ' الأرقام اللي تحت محفوظة من قبل.' : ''), true);
+      showRetry('dataRetry', true, () => loadData(true));
+      return;
+    }
     const msg = err && err.message ? err.message : '';
     const noKey = msg === 'NO_KEY';
     const badKey = msg === 'HTTP 401' || msg === 'HTTP 403';
@@ -422,11 +462,12 @@ async function publishText(text) {
 
   try {
     const body = img ? { key: key, text: text, image_url: img } : { key: key, text: text };
-    const res = await fetch(PUBLISH_URL, {
+    showRetry('pubRetry', false);
+    const res = await tfetch(PUBLISH_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(body)
-    });
+    }, T_WRITE);
     let data = {};
     try { data = await res.json(); } catch (e) {}
 
@@ -441,6 +482,11 @@ async function publishText(text) {
     pubStatus('اتنشر على الصفحة', 'ok', data.post_url);
     toast('اتنشر على الصفحة');
   } catch (err) {
+    if (isTimeout(err)) {
+      pubStatus(MSG_PUB_UNSURE, 'err');
+      showRetry('pubRetry', true, () => publishText(text));
+      return;
+    }
     pubStatus('فشل النشر: مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
   } finally {
     publishing = false;
@@ -466,11 +512,12 @@ async function rewriteNow() {
   pubStatus('بيعيد الصياغة… ثواني', 'busy');
 
   try {
-    const res = await fetch(REWRITE_URL, {
+    showRetry('pubRetry', false);
+    const res = await tfetch(REWRITE_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ key: key, text: text })
-    });
+    }, T_WRITE);
     let data = {};
     try { data = await res.json(); } catch (e) {}
 
@@ -488,6 +535,11 @@ async function rewriteNow() {
     const w = $('#rwWrap');
     if (w && w.scrollIntoView) w.scrollIntoView({ block: 'center', behavior: 'smooth' });
   } catch (err) {
+    if (isTimeout(err)) {
+      pubStatus(MSG_TIMEOUT, 'err');
+      showRetry('pubRetry', true, () => rewriteNow());
+      return;
+    }
     pubStatus('فشلت إعادة الصياغة: مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
   } finally {
     rewriting = false;
@@ -597,11 +649,12 @@ async function publishMedia() {
     fd.append('caption', caption);
     fd.append('kind', kind);
 
-    const res = await fetch(MEDIA_URL, {
+    showRetry('pmRetry', false);
+    const res = await tfetch(MEDIA_URL, {
       method: 'POST',
       headers: { Authorization: 'Bearer ' + key },
       body: fd
-    });
+    }, T_WRITE);
 
     const raw = await res.text();
     let data = {};
@@ -621,6 +674,11 @@ async function publishMedia() {
     pmStatus('اتنشر على الصفحة', 'ok', link);
     toast('اتنشر على الصفحة');
   } catch (err) {
+    if (isTimeout(err)) {
+      pmStatus(MSG_PUB_UNSURE, 'err');
+      showRetry('pmRetry', true, () => publishMedia());
+      return;
+    }
     pmStatus('فشل النشر: مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
   } finally {
     mediaPublishing = false;
@@ -764,11 +822,11 @@ async function sendReply() {
   ibStatus('بيبعت الرد…', 'busy');
 
   try {
-    const res = await fetch(REPLY_URL, {
+    const res = await tfetch(REPLY_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key },
       body: JSON.stringify({ type: target.type, id: target.id, text: text })
-    });
+    }, T_WRITE);
     const raw = await res.text();
     let data = {};
     try { data = JSON.parse(raw); } catch (e) {}
@@ -793,6 +851,12 @@ async function sendReply() {
     replyOpen = null;
     setTimeout(() => { renderInbox(); }, 900);
   } catch (err) {
+    if (isTimeout(err)) {
+      ibStatus(MSG_REPLY_UNSURE, 'err');
+      const b2 = $('#ibSend');
+      if (b2) { b2.classList.remove('is-off'); b2.textContent = 'إعادة المحاولة'; }
+      return;
+    }
     ibStatus('فشل الرد: مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
   } finally {
     replying = false;
@@ -814,7 +878,8 @@ async function loadInbox(manual) {
   if (btn) btn.disabled = true;
 
   try {
-    const res = await fetch(INBOX_URL, { headers: { Authorization: 'Bearer ' + key }, cache: 'no-store' });
+    showRetry('inboxRetry', false);
+    const res = await tfetch(INBOX_URL, { headers: { Authorization: 'Bearer ' + key }, cache: 'no-store' }, T_READ);
     const raw = await res.text();
     let data = {};
     try { data = JSON.parse(raw); } catch (e) {}
@@ -834,6 +899,11 @@ async function loadInbox(manual) {
     inboxSay('آخر تحديث ' + clock(Date.now()), 'ok');
     if (manual) toast('اتحدثت');
   } catch (err) {
+    if (isTimeout(err)) {
+      inboxSay(MSG_TIMEOUT, 'err');
+      showRetry('inboxRetry', true, () => loadInbox(true));
+      return;
+    }
     inboxSay('مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
     inboxBanner('اتأكد من النت وجرب «تحديث».');
   } finally {
