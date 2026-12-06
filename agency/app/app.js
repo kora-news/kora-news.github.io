@@ -233,6 +233,11 @@ function init() {
   /* tabs + hash routing */
   $$('.tab').forEach(t => t.addEventListener('click', () => go(t.dataset.screen)));
   go(location.hash === '#/new' ? 'new' : 'home');
+  window.addEventListener('hashchange', () => {
+    const target = location.hash === '#/new' ? 'new' : 'home';
+    const el = document.getElementById('screen-' + target);
+    if (el && el.hidden) go(target);
+  });
 
   /* refresh */
   $('#refreshBtn').addEventListener('click', () => loadData(true));
