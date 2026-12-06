@@ -4,7 +4,8 @@
 'use strict';
 
 const WA_NUMBER  = '16508702892';         // رقم واتساب الاستوديو (اللي بيستقبل البوستات)
-const DATA_URL   = '../data.json';
+const LIVE_DATA  = 'https://kora-news.github.io/agency/data.json';
+const DATA_URL   = location.protocol === 'file:' ? LIVE_DATA : '../data.json';
 const LS_DATA    = 'kn-studio:data';
 const LS_DRAFT   = 'kn-studio:draft';
 const STALE_MIN  = 45;                    // بعد كده بنقول إن البيانات ممكن تكون قديمة
@@ -36,6 +37,11 @@ function ago(iso) {
   const dd = Math.round(h / 24);
   return dd === 1 ? 'امبارح' : `قبل ${dd} أيام`;
 }
+function clock(ms) {
+  return new Date(ms).toLocaleTimeString('ar-EG-u-nu-latn', {
+    timeZone: 'Africa/Cairo', hour: 'numeric', minute: '2-digit'
+  });
+}
 function fmtSize(b) {
   if (b < 1024) return b + ' بايت';
   if (b < 1024 * 1024) return (b / 1024).toFixed(0) + ' ك.ب';
@@ -44,6 +50,7 @@ function fmtSize(b) {
 
 /* ---------------- state ---------------- */
 let DATA = null;
+let lastOkAt = 0;
 let mode = 'rephrase';
 let attachments = [];   // { file, url, kind }
 
@@ -55,19 +62,20 @@ async function loadData(manual) {
     const res = await fetch(DATA_URL + '?t=' + Date.now(), { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     DATA = await res.json();
+    lastOkAt = Date.now();
     try { localStorage.setItem(LS_DATA, JSON.stringify(DATA)); } catch (e) {}
     render();
-    if (manual) toast('الأرقام اتحدثت');
+    if (manual) toast('اتحدثت · ' + clock(lastOkAt));
   } catch (err) {
     const cached = localStorage.getItem(LS_DATA);
     if (cached) {
       try { DATA = JSON.parse(cached); render(); } catch (e) {}
-      setStatus('مش قادر أحدّث دلوقتي — دي آخر أرقام محفوظة.', 'old');
-      showBanner('النت قطع؟ التطبيق شغال بالبيانات المحفوظة.', false);
+      setStatus('مفيش اتصال — دي آخر أرقام محفوظة' + (lastOkAt ? ' · ' + clock(lastOkAt) : '') + '.', 'old');
+      showBanner('الطلب على السيرفر فشل. الأرقام اللي تحت محفوظة على الجهاز من آخر مرة اتصلت.', false);
     } else if (SNAP) {
       DATA = SNAP; render();
-      setStatus('مفيش نت — دي أرقام محفوظة من آخر تحديث.', 'old');
-      showBanner('التطبيق شغال أوفلاين بالبيانات المحفوظة، وهيتحدث أول ما النت يرجع.', false);
+      setStatus('مفيش اتصال — دي أرقام محفوظة من وقت التثبيت.', 'old');
+      showBanner('مش قادر أوصل للسيرفر. الأرقام دي من آخر نسخة محفوظة على الجهاز.', false);
     } else {
       setStatus('مش قادر أحمّل الأرقام.', 'err');
       showBanner('اتأكد من النت وجرب زر التحديث.', true);
@@ -334,6 +342,8 @@ function init() {
 
   /* refresh */
   $('#refreshBtn').addEventListener('click', () => loadData(true));
+  const sr = $('#statusRefresh');
+  if (sr) sr.addEventListener('click', () => loadData(true));
 
   /* compose */
   const draft = $('#draft');

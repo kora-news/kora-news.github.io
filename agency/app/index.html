@@ -16,7 +16,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=4">
+<link rel="stylesheet" href="app.css?v=5">
 </head>
 <body>
 
@@ -46,6 +46,7 @@
     <div class="status" id="status">
       <span class="dot" aria-hidden="true"></span>
       <span id="statusText">جاري تحميل الأرقام…</span>
+      <button type="button" class="status-refresh" id="statusRefresh">تحديث</button>
     </div>
     <div class="banner" id="staleBanner" hidden></div>
 
@@ -149,6 +150,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <noscript><p class="wrap">التطبيق محتاج JavaScript.</p></noscript>
-<script src="app.js?v=4" defer></script>
+<script src="app.js?v=5" defer></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
    بيجيب الملفات من النت الأول (عشان التحديثات تظهر فورًا) ويرجع للكاش لو النت قطع. */
 'use strict';
 
-const CACHE = 'kn-studio-v3';
+const CACHE = 'kn-studio-v5';
 const SHELL = [
   './',
   './index.html',
