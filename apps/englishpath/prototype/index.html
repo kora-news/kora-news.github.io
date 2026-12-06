@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#0b0818">
+<title>ELORE — The Language Realm</title>
+<style>
+:root{
+  --bg:#0a0718; --bg2:#161036; --card:rgba(28,22,62,.82); --card2:rgba(40,31,86,.9);
+  --gold:#ffd166; --gold2:#f5a524; --teal:#3ce8c4; --violet:#a78bfa; --pink:#ff7ab6;
+  --red:#ff5d6c; --green:#4ade80; --ink:#f6f1ff; --dim:#a79ed2; --line:rgba(167,139,250,.28);
+  --shadow:0 18px 40px rgba(0,0,0,.55);
+  --f:"Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#241a52 0%,#0a0718 55%,#05030d 100%);
+  font-family:var(--f);color:var(--ink);display:flex;align-items:center;justify-content:center;
+  min-height:100vh;overflow:hidden}
+button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer}
+/* ---------- phone shell ---------- */
+#phone{position:relative;width:390px;height:844px;max-height:100vh;background:
+  linear-gradient(180deg,#120c2c 0%,#0a0718 60%,#080513 100%);
+  border-radius:44px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.75),0 0 0 10px #16112b,0 0 0 12px #2a2350;
+  isolation:isolate}
+@media (max-width:430px){
+  body{display:block}
+  #phone{width:100vw;height:100dvh;max-height:none;border-radius:0;box-shadow:none}
+}
+#stars{position:absolute;inset:0;pointer-events:none;opacity:.85;z-index:0;
+  background-image:
+    radial-gradient(1.6px 1.6px at 12% 8%,#fff 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 78% 14%,#d9c9ff 50%,transparent 51%),
+    radial-gradient(1.8px 1.8px at 42% 26%,#fff 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 88% 44%,#bff7ea 50%,transparent 51%),
+    radial-gradient(1.6px 1.6px at 22% 58%,#fff 50%,transparent 51%),
+    radial-gradient(1.3px 1.3px at 66% 72%,#ffe9b8 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 34% 88%,#fff 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 92% 92%,#c9b8ff 50%,transparent 51%);
+  background-repeat:no-repeat;animation:tw 5.5s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.35}to{opacity:.95}}
+.glowA{position:absolute;width:320px;height:320px;border-radius:50%;filter:blur(70px);opacity:.35;z-index:0;pointer-events:none}
+/* ---------- HUD ---------- */
+#hud{position:absolute;top:0;left:0;right:0;height:66px;z-index:30;display:flex;align-items:center;gap:6px;
+  padding:10px 14px 0;background:linear-gradient(180deg,rgba(10,7,24,.96),rgba(10,7,24,0));
+  backdrop-filter:blur(6px);transition:opacity .2s}
+#hud.hide{opacity:0;pointer-events:none}
+.hudPill{display:flex;align-items:center;gap:5px;background:rgba(35,27,72,.85);border:1px solid var(--line);
+  border-radius:14px;padding:5px 9px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.hudPill .ic{font-size:14px;line-height:1}
+#xpWrap{flex:1;min-width:0}
+#xpBar{position:relative;height:19px;border-radius:9px;background:rgba(255,255,255,.09);overflow:hidden;border:1px solid rgba(255,209,102,.25)}
+#xpFill{height:100%;width:8%;border-radius:9px;background:linear-gradient(90deg,#ffd166,#f5a524 60%,#ff7ab6);
+  box-shadow:0 0 14px rgba(255,180,80,.7);transition:width .6s cubic-bezier(.2,.9,.2,1)}
+#xpTxt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:9.5px;font-weight:800;color:#2b1b00;letter-spacing:.2px;line-height:1;direction:ltr}
+.heroChip{display:flex;align-items:center;gap:6px;background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(60,232,196,.18));
+  border:1px solid var(--line);border-radius:16px;padding:3px 8px 3px 4px}
+.avatar{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:16px;
+  background:radial-gradient(circle at 35% 30%,#c4b5fd,#6d28d9 70%);box-shadow:0 0 0 2px rgba(255,209,102,.5)}
+/* ---------- screens ---------- */
+.screen{position:absolute;inset:0;display:none;flex-direction:column;overflow-y:auto;overflow-x:hidden;
+  padding:74px 16px 96px;z-index:10;scrollbar-width:none}
+.screen::-webkit-scrollbar{display:none}
+.screen.active{display:flex;animation:pop .3s cubic-bezier(.2,.9,.25,1)}
+.screen>*{flex-shrink:0}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+.screen.noHud{padding-top:16px}
+.topbar{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.back{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;font-size:17px;
+  background:rgba(255,255,255,.07);border:1px solid var(--line);backdrop-filter:blur(4px);transition:.15s}
+.back:active{transform:scale(.92);background:rgba(255,255,255,.14)}
+.topbar h2{font-size:16.5px;margin:0;font-weight:800}
+.topbar .sub{font-size:11px;color:var(--dim);margin-top:1px}
+/* ---------- generic bits ---------- */
+.card{background:linear-gradient(160deg,rgba(46,36,96,.85),rgba(22,17,48,.92));border:1px solid var(--line);
+  border-radius:20px;padding:14px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;inset:0;border-radius:20px;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.07),transparent 40%)}
+.title{font-size:19px;font-weight:900;margin:0 0 2px}
+.muted{color:var(--dim);font-size:12px;line-height:1.7}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:18px;
+  font-weight:800;font-size:15px;transition:transform .12s,filter .2s;border:1px solid transparent}
+.btn:active{transform:scale(.97)}
+.btn.gold{background:linear-gradient(135deg,#ffd166,#f5a524);color:#2b1b00;box-shadow:0 10px 26px rgba(245,165,36,.4)}
+.btn.violet{background:linear-gradient(135deg,#a78bfa,#7c3aed);color:#fff;box-shadow:0 10px 26px rgba(124,58,237,.45)}
+.btn.teal{background:linear-gradient(135deg,#3ce8c4,#0ea5a0);color:#062a26;box-shadow:0 10px 26px rgba(60,232,196,.35)}
+.btn.ghost{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}
+.btn.sm{padding:10px;font-size:13px;border-radius:14px;width:auto}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;
+  background:rgba(255,255,255,.08);border:1px solid var(--line);color:var(--dim)}
+.pill.gold{background:rgba(255,209,102,.14);color:var(--gold);border-color:rgba(255,209,102,.35)}
+.pill.teal{background:rgba(60,232,196,.14);color:var(--teal);border-color:rgba(60,232,196,.35)}
+.pill.ltr{direction:ltr}
+.pill.red{background:rgba(255,93,108,.14);color:var(--red);border-color:rgba(255,93,108,.35)}
+.row{display:flex;align-items:center;gap:10px}
+.spread{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gap{height:12px}
+.sect{font-size:12.5px;font-weight:800;color:var(--dim);letter-spacing:.3px;margin:18px 4px 9px}
+/* ---------- home ---------- */
+.brand{text-align:center;margin:0 0 2px}
+.brand .mark{font-size:31px;font-weight:900;letter-spacing:4px;
+  background:linear-gradient(180deg,#fff6d8,#ffd166 45%,#f5a524);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 4px 18px rgba(255,190,70,.45))}
+.brand .tag{font-size:10.5px;letter-spacing:3px;color:var(--dim);margin-top:-2px}
+.rune{font-size:15px;letter-spacing:9px;color:rgba(167,139,250,.75);margin-top:6px}
+.heroCard{margin-top:10px;background:linear-gradient(135deg,rgba(124,58,237,.35),rgba(14,165,160,.18) 70%,rgba(255,209,102,.12));
+  border:1px solid var(--line);border-radius:24px;padding:16px;position:relative;overflow:hidden}
+.heroCard .shine{position:absolute;width:180px;height:180px;border-radius:50%;filter:blur(40px);
+  background:radial-gradient(circle,rgba(255,209,102,.5),transparent 70%);top:-70px;left:-40px;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+.modeBtn{position:relative;display:flex;align-items:center;gap:14px;width:100%;padding:18px 16px;border-radius:22px;
+  text-align:right;overflow:hidden;border:1px solid rgba(255,255,255,.14);transition:transform .14s}
+.modeBtn:active{transform:scale(.975)}
+.modeBtn>div:nth-child(2){flex:1;min-width:0}
+.modeBtn .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;flex:0 0 auto;
+  background:rgba(0,0,0,.22);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.modeBtn .t{font-size:16.5px;font-weight:900;margin-bottom:3px;line-height:1.25}
+.modeBtn .d{font-size:11px;opacity:.9;line-height:1.55}
+.modeBtn.play{background:linear-gradient(135deg,#7c3aed,#a855f7 55%,#4c1d95);color:#fff;box-shadow:0 16px 34px rgba(124,58,237,.45)}
+.modeBtn.learn{background:linear-gradient(135deg,#0ea5a0,#3ce8c4 55%,#0f766e);color:#04211f;box-shadow:0 16px 34px rgba(60,232,196,.3)}
+.modeBtn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 45%,transparent 60%);
+  transform:translateX(-120%);animation:sheen 4.5s ease-in-out infinite}
+@keyframes sheen{0%,60%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.statRow{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}
+.stat{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:9px 8px;text-align:center}
+.stat .v{font-size:16px;font-weight:900;color:var(--gold)}
+.stat .k{font-size:10px;color:var(--dim);margin-top:2px}
+.questStrip{margin-top:14px;display:flex;align-items:center;gap:11px;padding:12px;border-radius:18px;
+  background:linear-gradient(120deg,rgba(255,209,102,.14),rgba(255,122,182,.12));border:1px solid rgba(255,209,102,.3)}
+/* ---------- bottom nav ---------- */
+#nav{position:absolute;bottom:0;left:0;right:0;height:74px;z-index:35;display:flex;align-items:center;justify-content:space-around;
+  padding:0 4px 10px;background:linear-gradient(180deg,rgba(12,9,28,.75),rgba(9,6,20,.98) 55%);
+  border-top:1px solid rgba(167,139,250,.18);backdrop-filter:blur(12px);transition:transform .25s,opacity .2s}
+#nav.hide{transform:translateY(110%);opacity:0}
+.tab{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9.5px;color:var(--dim);font-weight:700;
+  padding:6px 2px;flex:1;border-radius:14px;transition:.18s}
+.tab .ti{font-size:19px;line-height:1;transition:transform .18s}
+.tab.on{color:var(--gold)}
+.tab.on .ti{transform:translateY(-2px) scale(1.14);filter:drop-shadow(0 0 8px rgba(255,209,102,.75))}
+.tab:active .ti{transform:scale(.9)}
+/* ---------- levels ---------- */
+.lvl{display:flex;align-items:center;gap:12px;padding:12px;border-radius:18px;margin-bottom:10px;
+  background:linear-gradient(120deg,rgba(46,36,96,.9),rgba(22,17,48,.9));border:1px solid var(--line);
+  transition:transform .13s}
+.lvl:active{transform:scale(.98)}
+.lvl .num{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:15px;flex:0 0 auto;
+  background:linear-gradient(135deg,#ffd166,#f5a524);color:#2b1b00;box-shadow:0 6px 16px rgba(245,165,36,.35)}
+.lvl.locked{opacity:.55;filter:grayscale(.4)}
+.lvl.locked .num{background:rgba(255,255,255,.1);color:var(--dim);box-shadow:none}
+.lvl .bar{height:5px;border-radius:4px;background:rgba(255,255,255,.1);margin-top:6px;overflow:hidden}
+.lvl .bar i{display:block;height:100%;background:linear-gradient(90deg,#3ce8c4,#a78bfa);border-radius:4px}
+/* ---------- lesson ---------- */
+.player{position:relative;height:186px;border-radius:20px;overflow:hidden;
+  background:radial-gradient(circle at 50% 40%,#3b2a70,#140f2e 70%);border:1px solid var(--line);
+  display:grid;place-items:center;box-shadow:inset 0 0 60px rgba(0,0,0,.6)}
+.player .rings{position:absolute;inset:0;background:
+  repeating-radial-gradient(circle at 50% 45%,rgba(167,139,250,.14) 0 1px,transparent 1px 26px);opacity:.7}
+.playBtn{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:24px;
+  background:linear-gradient(135deg,#ffd166,#f5a524);color:#2b1b00;box-shadow:0 0 0 8px rgba(255,209,102,.16),0 12px 30px rgba(0,0,0,.5);
+  z-index:2;transition:transform .15s}
+.playBtn:active{transform:scale(.92)}
+.player .meta{position:absolute;bottom:0;left:0;right:0;padding:10px 12px;font-size:11px;color:#e6ddff;
+  background:linear-gradient(0deg,rgba(5,3,12,.9),transparent);display:flex;justify-content:space-between}
+.player.playing .rings{animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wordRow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:14px;
+  background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07);margin-bottom:8px}
+.wordRow .en{font-weight:800;font-size:14.5px;letter-spacing:.2px}
+.wordRow .ar{font-size:11.5px;color:var(--dim)}
+.spk{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:rgba(60,232,196,.14);
+  border:1px solid rgba(60,232,196,.35);font-size:15px;flex:0 0 auto}
+.spk:active{background:rgba(60,232,196,.3)}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;padding:13px 14px;border-radius:16px;margin-bottom:9px;
+  background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:14px;font-weight:600;transition:.15s}
+.opt:active{transform:scale(.985)}
+.opt .k{width:24px;height:24px;border-radius:8px;display:grid;place-items:center;font-size:11px;font-weight:900;
+  background:rgba(255,255,255,.1);flex:0 0 auto}
+.opt.ok{background:rgba(74,222,128,.16);border-color:rgba(74,222,128,.6);animation:pulseOk .45s}
+.opt.bad{background:rgba(255,93,108,.16);border-color:rgba(255,93,108,.6);animation:shake .4s}
+@keyframes pulseOk{0%{transform:scale(1)}45%{transform:scale(1.03)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}45%{transform:translateX(6px)}70%{transform:translateX(-3px)}}
+.fb{margin-top:4px;padding:12px;border-radius:14px;font-size:12.5px;line-height:1.7;display:none}
+.fb.show{display:block;animation:pop .25s}
+.fb.ok{background:rgba(74,222,128,.12);border:1px solid rgba(74,222,128,.4);color:#bff5d0}
+.fb.bad{background:rgba(255,93,108,.12);border:1px solid rgba(255,93,108,.4);color:#ffc9ce}
+/* ---------- map ---------- */
+.mapWrap{position:relative;padding:6px 0 4px}
+.pathSvg{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.kNode{position:relative;z-index:2;display:flex;align-items:center;gap:12px;width:100%;text-align:right;margin-bottom:14px;
+  padding:12px;border-radius:20px;background:linear-gradient(120deg,rgba(52,40,104,.9),rgba(20,15,44,.92));
+  border:1px solid var(--line);transition:transform .14s;box-shadow:0 12px 28px rgba(0,0,0,.45)}
+.kNode:active{transform:scale(.98)}
+.kNode.open{border-color:rgba(255,209,102,.55);box-shadow:0 0 0 1px rgba(255,209,102,.25),0 14px 30px rgba(0,0,0,.5)}
+.kNode.open::before{content:"";position:absolute;inset:-1px;border-radius:20px;pointer-events:none;
+  background:linear-gradient(120deg,rgba(255,209,102,.16),transparent 45%);animation:breathe 3.5s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.4}50%{opacity:1}}
+.kBadge{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:26px;flex:0 0 auto;
+  background:radial-gradient(circle at 35% 25%,#5b3fb0,#241a52);border:1px solid rgba(167,139,250,.5)}
+.kNode.open .kBadge{background:radial-gradient(circle at 35% 25%,#7c5ad6,#2a1f5e);box-shadow:0 0 22px rgba(167,139,250,.5)}
+.kNode.locked{opacity:.6}
+.kNode.locked .kBadge{filter:grayscale(.8);background:rgba(255,255,255,.07)}
+/* ---------- kingdom ---------- */
+.place{display:flex;align-items:center;gap:12px;width:100%;text-align:right;padding:13px;border-radius:18px;margin-bottom:10px;
+  background:linear-gradient(120deg,rgba(46,36,96,.86),rgba(20,15,44,.9));border:1px solid var(--line)}
+.place:active{transform:scale(.985)}
+.place .pi{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;
+  background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.3);flex:0 0 auto}
+/* ---------- dialogue ---------- */
+.npc{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}
+.portrait{width:56px;height:56px;border-radius:18px;flex:0 0 auto;display:grid;place-items:center;font-size:28px;
+  background:radial-gradient(circle at 35% 25%,#6d4bc4,#2a1d5c);border:1px solid rgba(167,139,250,.55);
+  box-shadow:0 0 24px rgba(124,58,237,.35)}
+.bubble{position:relative;background:linear-gradient(160deg,rgba(58,45,120,.95),rgba(28,21,60,.95));
+  border:1px solid var(--line);border-radius:18px 18px 18px 6px;padding:12px 14px;font-size:13.5px;line-height:1.75;
+  box-shadow:0 12px 26px rgba(0,0,0,.4);animation:pop .25s}
+.bubble .who{font-size:10.5px;color:var(--gold);font-weight:800;letter-spacing:.4px;margin-bottom:3px}
+.bubble .en{font-family:Georgia,"Times New Roman",serif;font-size:15px;color:#fff;direction:ltr;text-align:left;line-height:1.6}
+.bubble .tr{font-size:11px;color:var(--dim);margin-top:6px;direction:rtl;text-align:right}
+.choice{display:block;width:100%;text-align:right;padding:12px 14px;border-radius:15px;margin-bottom:8px;font-size:13px;
+  background:rgba(255,255,255,.055);border:1px solid var(--line);direction:ltr;text-align:left;transition:.14s}
+.choice:active{transform:scale(.985)}
+.choice:hover{border-color:rgba(255,209,102,.5);background:rgba(255,209,102,.08)}
+/* ---------- boss ---------- */
+.bossStage{position:relative;height:168px;border-radius:22px;overflow:hidden;border:1px solid rgba(255,93,108,.35);
+  background:radial-gradient(circle at 50% 55%,rgba(255,93,108,.28),rgba(20,8,30,.95) 70%);display:grid;place-items:center}
+.bossSprite{font-size:74px;filter:drop-shadow(0 12px 26px rgba(255,60,90,.6));animation:bossIdle 3s ease-in-out infinite}
+@keyframes bossIdle{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+.bossSprite.hit{animation:bossHit .5s}
+@keyframes bossHit{0%{transform:translateX(0);filter:brightness(2.4)}30%{transform:translateX(-14px) scale(1.05)}60%{transform:translateX(12px)}100%{transform:translateX(0)}}
+.hpBar{height:14px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden;border:1px solid rgba(255,93,108,.35)}
+.hpFill{height:100%;width:100%;background:linear-gradient(90deg,#ff5d6c,#ff9f43);transition:width .5s cubic-bezier(.2,.9,.2,1);
+  box-shadow:0 0 16px rgba(255,93,108,.7)}
+.phaseDots{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.phaseDots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.16);transition:.3s}
+.phaseDots i.done{background:var(--gold);box-shadow:0 0 10px rgba(255,209,102,.8)}
+.phaseDots i.cur{background:var(--red);box-shadow:0 0 12px rgba(255,93,108,.9);animation:pulseOk 1.4s infinite}
+/* ---------- chat ---------- */
+#s-chat{overflow:hidden}
+.chatLog{display:flex;flex-direction:column;gap:9px;padding-bottom:8px;flex:1 1 auto;min-height:0;overflow-y:auto}
+.msg{max-width:82%;padding:10px 13px;border-radius:16px;font-size:13px;line-height:1.65;position:relative;animation:pop .22s}
+.msg.them{align-self:flex-start;background:linear-gradient(150deg,rgba(58,45,120,.95),rgba(30,23,64,.95));
+  border:1px solid var(--line);border-bottom-right-radius:5px;direction:ltr;text-align:left;font-family:Georgia,serif;font-size:14.5px}
+.msg.me{align-self:flex-end;background:linear-gradient(150deg,#3ce8c4,#0ea5a0);color:#04211f;border-bottom-left-radius:5px;
+  font-weight:700;direction:ltr;text-align:left}
+.msg .corr{margin-top:7px;padding-top:7px;border-top:1px dashed rgba(255,93,108,.5);color:#ff8b96;font-size:12px;
+  direction:rtl;text-align:right;font-family:var(--f);font-weight:700}
+.msg .corr b{color:#ff5d6c}
+.msg .good{margin-top:6px;color:#8ef0c4;font-size:11.5px;direction:rtl;text-align:right;font-family:var(--f)}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:8px 0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;padding:8px 13px;border-radius:999px;font-size:12px;background:rgba(255,255,255,.07);
+  border:1px solid var(--line);direction:ltr;flex:0 0 auto}
+.chip:active{background:rgba(255,209,102,.2)}
+.chatInput{display:flex;gap:8px;align-items:center;margin-top:8px;background:rgba(255,255,255,.06);
+  border:1px solid var(--line);border-radius:18px;padding:6px 6px 6px 12px}
+.chatInput input{flex:1;background:none;border:0;outline:none;color:var(--ink);font-size:14px;direction:ltr;font-family:Georgia,serif}
+.chatInput input::placeholder{color:#7d74a8;direction:rtl;font-family:var(--f)}
+.sendBtn{width:38px;height:38px;border-radius:14px;display:grid;place-items:center;font-size:16px;
+  background:linear-gradient(135deg,#3ce8c4,#0ea5a0);color:#04211f;flex:0 0 auto}
+.typing{display:flex;gap:4px;align-self:flex-start;padding:12px 14px;border-radius:16px;background:rgba(58,45,120,.9);border:1px solid var(--line)}
+.typing i{width:6px;height:6px;border-radius:50%;background:#c9b8ff;animation:bounce 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bounce{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-5px);opacity:1}}
+/* ---------- games ---------- */
+.gameTile{position:relative;border-radius:22px;padding:16px;overflow:hidden;text-align:right;
+  background:linear-gradient(140deg,rgba(124,58,237,.55),rgba(20,15,44,.95));border:1px solid var(--line);min-height:132px;
+  display:flex;flex-direction:column;justify-content:space-between;transition:transform .14s}
+.gameTile:active{transform:scale(.975)}
+.gameTile.t2{background:linear-gradient(140deg,rgba(14,165,160,.5),rgba(20,15,44,.95))}
+.gameTile .gi{font-size:30px}
+.gameTile .gt{font-size:15px;font-weight:900;margin-top:8px}
+.gameTile .gd{font-size:10.5px;color:var(--dim);margin-top:2px}
+.tileGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mGrid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+.mCard{min-height:66px;border-radius:15px;padding:8px;display:grid;place-items:center;text-align:center;font-size:13px;font-weight:700;
+  background:rgba(255,255,255,.06);border:1px solid var(--line);transition:.16s;line-height:1.35}
+.mCard.sel{border-color:var(--gold);background:rgba(255,209,102,.18);transform:scale(1.02)}
+.mCard.done{background:rgba(74,222,128,.14);border-color:rgba(74,222,128,.5);color:#9df3bd;opacity:.65}
+.mCard.err{animation:shake .4s;border-color:rgba(255,93,108,.7);background:rgba(255,93,108,.14)}
+.mCard .en{font-family:Georgia,serif;direction:ltr}
+/* ---------- bag ---------- */
+.filters{display:flex;gap:7px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.fchip{white-space:nowrap;padding:7px 13px;border-radius:999px;font-size:11.5px;font-weight:700;
+  background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--dim)}
+.fchip.on{background:linear-gradient(135deg,#ffd166,#f5a524);color:#2b1b00;border-color:transparent}
+.wGrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.wCard{border-radius:16px;padding:11px;background:linear-gradient(150deg,rgba(46,36,96,.9),rgba(20,15,44,.92));
+  border:1px solid var(--line);position:relative;overflow:hidden;text-align:right;transition:transform .14s}
+.wCard:active{transform:scale(.97)}
+.wCard .w{font-family:Georgia,serif;font-size:14.5px;font-weight:700;direction:ltr;text-align:left;padding-left:32px}
+.wCard .m{font-size:11px;color:var(--dim);margin-top:2px}
+.ring{position:absolute;top:8px;left:8px;width:22px;height:22px;border-radius:50%;
+  background:conic-gradient(var(--teal) calc(var(--p)*1%),rgba(255,255,255,.12) 0);display:grid;place-items:center}
+.ring::after{content:"";width:15px;height:15px;border-radius:50%;background:#1a1440}
+/* ---------- character ---------- */
+.heroBig{position:relative;border-radius:24px;padding:18px;text-align:center;overflow:hidden;
+  background:radial-gradient(circle at 50% 0%,rgba(124,58,237,.55),rgba(18,13,40,.96) 65%);border:1px solid var(--line)}
+.heroBig .halo{position:absolute;width:200px;height:200px;border-radius:50%;top:-60px;left:50%;transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(255,209,102,.35),transparent 70%);filter:blur(20px)}
+.heroAv{width:96px;height:96px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;font-size:46px;
+  background:radial-gradient(circle at 35% 25%,#c4b5fd,#5b21b6 70%);box-shadow:0 0 0 4px rgba(255,209,102,.4),0 0 40px rgba(124,58,237,.6);
+  position:relative;z-index:2}
+.petCard{display:flex;gap:12px;align-items:center;border-radius:20px;padding:13px;
+  background:linear-gradient(120deg,rgba(60,232,196,.16),rgba(20,15,44,.94));border:1px solid rgba(60,232,196,.35)}
+.pet{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;font-size:32px;
+  background:radial-gradient(circle at 40% 30%,#a7f3d0,#0f766e);animation:petBounce 2.6s ease-in-out infinite}
+@keyframes petBounce{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px}
+.day{border-radius:12px;padding:7px 0;text-align:center;font-size:9.5px;color:var(--dim);
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07)}
+.day .d{font-size:13px;margin-top:3px;font-weight:900;color:#5f5688}
+.day.on{background:linear-gradient(160deg,rgba(255,209,102,.22),rgba(245,165,36,.1));border-color:rgba(255,209,102,.4);color:var(--gold)}
+.day.on .d{color:var(--gold)}
+/* ---------- settings ---------- */
+.setRow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 4px;
+  border-bottom:1px solid rgba(255,255,255,.06)}
+.setRow:last-child{border-bottom:0}
+.sw{width:46px;height:26px;border-radius:999px;background:rgba(255,255,255,.14);position:relative;flex:0 0 auto;transition:.2s}
+.sw i{position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.22s}
+.sw.on{background:linear-gradient(135deg,#3ce8c4,#0ea5a0)}
+.sw.on i{transform:translateX(-20px)}
+.gBtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:13px;border-radius:16px;
+  background:#fff;color:#1f1f1f;font-weight:800;font-size:14px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.gBtn:active{transform:scale(.98)}
+/* ---------- fx ---------- */
+#fx{position:absolute;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.floatXp{position:absolute;font-weight:900;color:var(--gold);font-size:16px;text-shadow:0 2px 10px rgba(0,0,0,.7);
+  animation:floatUp 1.15s ease-out forwards;z-index:70}
+@keyframes floatUp{0%{opacity:0;transform:translateY(10px) scale(.8)}25%{opacity:1;transform:translateY(-6px) scale(1.1)}
+  100%{opacity:0;transform:translateY(-56px) scale(1)}}
+.conf{position:absolute;width:8px;height:8px;border-radius:2px;animation:fall 1.6s linear forwards}
+@keyframes fall{0%{opacity:1;transform:translateY(0) rotate(0)}100%{opacity:0;transform:translateY(320px) rotate(420deg)}}
+#toast{position:absolute;left:50%;bottom:96px;transform:translate(-50%,20px);z-index:80;opacity:0;transition:.3s;
+  background:rgba(28,22,62,.97);border:1px solid var(--line);border-radius:16px;padding:11px 16px;font-size:12.5px;
+  font-weight:700;box-shadow:0 16px 40px rgba(0,0,0,.6);max-width:82%;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.shineTxt{background:linear-gradient(90deg,#fff6d8,#ffd166,#ff7ab6,#ffd166);-webkit-background-clip:text;background-clip:text;
+  color:transparent;background-size:300% 100%;animation:slide 6s linear infinite}
+@keyframes slide{to{background-position:300% 0}}
+.big{font-size:24px;font-weight:900}
+.center{text-align:center}
+.hr{height:1px;background:linear-gradient(90deg,transparent,rgba(167,139,250,.3),transparent);margin:14px 0}
+.mini{font-size:11px;color:var(--dim)}
+.stars3{color:var(--gold);letter-spacing:2px}
+</style>
+</head>
+<body>
+<div id="phone">
+  <div class="glowA" style="top:-120px;left:-80px;background:#7c3aed"></div>
+  <div class="glowA" style="bottom:-140px;right:-90px;background:#0ea5a0"></div>
+  <div id="stars"></div>
+  <!-- ============ HUD ============ -->
+  <div id="hud">
+    <div class="heroChip" onclick="tab('character')"><div class="avatar">🧙</div></div>
+    <div id="xpWrap"><div id="xpBar"><div id="xpFill"></div><div id="xpTxt">1,240 / 1,500 XP</div></div></div>
+    <div class="hudPill"><span class="ic">🔥</span><span id="streakN">7</span></div>
+    <div class="hudPill"><span class="ic">🪙</span><span id="coinN">340</span></div>
+    <button class="hudPill" style="padding:5px 8px;font-size:14px" onclick="go('settings')" aria-label="الإعدادات">⚙️</button>
+  </div>
+
+  <!-- ============ HOME ============ -->
+  <section class="screen active" id="s-home" data-tab="home">
+    <div class="brand">
+      <div class="mark">ELORE</div>
+      <div class="tag">THE LANGUAGE REALM</div>
+      <div class="rune">◆ ◆ ◆</div>
+    </div>
+    <div class="heroCard">
+      <div class="shine"></div>
+      <div class="row" style="justify-content:space-between;position:relative;z-index:2">
+        <div>
+          <div style="font-size:11px;color:var(--gold);font-weight:800;letter-spacing:.5px">رحلتك النهارده</div>
+          <div class="big" style="margin-top:2px">7 أيام متواصلة</div>
+          <div class="mini" style="margin-top:4px">كلمة واحدة كفاية تحافظ على الستريك</div>
+        </div>
+        <div class="avatar" style="width:52px;height:52px;font-size:26px">🧙</div>
+      </div>
+    </div>
+
+    <div class="gap"></div>
+    <button class="modeBtn play" onclick="go('play')">
+      <div class="ic">⚔️</div>
+      <div><div class="t">مود اللعب</div><div class="d">خريطة الممالك · كويستات بحوارات · زعيم في آخر كل مملكة</div></div>
+      <div style="margin-right:auto;font-size:20px;opacity:.7">‹</div>
+    </button>
+    <div class="gap"></div>
+    <button class="modeBtn learn" onclick="go('learn')">
+      <div class="ic">📚</div>
+      <div><div class="t">مود التعلّم</div><div class="d">الدروس على طول · فيديو وكلمات وواجب · من غير حوارات</div></div>
+      <div style="margin-right:auto;font-size:20px;opacity:.7">‹</div>
+    </button>
+
+    <div class="statRow">
+      <div class="stat"><div class="v">120</div><div class="k">كلمة في الشنطة</div></div>
+      <div class="stat"><div class="v">18</div><div class="k">درس خلصته</div></div>
+      <div class="stat"><div class="v">A1</div><div class="k">مستواك</div></div>
+    </div>
+
+    <div class="sect">كمّل من حيث ما وقفت</div>
+    <div class="questStrip" onclick="go('lesson')">
+      <div style="width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:rgba(0,0,0,.25)">🎬</div>
+      <div style="flex:1">
+        <div style="font-size:13px;font-weight:800">Lesson 12 · At the Market</div>
+        <div class="mini">Level 2 · 6 كلمات جديدة · واجب</div>
+      </div>
+      <div class="pill gold">كمّل</div>
+    </div>
+
+    <div class="sect">العاب سريعة</div>
+    <div class="tileGrid">
+      <button class="gameTile" onclick="go('match')"><div class="gi">🃏</div><div><div class="gt">word match</div><div class="gd">وصّل الكلمة بمعناها</div></div></button>
+      <button class="gameTile t2" onclick="go('scramble')"><div class="gi">🧩</div><div><div class="gt">sentence scramble</div><div class="gd">رتّب الجملة صح</div></div></button>
+    </div>
+    <div class="gap"></div>
+    <button class="btn ghost" onclick="go('chat')"><span>💬</span> اتكلم مع Mira — NPC بيصححلك</button>
+  </section>
+
+  <!-- ============ LEARN: LEVELS ============ -->
+  <section class="screen" id="s-learn" data-tab="learn">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>مود التعلّم</h2><div class="sub">6 مستويات · من A1 لـ C1</div></div></div>
+    <div class="card" style="background:linear-gradient(120deg,rgba(14,165,160,.35),rgba(20,15,44,.95));margin-bottom:14px">
+      <div class="spread"><div><div style="font-weight:900;font-size:14px">امتحان تحديد المستوى</div><div class="mini">20 سؤال · 5 دقايق · يفتحلك المستوى المناسب</div></div>
+        <button class="btn sm teal" onclick="toast('في النسخة الكاملة: 20 سؤال — هنا البروتوتايب')">ابدأ</button></div>
+    </div>
+    <div id="levelList"></div>
+    <div class="hr"></div>
+    <button class="btn violet" onclick="go('review')"><span>🔁</span> مراجعة النهارده (12 كلمة)</button>
+  </section>
+
+  <!-- ============ LESSONS LIST ============ -->
+  <section class="screen" id="s-lessons">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2 id="lvTitle">Level 1 · Greenvale</h2><div class="sub">A1 · Beginner · 10 دروس</div></div></div>
+    <div class="card" style="margin-bottom:12px">
+      <div class="spread"><span class="pill teal">خلصت 8 من 10</span><span class="pill gold ltr">+120 XP متاحة</span></div>
+      <div class="bar" style="height:6px;border-radius:4px;background:rgba(255,255,255,.1);margin-top:10px;overflow:hidden"><i style="display:block;height:100%;width:80%;background:linear-gradient(90deg,#3ce8c4,#a78bfa)"></i></div>
+    </div>
+    <div id="lessonList"></div>
+  </section>
+
+  <!-- ============ LESSON ============ -->
+  <section class="screen" id="s-lesson">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>Lesson 12 · At the Market</h2><div class="sub">Level 2 · A2 · 8 دقايق</div></div></div>
+    <div class="player" id="player">
+      <div class="rings"></div>
+      <button class="playBtn" onclick="playVideo()" id="playBtn">▶</button>
+      <div class="meta"><span>🎬 BBC Learning English · At the Market</span><span id="vidTime">00:00</span></div>
+    </div>
+    <div class="mini" style="margin-top:6px;text-align:center">فيديو يوتيوب مضمّن في النسخة الكاملة · هنا محاكاة للشكل</div>
+
+    <div class="sect">ملخص الدرس</div>
+    <div class="card"><div style="font-size:12.5px;line-height:1.9;color:#ddd6f5">في السوق بتسأل عن السعر، بتقارن بين حاجتين، وبتتفاوض بلطف. أهم حاجة: <b style="color:var(--teal)">How much is this?</b> و <b style="color:var(--teal)">Can I have two, please?</b></div></div>
+
+    <div class="sect">كلمات الدرس (6)</div>
+    <div id="wordList"></div>
+
+    <div class="sect">الواجب</div>
+    <div class="card" id="hwCard">
+      <div style="font-size:13px;font-weight:800;margin-bottom:10px">Complete: “How much ___ this shirt?”</div>
+      <button class="opt" onclick="hw(this,0)"><span class="k">A</span> is</button>
+      <button class="opt" onclick="hw(this,1)"><span class="k">B</span> are</button>
+      <button class="opt" onclick="hw(this,2)"><span class="k">C</span> do</button>
+      <div class="fb" id="hwFb"></div>
+    </div>
+
+    <div class="gap"></div>
+    <button class="btn ghost" onclick="go('chat')"><span>💬</span> تمرين تحدّث مع Mira</button>
+    <div class="gap"></div>
+    <button class="btn gold" onclick="finishLesson()"><span>✅</span> خلّص الدرس</button>
+  </section>
+  <!-- ============ REVIEW / SRS ============ -->
+  <section class="screen" id="s-review">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>مراجعة النهارده</h2><div class="sub">SRS · الكلمات اللي غلطت فيها</div></div></div>
+    <div class="card" style="margin-bottom:12px">
+      <div class="spread"><span class="pill red">5 كلمات محتاجة مراجعة</span><span class="pill">5 من 12</span></div>
+      <div class="bar" style="height:6px;border-radius:4px;background:rgba(255,255,255,.1);margin-top:10px;overflow:hidden"><i id="srsBar" style="display:block;height:100%;width:0%;background:linear-gradient(90deg,#ff7ab6,#ffd166);transition:.4s"></i></div>
+    </div>
+    <div class="card center" id="srsCard" style="min-height:210px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px">
+      <div class="mini" id="srsHint">اضغط على الكارت تشوف المعنى</div>
+      <div class="big shineTxt" id="srsWord" style="font-family:Georgia,serif;direction:ltr">bargain</div>
+      <div class="mini" id="srsPron" style="direction:ltr">/ˈbɑːɡɪn/ · noun</div>
+      <div id="srsBack" style="display:none;font-size:15px;font-weight:800;color:var(--teal);margin-top:6px">مساومة · سعر رخيص</div>
+      <div id="srsEx" style="display:none;font-size:12px;color:#d7cff5;direction:ltr;font-family:Georgia,serif;margin-top:4px">“That bag was a real bargain.”</div>
+    </div>
+    <div class="gap"></div>
+    <div class="grid2">
+      <button class="btn ghost" onclick="srs(false)">🔁 محتاجها تاني</button>
+      <button class="btn teal" onclick="srs(true)">✅ عارفها</button>
+    </div>
+    <div class="gap"></div>
+    <div class="card"><div class="mini">النظام بيرجّع الكلمة تاني بعد 1 يوم ← 3 أيام ← 7 أيام ← 21 يوم، حسب إجابتك. الغلط بيرجّعها لبكرة.</div></div>
+  </section>
+
+  <!-- ============ PLAY: MAP ============ -->
+  <section class="screen" id="s-play" data-tab="play">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>خريطة الممالك</h2><div class="sub">5 ممالك · كل مملكة مستوى CEFR</div></div></div>
+    <div class="card" style="margin-bottom:14px;background:linear-gradient(120deg,rgba(124,58,237,.35),rgba(20,15,44,.95))">
+      <div class="row" style="gap:12px"><div style="font-size:30px">🗝️</div>
+        <div style="flex:1"><div style="font-weight:900;font-size:13.5px">الكلمات مسروقة من العالم</div>
+          <div class="mini">كل مهمة بترجّع كلمة، وكل زعيم بيفتح مملكة.</div></div></div>
+    </div>
+    <div class="mapWrap" id="mapWrap"></div>
+  </section>
+
+  <!-- ============ KINGDOM ============ -->
+  <section class="screen" id="s-kingdom">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>Greenvale</h2><div class="sub">A1 · Beginner · مملكة البداية</div></div></div>
+    <div class="card" style="margin-bottom:12px;background:linear-gradient(120deg,rgba(60,232,196,.22),rgba(20,15,44,.95))">
+      <div class="row" style="gap:12px"><div style="font-size:34px">🏘️</div>
+        <div><div style="font-weight:900;font-size:14px">الوادي الأخضر</div>
+          <div class="mini">أهالي القرية فقدوا كلامهم. استرجع كلماتهم مهمة ورا مهمة.</div></div></div>
+      <div class="spread" style="margin-top:10px"><span class="pill teal">2 من 3 مهام</span><span class="pill gold">الزعيم متاح</span></div>
+    </div>
+    <div class="sect">أماكن المملكة</div>
+    <button class="place" onclick="startQuest()"><div class="pi">🍺</div><div style="flex:1"><div style="font-weight:800;font-size:13.5px">The Rusty Lantern · الحانة</div><div class="mini">مهمة: ساعد صاحب الحانة يفهم الزبون</div></div><span class="pill gold ltr"><span dir="ltr">+80 XP</span></span></button>
+    <button class="place" onclick="toast('المهمة دي في النسخة الكاملة')"><div class="pi">🛒</div><div style="flex:1"><div style="font-weight:800;font-size:13.5px">Greenmarket · السوق</div><div class="mini">مهمة: قارن الأسعار واشتري</div></div><span class="pill">خلصت ✓</span></button>
+    <button class="place" onclick="startBoss()"><div class="pi">🗿</div><div style="flex:1"><div style="font-weight:800;font-size:13.5px">Boss Gate · بوابة الزعيم</div><div class="mini">The Hollow Warden · 4 مراحل</div></div><span class="pill red">زعيم</span></button>
+    <div class="gap"></div>
+    <button class="place" onclick="go('chat')"><div class="pi">💬</div><div style="flex:1"><div style="font-weight:800;font-size:13.5px">Mira · الحكيمة</div><div class="mini">اتكلم معاها إنجليزي وهي تصححلك</div></div><span class="pill teal">AI</span></button>
+  </section>
+
+  <!-- ============ QUEST ============ -->
+  <section class="screen" id="s-quest">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>The Rusty Lantern</h2><div class="sub">مهمة رئيسية · Greenvale</div></div><span class="pill gold" style="margin-right:auto"><span dir="ltr">+80 XP</span></span></div>
+    <div id="questBody"></div>
+  </section>
+
+  <!-- ============ BOSS ============ -->
+  <section class="screen" id="s-boss">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>The Hollow Warden</h2><div class="sub">زعيم Greenvale · 4 مراحل</div></div></div>
+    <div class="bossStage"><div class="bossSprite" id="bossSprite">🗿</div>
+      <div style="position:absolute;top:8px;right:10px;font-size:11px;color:#ffb3bb;font-weight:800">HP <span id="bossHpN">4</span>/4</div>
+    </div>
+    <div class="hpBar" style="margin-top:10px"><div class="hpFill" id="bossHp"></div></div>
+    <div class="phaseDots" id="phaseDots"><i class="cur"></i><i></i><i></i><i></i></div>
+    <div class="sect" id="phaseLabel">المرحلة 1 · كلمات</div>
+    <div class="card" id="bossCard"></div>
+    <div class="gap"></div>
+    <div class="spread"><span class="pill">❤️ قلبك: <b id="heroHp">3</b>/3</span><span class="mini">كل إجابة صح بتنقص من الزعيم</span></div>
+  </section>
+
+  <!-- ============ CHAT ============ -->
+  <section class="screen" id="s-chat">
+    <div class="topbar"><button class="back" onclick="back()">›</button>
+      <div class="row" style="gap:9px"><div class="portrait" style="width:40px;height:40px;font-size:21px;border-radius:13px">🧝‍♀️</div>
+        <div><h2>Mira</h2><div class="sub">حكيمة Greenvale · بتصححلك على طول</div></div></div>
+      <span class="pill teal" style="margin-right:auto">AI</span></div>
+    <div class="chatLog" id="chatLog"></div>
+    <div class="chips" id="chatChips"></div>
+    <div class="chatInput"><input id="chatIn" placeholder="اكتب بالإنجليزي..." autocomplete="off"><button class="sendBtn" onclick="sendChat()">➤</button></div>
+  </section>
+  <!-- ============ GAMES TAB ============ -->
+  <section class="screen" id="s-games" data-tab="games">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>الألعاب</h2><div class="sub">اتمرن على الكلمات اللي جمعتها</div></div></div>
+    <div class="card" style="margin-bottom:12px">
+      <div class="spread"><div><div style="font-weight:900;font-size:13.5px">تحدي اليوم</div><div class="mini">5 جولات · +150 XP لو خلصت</div></div><span class="pill gold">🔥 2/5</span></div>
+    </div>
+    <div class="tileGrid">
+      <button class="gameTile" onclick="go('match')" style="min-height:150px"><div class="gi">🃏</div><div><div class="gt">word match</div><div class="gd">وصّل 5 كلمات بمعانيها في أقل وقت</div><div class="pill teal" style="margin-top:8px"><span dir="ltr">+60 XP</span></div></div></button>
+      <button class="gameTile t2" onclick="go('scramble')" style="min-height:150px"><div class="gi">🧩</div><div><div class="gt">sentence scramble</div><div class="gd">رتّب الكلمات واعمل جملة صح</div><div class="pill gold" style="margin-top:8px"><span dir="ltr">+60 XP</span></div></div></button>
+    </div>
+    <div class="sect">ألعاب تانية</div>
+    <button class="place" onclick="toast('Listen & pick — في النسخة الكاملة')"><div class="pi">🎧</div><div style="flex:1"><div style="font-weight:800;font-size:13.5px">Listen & Pick</div><div class="mini">اسمع الكلمة واختار الصورة</div></div><span class="pill">قريبًا</span></button>
+    <button class="place" onclick="toast('Speed round — في النسخة الكاملة')"><div class="pi">⚡</div><div style="flex:1"><div style="font-weight:800;font-size:13.5px">Speed Round</div><div class="mini">30 ثانية · أعلى سكور</div></div><span class="pill">قريبًا</span></button>
+  </section>
+
+  <!-- ============ MATCH ============ -->
+  <section class="screen" id="s-match">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>word match</h2><div class="sub">وصّل الكلمة بمعناها</div></div><span class="pill gold" style="margin-right:auto" id="matchScore" dir="ltr">0 / 5</span></div>
+    <div class="mini center" id="matchHint">اختار كلمة إنجليزي وبعدين معناها بالعربي</div>
+    <div class="mGrid" id="matchGrid"></div>
+    <div class="gap"></div>
+    <button class="btn ghost" onclick="buildMatch()">🔄 لعبة جديدة</button>
+  </section>
+
+  <!-- ============ SCRAMBLE ============ -->
+  <section class="screen" id="s-scramble">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>sentence scramble</h2><div class="sub">رتّب الجملة صح</div></div><span class="pill gold" style="margin-right:auto" id="scrScore" dir="ltr">0 / 3</span></div>
+    <div class="card center" style="min-height:96px;display:flex;align-items:center;justify-content:center">
+      <div id="scrAr" style="font-size:13px;color:var(--dim)">ترجمة الجملة هنا</div></div>
+    <div class="sect">جملتك</div>
+    <div id="scrBuilt" style="min-height:64px;border-radius:16px;border:1px dashed var(--line);padding:10px;display:flex;flex-wrap:wrap;gap:7px;align-content:flex-start"></div>
+    <div class="sect">الكلمات</div>
+    <div id="scrBank" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+    <div class="gap"></div>
+    <div class="grid2"><button class="btn ghost" onclick="buildScramble()">🔄 غيّر</button><button class="btn teal" onclick="checkScramble()">تحقق ✓</button></div>
+    <div class="fb" id="scrFb" style="margin-top:10px"></div>
+  </section>
+
+  <!-- ============ BAG ============ -->
+  <section class="screen" id="s-bag" data-tab="bag">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>الشنطة</h2><div class="sub">كروت الكلمات · <span id="bagCount">120</span> كلمة</div></div></div>
+    <div class="card" style="margin-bottom:12px">
+      <div class="spread" style="margin-bottom:8px"><span class="mini">متقنة</span><span class="mini">بتتراجع</span><span class="mini">جديدة</span></div>
+      <div style="display:flex;height:10px;border-radius:6px;overflow:hidden">
+        <i style="width:46%;background:linear-gradient(90deg,#3ce8c4,#0ea5a0)"></i>
+        <i style="width:34%;background:linear-gradient(90deg,#ffd166,#f5a524)"></i>
+        <i style="width:20%;background:rgba(255,255,255,.16)"></i>
+      </div>
+      <div class="mini" style="margin-top:8px">55 متقنة · 41 بتتراجع · 24 جديدة</div>
+    </div>
+    <div class="filters" id="bagFilters">
+      <button class="fchip on" onclick="filterBag(this,'all')">الكل</button>
+      <button class="fchip" onclick="filterBag(this,'new')">جديدة</button>
+      <button class="fchip" onclick="filterBag(this,'review')">بتتراجع</button>
+      <button class="fchip" onclick="filterBag(this,'known')">متقنة</button>
+    </div>
+    <div class="wGrid" id="bagGrid"></div>
+    <div class="gap"></div>
+    <div class="card"><div class="mini">كل كلمة بتتفتح ككارت: المعنى، مثال، النطق، ومستوى الإتقان. الكلمات الجديدة بتنزل من الدروس والمهام.</div></div>
+  </section>
+
+  <!-- ============ CHARACTER ============ -->
+  <section class="screen" id="s-character" data-tab="character">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>الشخصية</h2><div class="sub">Hero · Pet · Streak</div></div></div>
+    <div class="heroBig">
+      <div class="halo"></div>
+      <div class="heroAv">🧙</div>
+      <div style="font-size:17px;font-weight:900;position:relative;z-index:2">Ziad the Wordbearer</div>
+      <div class="mini" style="position:relative;z-index:2">Lv 4 · Mage · A1 → A2</div>
+      <div class="spread" style="margin-top:12px;position:relative;z-index:2">
+        <span class="pill gold">⚡ 1,240 XP</span><span class="pill">🔥 7 يوم</span><span class="pill teal">🪙 340</span>
+      </div>
+      <div class="bar" style="height:7px;border-radius:5px;background:rgba(255,255,255,.12);margin-top:12px;overflow:hidden;position:relative;z-index:2">
+        <i style="display:block;height:100%;width:82%;background:linear-gradient(90deg,#ffd166,#ff7ab6)"></i></div>
+      <div class="mini" style="margin-top:6px;position:relative;z-index:2">260 XP وتوصل Lv 5</div>
+    </div>
+    <div class="sect">الستريك</div>
+    <div class="card">
+      <div class="week" id="weekRow"></div>
+      <div class="mini" style="margin-top:10px">🔥 7 أيام · أعلى ستريك ليك: 11 يوم</div>
+    </div>
+    <div class="sect">الحيوان الأليف</div>
+    <div class="petCard">
+      <div class="pet" id="petFace">🦊</div>
+      <div style="flex:1"><div class="spread"><div style="font-weight:900;font-size:14px">Nib · نيب</div><span class="pill teal">مرحلة 2</span></div>
+        <div class="mini" style="margin-top:2px">روح الكلمات. بيكبر مع كل 20 كلمة جديدة.</div>
+        <div class="bar" style="height:6px;border-radius:4px;background:rgba(255,255,255,.12);margin-top:8px;overflow:hidden"><i style="display:block;height:100%;width:60%;background:linear-gradient(90deg,#3ce8c4,#a78bfa)"></i></div>
+        <div class="mini" style="margin-top:4px">12 كلمة وتفتح المرحلة 3</div>
+      </div>
+    </div>
+    <div class="sect">الحساب</div>
+    <button class="place" onclick="go('settings')"><div class="pi">⚙️</div><div style="flex:1"><div style="font-weight:800;font-size:13.5px">الإعدادات والحساب</div><div class="mini">جوجل · الصوت · التقدم</div></div><span style="opacity:.6">‹</span></button>
+    <div class="sect">شارات</div>
+    <div class="grid2">
+      <div class="card" style="padding:12px"><div style="font-size:22px">🏅</div><div style="font-weight:800;font-size:12px;margin-top:4px">First Steps</div><div class="mini">خلصت أول درس</div></div>
+      <div class="card" style="padding:12px"><div style="font-size:22px">🔥</div><div style="font-weight:800;font-size:12px;margin-top:4px">7-Day Flame</div><div class="mini">أسبوع كامل</div></div>
+      <div class="card" style="padding:12px;opacity:.45"><div style="font-size:22px">🗿</div><div style="font-weight:800;font-size:12px;margin-top:4px">Warden Slayer</div><div class="mini">اهزم الزعيم</div></div>
+      <div class="card" style="padding:12px;opacity:.45"><div style="font-size:22px">🗝️</div><div style="font-weight:800;font-size:12px;margin-top:4px">Kingdom 2</div><div class="mini">افتح Silverport</div></div>
+    </div>
+  </section>
+  <!-- ============ SETTINGS ============ -->
+  <section class="screen" id="s-settings">
+    <div class="topbar"><button class="back" onclick="back()">›</button><div><h2>الإعدادات</h2><div class="sub">الحساب والصوت والتقدم</div></div></div>
+    <div class="card" style="margin-bottom:12px">
+      <div class="row" style="gap:12px;margin-bottom:12px"><div class="avatar" style="width:44px;height:44px;font-size:22px">🧙</div>
+        <div style="flex:1"><div style="font-weight:900;font-size:13.5px" id="accName">لاعب محلي</div><div class="mini" id="accSub">التقدم محفوظ على الجهاز بس</div></div></div>
+      <button class="gBtn" id="gBtn" onclick="googleSign()"><span style="font-size:17px">G</span> سجّل بجوجل</button>
+      <div class="mini" style="margin-top:8px;text-align:center">مجاني · تقدمك يتخزن في السحابة وترجع من أي موبايل</div>
+    </div>
+    <div class="card" style="padding:2px 14px">
+      <div class="setRow"><div><div style="font-weight:800;font-size:13px">أصوات التطبيق</div><div class="mini">تأثيرات صح وغلط وفوز</div></div>
+        <div class="sw on" onclick="toggleSw(this)"><i></i></div></div>
+      <div class="setRow"><div><div style="font-weight:800;font-size:13px">اهتزاز</div><div class="mini">هزة خفيفة مع كل إجابة</div></div>
+        <div class="sw on" onclick="toggleSw(this)"><i></i></div></div>
+      <div class="setRow"><div><div style="font-weight:800;font-size:13px">تنبيه يومي</div><div class="mini">8 مساءً · كلمة واحدة تحافظ على الستريك</div></div>
+        <div class="sw on" onclick="toggleSw(this)"><i></i></div></div>
+      <div class="setRow"><div><div style="font-weight:800;font-size:13px">وضع الليل</div><div class="mini">دايمًا شغال في ELORE</div></div>
+        <div class="sw on" onclick="toast('الوضع الليلي هو الوحيد حاليًا 🌙')"><i></i></div></div>
+    </div>
+    <div class="sect">التقدم</div>
+    <div class="card" style="padding:2px 14px">
+      <div class="setRow" onclick="go('review')"><div style="font-weight:800;font-size:13px">مراجعة الكلمات</div><span class="pill">12</span></div>
+      <div class="setRow" onclick="toast('التصدير هيبقى في النسخة الكاملة')"><div style="font-weight:800;font-size:13px">صدّر تقدمك</div><span style="color:var(--dim)">›</span></div>
+      <div class="setRow" onclick="toast('مش هينمسح في البروتوتايب')"><div style="font-weight:800;font-size:13px;color:#ff8b96">امسح التقدم</div><span style="color:var(--dim)">›</span></div>
+    </div>
+    <div class="gap"></div>
+    <div class="card center"><div style="font-size:13px;font-weight:900;letter-spacing:2px" class="shineTxt">ELORE</div>
+      <div class="mini" style="margin-top:4px">v0.1 · بروتوتايب واجهات · كل البيانات وهمية</div></div>
+  </section>
+
+  <!-- ============ NAV ============ -->
+  <nav id="nav">
+    <button class="tab on" data-t="home" onclick="tab('home')"><span class="ti">🏠</span>البداية</button>
+    <button class="tab" data-t="learn" onclick="tab('learn')"><span class="ti">📚</span>تعلّم</button>
+    <button class="tab" data-t="play" onclick="tab('play')"><span class="ti">⚔️</span>العب</button>
+    <button class="tab" data-t="games" onclick="tab('games')"><span class="ti">🎮</span>ألعاب</button>
+    <button class="tab" data-t="bag" onclick="tab('bag')"><span class="ti">🎒</span>الشنطة</button>
+    <button class="tab" data-t="character" onclick="tab('character')"><span class="ti">🧙</span>الشخصية</button>
+  </nav>
+  <div id="fx"></div>
+  <div id="toast"></div>
+</div>
+
+<script>
+/* ================= state ================= */
+var S={xp:1240,xpMax:1500,streak:7,coins:340,lvl:4};
+var TABS={home:1,learn:1,play:1,games:1,bag:1,character:1};
+var stack=['home'], cur='home';
+
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+
+/* ================= navigation ================= */
+function paint(){
+  $$('.screen').forEach(function(sc){sc.classList.remove('active')});
+  var el=$('#s-'+cur); if(el){el.classList.add('active'); el.scrollTop=0;}
+  $('#hud').classList.toggle('hide',cur==='lesson'||cur==='quest'||cur==='boss');
+  $('#nav').classList.toggle('hide',!TABS[cur]);
+  $$('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.t===cur)});
+}
+function go(id){
+  if(cur===id) return;
+  stack.push(id); cur=id; paint(); buzz(8); ensure(id);
+}
+function ensure(id){
+  if(id==='quest' && !$('#questBody').innerHTML) renderQuest();
+  if(id==='boss' && !$('#bossCard').innerHTML) renderBoss();
+  if(id==='match' && !$('#matchGrid').children.length) buildMatch();
+  if(id==='scramble' && !$('#scrBank').children.length) buildScramble();
+  if(id==='lessons' && !$('#lessonList').children.length) openLevel(1);
+}
+function back(){
+  if(stack.length>1){stack.pop(); cur=stack[stack.length-1]; paint();}
+}
+function tab(id){ stack=[id]; cur=id; paint(); buzz(6); }
+
+/* ================= fx ================= */
+function buzz(ms){ try{ if(navigator.vibrate) navigator.vibrate(ms); }catch(e){} }
+function toast(t){
+  var el=$('#toast'); el.textContent=t; el.classList.add('show');
+  clearTimeout(el._t); el._t=setTimeout(function(){el.classList.remove('show')},2200);
+}
+function paintXp(){
+  var pct=Math.max(3,Math.round(S.xp/S.xpMax*100));
+  $('#xpFill').style.width=pct+'%';
+  $('#xpTxt').textContent=S.xp.toLocaleString('en-US')+' / '+S.xpMax.toLocaleString('en-US')+' XP';
+}
+function addXp(n,fromEl){
+  S.xp+=n;
+  if(S.xp>=S.xpMax){ S.xp-=S.xpMax; S.xpMax=Math.round(S.xpMax*1.15); S.lvl++; toast('🎉 وصلت Level '+S.lvl+'!'); }
+  var pct=Math.max(3,Math.round(S.xp/S.xpMax*100));
+  $('#xpFill').style.width=pct+'%';
+  $('#xpTxt').textContent=S.xp.toLocaleString('en-US')+' / '+S.xpMax.toLocaleString('en-US')+' XP';
+  var host=$('#fx'), r=$('#phone').getBoundingClientRect();
+  var x,y;
+  if(fromEl){var b=fromEl.getBoundingClientRect(); x=b.left-r.left+b.width/2; y=b.top-r.top;}
+  else {x=r.width/2; y=140;}
+  var f=document.createElement('div'); f.className='floatXp'; f.textContent='+'+n+' XP';
+  f.style.left=(x-22)+'px'; f.style.top=y+'px'; host.appendChild(f);
+  setTimeout(function(){f.remove()},1200);
+  confetti(x,y,8);
+}
+function confetti(x,y,n){
+  var host=$('#fx');
+  var cols=['#ffd166','#3ce8c4','#a78bfa','#ff7ab6','#4ade80'];
+  for(var i=0;i<n;i++){
+    var c=document.createElement('i'); c.className='conf';
+    c.style.left=(x+(Math.random()*70-35))+'px'; c.style.top=(y+Math.random()*20)+'px';
+    c.style.background=cols[Math.floor(Math.random()*cols.length)];
+    c.style.animationDelay=(Math.random()*.25)+'s';
+    host.appendChild(c); (function(c){setTimeout(function(){c.remove()},1900)})(c);
+  }
+}
+/* ================= data ================= */
+var LEVELS=[
+ {n:1,name:'Greenvale',cefr:'A1',sub:'Beginner',lessons:10,done:8,open:true,ic:'🌿'},
+ {n:2,name:'Silverport',cefr:'A2',sub:'Elementary',lessons:10,done:2,open:true,ic:'⚓'},
+ {n:3,name:'Eldoria',cefr:'B1',sub:'Intermediate',lessons:10,done:0,open:false,ic:'🌳'},
+ {n:4,name:'Aetherion',cefr:'B2',sub:'Upper Intermediate',lessons:10,done:0,open:false,ic:'🏛️'},
+ {n:5,name:'The Lost Kingdom',cefr:'C1–C2',sub:'Advanced',lessons:10,done:0,open:false,ic:'🗝️'}
+];
+var LESSONS=[
+ {t:'Hello, traveler',sub:'التحيات والتعارف',ic:'👋',done:true},
+ {t:'Numbers & Colours',sub:'الأرقام والألوان',ic:'🎨',done:true},
+ {t:'This is my house',sub:'الأشياء حواليك',ic:'🏠',done:true},
+ {t:'Simple sentences',sub:'جمل بسيطة',ic:'✏️',done:true},
+ {t:'At the market',sub:'السوق والأسعار',ic:'🛒',done:false,now:true},
+ {t:'Directions',sub:'الاتجاهات',ic:'🧭',done:false},
+ {t:'Daily routine',sub:'يومك',ic:'☀️',done:false}
+];
+var WORDS=[
+ {en:'bargain',ar:'مساومة · سعر رخيص',ex:'That bag was a real bargain.',p:82,st:'known'},
+ {en:'receipt',ar:'إيصال',ex:'Keep the receipt, please.',p:64,st:'review'},
+ {en:'discount',ar:'خصم',ex:'Is there a discount on this?',p:90,st:'known'},
+ {en:'queue',ar:'طابور',ex:'The queue is very long.',p:30,st:'new'},
+ {en:'aisle',ar:'ممر',ex:'It is in aisle four.',p:55,st:'review'},
+ {en:'cashier',ar:'الكاشير',ex:'Ask the cashier for change.',p:74,st:'known'},
+ {en:'refund',ar:'استرداد فلوس',ex:'I would like a refund.',p:18,st:'new'},
+ {en:'change',ar:'فكة · تغيير',ex:'Here is your change.',p:88,st:'known'},
+ {en:'expensive',ar:'غالي',ex:'That watch is too expensive.',p:40,st:'review'},
+ {en:'cheap',ar:'رخيص',ex:'These apples are cheap.',p:95,st:'known'},
+ {en:'customer',ar:'زبون',ex:'The customer is waiting.',p:62,st:'review'},
+ {en:'open',ar:'يفتح',ex:'The shop opens at nine.',p:12,st:'new'}
+];
+
+/* ================= levels + lessons ================= */
+function renderLevels(){
+  var h='';
+  LEVELS.forEach(function(L){
+    h+='<button class="lvl '+(L.open?'':'locked')+'" onclick="'+(L.open?'openLevel('+L.n+')':'toast(\'🔒 افتحها بعد ما تخلص اللي قبلها\')')+'">'+
+      '<div class="num">'+L.n+'</div>'+
+      '<div style="flex:1;min-width:0">'+
+        '<div class="spread"><div style="font-weight:900;font-size:14px">'+L.name+' <span class="mini">· '+L.cefr+'</span></div>'+
+        (L.open?'<span class="pill gold">'+L.done+'/'+L.lessons+'</span>':'<span class="pill">🔒</span>')+'</div>'+
+        '<div class="mini">'+L.sub+(L.open?' · '+L.ic:' · قريبًا')+'</div>'+
+        (L.open?'<div class="bar"><i style="width:'+Math.round(L.done/L.lessons*100)+'%"></i></div>':'')+
+      '</div></button>';
+  });
+  $('#levelList').innerHTML=h;
+}
+function openLevel(n){
+  var L=LEVELS[n-1];
+  $('#lvTitle').textContent='Level '+L.n+' · '+L.name;
+  $('#s-lessons .sub').textContent=L.cefr+' · '+L.sub+' · '+L.lessons+' دروس';
+  var h='';
+  LESSONS.forEach(function(x,i){
+    h+='<button class="place" onclick="'+(x.done||x.now?"go('lesson')":'toast(\'الدرس ده مقفول — خلّص اللي قبله\')')+'">'+
+      '<div class="pi">'+x.ic+'</div><div style="flex:1"><div style="font-weight:800;font-size:13.5px;direction:ltr;text-align:right">'+(i+1)+'. '+x.t+'</div>'+
+      '<div class="mini">'+x.sub+'</div></div>'+
+      (x.done?'<span class="pill">✓</span>':x.now?'<span class="pill gold">كمّل</span>':'<span class="pill">🔒</span>')+'</button>';
+  });
+  $('#lessonList').innerHTML=h;
+  go('lessons');
+}
+
+/* ================= lesson ================= */
+var LESSON_WORDS=[
+ {en:'market',ar:'سوق'},{en:'price',ar:'سعر'},{en:'how much',ar:'بكام'},{en:'cheap',ar:'رخيص'},{en:'expensive',ar:'غالي'},{en:'change',ar:'فكة'}
+];
+function renderLessonWords(){
+  var h='';
+  LESSON_WORDS.forEach(function(w){
+    h+='<div class="wordRow"><div><div class="en" style="direction:ltr;text-align:left">'+w.en+'</div><div class="ar">'+w.ar+'</div></div>'+
+      '<button class="spk" onclick="speak(\''+w.en.replace(/'/g,"\\'")+'\',this)">🔊</button></div>';
+  });
+  $('#wordList').innerHTML=h;
+}
+function speak(txt,btn){
+  try{
+    if(window.speechSynthesis){
+      var u=new SpeechSynthesisUtterance(txt); u.lang='en-US'; u.rate=.9; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+  }catch(e){}
+  if(btn){btn.style.transform='scale(1.15)'; setTimeout(function(){btn.style.transform=''},180)}
+}
+function playVideo(){
+  var p=$('#player'); p.classList.toggle('playing');
+  var btn=$('#playBtn'); btn.textContent=p.classList.contains('playing')?'❚❚':'▶';
+  if(p.classList.contains('playing')){
+    var t=0; clearInterval(window._vid);
+    window._vid=setInterval(function(){
+      t+=1; $('#vidTime').textContent='0'+Math.floor(t/60)+':'+('0'+t%60).slice(-2);
+    },1000);
+  } else clearInterval(window._vid);
+}
+function hw(el,idx){
+  $$('#hwCard .opt').forEach(function(o){o.classList.remove('ok','bad')});
+  var fb=$('#hwFb');
+  if(idx===0){ el.classList.add('ok'); fb.className='fb ok show'; fb.innerHTML='✅ <b>صح!</b> “How much <b>is</b> this shirt?” — لأن الفاعل مفرد (this shirt).'; addXp(20,el); }
+  else{ el.classList.add('bad'); fb.className='fb bad show'; fb.innerHTML='❌ غلط. الصح <b>is</b>، مش '+el.textContent.trim()+' — الفاعل مفرد فبنستخدم is.'; buzz(40); }
+}
+function finishLesson(){
+  addXp(60,$('#hwCard')); toast('🎉 خلّصت الدرس · +60 XP · 6 كلمات في الشنطة');
+}
+
+/* ================= SRS ================= */
+var SRS=[
+ {en:'bargain',p:'/ˈbɑːɡɪn/ · noun',ar:'مساومة · سعر رخيص',ex:'“That bag was a real bargain.”'},
+ {en:'receipt',p:'/rɪˈsiːt/ · noun',ar:'إيصال',ex:'“Keep the receipt, please.”'},
+ {en:'refund',p:'/ˈriːfʌnd/ · noun',ar:'استرداد فلوس',ex:'“I would like a refund.”'},
+ {en:'queue',p:'/kjuː/ · noun',ar:'طابور',ex:'“The queue is very long.”'},
+ {en:'expensive',p:'/ɪkˈspensɪv/ · adj',ar:'غالي',ex:'“That watch is too expensive.”'}
+];
+var srsI=0;
+function paintSrs(){
+  var w=SRS[srsI%SRS.length];
+  $('#srsWord').textContent=w.en; $('#srsPron').textContent=w.p;
+  $('#srsBack').textContent=w.ar; $('#srsBack').style.display='none';
+  $('#srsEx').textContent=w.ex; $('#srsEx').style.display='none';
+  $('#srsHint').textContent='اضغط على الكارت تشوف المعنى';
+  $('#srsBar').style.width=Math.round(srsI/SRS.length*100)+'%';
+}
+function srs(known){
+  var card=$('#srsCard');
+  if($('#srsBack').style.display==='none'){
+    $('#srsBack').style.display='block'; $('#srsEx').style.display='block'; $('#srsHint').textContent='عارفها؟';
+    return;
+  }
+  srsI++;
+  if(known){ addXp(10,card); toast('✅ تمام · هترجع بعد 3 أيام'); }
+  else { toast('🔁 رجعت لبكرة'); }
+  if(srsI>=SRS.length){ srsI=0; toast('خلصت مراجعة النهارده 🎉 +50 XP'); addXp(50,card); }
+  paintSrs();
+}
+/* ================= map ================= */
+function renderMap(){
+  var h='';
+  LEVELS.forEach(function(L,i){
+    var open = i<2;
+    h+='<button class="kNode '+(open?'open':'locked')+'" onclick="'+(open?(i===0?"go('kingdom')":"toast('Silverport مفتوحة · المهمة الأولى في النسخة الكاملة')"):'toast(\'🔒 اهزم زعيم المملكة اللي قبلها\')')+'">'+
+      '<div class="kBadge">'+L.ic+'</div>'+
+      '<div style="flex:1;min-width:0"><div class="spread"><div style="font-weight:900;font-size:14.5px;direction:ltr;text-align:right">'+L.name+'</div>'+
+      (open?'<span class="pill gold">'+L.cefr+'</span>':'<span class="pill">🔒</span>')+'</div>'+
+      '<div class="mini">'+L.sub+' · '+L.done+'/'+L.lessons+' مهام</div>'+
+      (i===0?'<div class="pill teal" style="margin-top:6px">الزعيم مستنيك</div>':'')+'</div>'+
+      '<div style="font-size:18px;opacity:.6">‹</div></button>';
+  });
+  $('#mapWrap').innerHTML=h;
+}
+
+/* ================= quest ================= */
+var QUEST=[
+ {who:'Bran · صاحب الحانة',en:'Traveler! Nobody here can speak. I need to order food for a guest — can you help me?',
+  tr:'المسافر! مفيش حد هنا عارف يتكلم. محتاج أطلب أكل لضيف — تساعدني؟',
+  ch:[{t:'Of course. What do you need?',ok:true,reply:'Thank you! He wants a hot meal. What should I say?'},
+      {t:'I no understand.',ok:false,reply:'Hmm. Try: “Of course. What do you need?” — simple and polite.'},
+      {t:'Why me?',ok:false,reply:'That sounds rude. Let’s stay kind: “Of course. What do you need?”'}]},
+ {who:'Bran · صاحب الحانة',en:'The guest asked: “Do you have anything without meat?” How do I answer?',
+  tr:'الضيف سأل: عندك حاجة من غير لحمة؟ أرد إزاي؟',
+  ch:[{t:'Yes, we have a vegetable soup.',ok:true,reply:'Perfect! He smiled. You just saved my inn.'},
+      {t:'Yes, we have vegetable soup it is good.',ok:false,reply:'Almost — “Yes, we have a vegetable soup.” Keep it short and correct.'},
+      {t:'No meat no.',ok:false,reply:'Too broken. Try the full sentence: “Yes, we have a vegetable soup.”'}]},
+ {who:'Bran · صاحب الحانة',en:'Last thing — he asks how much it costs. Tell him: “It costs five coins.”',
+  tr:'آخر حاجة — بيسأل بكام. قوله: “It costs five coins.”',
+  ch:[{t:'It cost five coins.',ok:false,reply:'Close! Third person: “It cost<b>s</b> five coins.”'},
+      {t:'It costs five coins.',ok:true,reply:'Exactly! The guest paid and the words came back to the inn.'},
+      {t:'Five coins it is.',ok:false,reply:'Nice try, but the target sentence is “It costs five coins.”'}]}
+];
+var qStep=0;
+function startQuest(){ qStep=0; renderQuest(); go('quest'); }
+function renderQuest(){
+  var q=QUEST[qStep];
+  var h='<div class="card" style="margin-bottom:12px"><div class="spread"><span class="pill gold">مهمة 1 من 3</span><span class="pill"><span dir="ltr">+80 XP</span></span></div></div>';
+  h+='<div class="npc"><div class="portrait">🧔</div><div class="bubble"><div class="who">'+q.who+'</div><div class="en">'+q.en+'</div><div class="tr">'+q.tr+'</div></div></div>';
+  h+='<div class="sect">اختار ردك</div>';
+  q.ch.forEach(function(c,i){ h+='<button class="choice" onclick="pickChoice('+i+',this)">'+c.t+'</button>'; });
+  h+='<div class="fb" id="qFb"></div>';
+  $('#questBody').innerHTML=h;
+}
+function pickChoice(i,el){
+  var q=QUEST[qStep], c=q.ch[i], fb=$('#qFb');
+  el.style.borderColor = c.ok?'rgba(74,222,128,.7)':'rgba(255,93,108,.7)';
+  el.style.background = c.ok?'rgba(74,222,128,.14)':'rgba(255,93,108,.14)';
+  fb.className='fb '+(c.ok?'ok':'bad')+' show';
+  fb.innerHTML=(c.ok?'✅ ':'❌ ')+c.reply;
+  if(!c.ok){ buzz(40); return; }
+  addXp(25,el); buzz(15);
+  qStep++;
+  if(qStep<QUEST.length){ setTimeout(renderQuest,1100); }
+  else setTimeout(questEnd,1000);
+}
+function questEnd(){
+  $('#questBody').innerHTML=
+   '<div class="card center" style="padding:26px 16px">'+
+   '<div style="font-size:54px">🏮</div>'+
+   '<div class="big shineTxt" style="margin-top:8px">المهمة خلصت!</div>'+
+   '<div class="mini" style="margin-top:6px">رجّعت الكلام للحانة · +80 XP · كلمتين جداد في الشنطة</div>'+
+   '<div class="row" style="justify-content:center;gap:8px;margin-top:12px"><span class="pill gold ltr"><span dir="ltr">+80 XP</span></span><span class="pill teal">bargain</span><span class="pill teal">receipt</span></div>'+
+   '</div><div class="gap"></div>'+
+   '<button class="btn violet" onclick="startBoss()">⚔️ روح لبوابة الزعيم</button>'+
+   '<div class="gap"></div><button class="btn ghost" onclick="go(\'kingdom\')">ارجع للمملكة</button>';
+  confetti(195,300,26); addXp(80,null);
+}
+
+/* ================= boss ================= */
+var BOSS=[
+ {lab:'المرحلة 1 · كلمات',q:'Which word means “a low price”?',ar:'أي كلمة معناها سعر رخيص؟',opts:['bargain','receipt','aisle'],a:0,tip:'bargain = مساومة / سعر رخيص'},
+ {lab:'المرحلة 2 · استماع',q:'“Where is the cashier?” — what are you asking?',ar:'بتسأل عن إيه؟',opts:['مكان الكاشير','سعر المنتج','وقت الإغلاق'],a:0,tip:'cashier = الكاشير'},
+ {lab:'المرحلة 3 · قواعد',q:'She ___ to the market every Friday.',ar:'اختار التصريف الصح',opts:['go','goes','going'],a:1,tip:'he/she/it + s → goes'},
+ {lab:'المرحلة 4 · تحدث',q:'Which one is the polite way to ask?',ar:'أي جملة أسلوبها مهذب؟',opts:['I would like a refund.','I like refund.','I want refund now.'],a:0,tip:'I would like… = أسلوب مهذب'}
+];
+var bPhase=0, bossHp=4, heroHp=3;
+function startBoss(){ bPhase=0; bossHp=4; heroHp=3; renderBoss(); go('boss'); }
+function renderBoss(){
+  if(bPhase>=BOSS.length) return bossWin();
+  var b=BOSS[bPhase];
+  $('#phaseLabel').textContent=b.lab;
+  $('#bossHpN').textContent=bossHp;
+  $('#bossHp').style.width=(bossHp/4*100)+'%';
+  $('#heroHp').textContent=heroHp;
+  $$('#phaseDots i').forEach(function(d,i){ d.className = i<bPhase?'done':(i===bPhase?'cur':''); });
+  var h='<div style="font-size:13.5px;font-weight:800;margin-bottom:2px;direction:ltr;text-align:left">'+b.q+'</div>'+
+        '<div class="mini" style="margin-bottom:10px">'+(b.ar||'')+'</div>';
+  b.opts.forEach(function(o,i){ h+='<button class="opt" onclick="bossAns('+i+',this)"><span class="k">'+'ABC'[i]+'</span><span style="direction:ltr;text-align:left">'+o+'</span></button>'; });
+  h+='<div class="fb" id="bossFb"></div>';
+  $('#bossCard').innerHTML=h;
+}
+function bossAns(i,el){
+  var b=BOSS[bPhase], fb=$('#bossFb');
+  if(i===b.a){
+    el.classList.add('ok'); bossHp--; bPhase++;
+    $('#bossSprite').classList.add('hit'); setTimeout(function(){$('#bossSprite').classList.remove('hit')},520);
+    fb.className='fb ok show'; fb.innerHTML='⚔️ <b>ضربة!</b> '+b.tip;
+    addXp(30,el); buzz(20);
+    $('#bossHpN').textContent=Math.max(0,bossHp); $('#bossHp').style.width=(Math.max(0,bossHp)/4*100)+'%';
+    setTimeout(renderBoss,900);
+  } else {
+    el.classList.add('bad'); heroHp--;
+    fb.className='fb bad show'; fb.innerHTML='💥 غلط — الزعيم ضربك. الصح: <b>'+b.opts[b.a]+'</b>';
+    buzz(60);
+    $('#heroHp').textContent=Math.max(0,heroHp);
+    if(heroHp<=0){ setTimeout(function(){
+      $('#bossCard').innerHTML='<div class="center"><div style="font-size:40px">💀</div><div style="font-weight:900;margin-top:6px">خسرت الجولة</div><div class="mini" style="margin-top:4px">قلبك خلص. جرب تاني — الزعيم صعب!</div></div>';
+    },900); }
+  }
+}
+function bossWin(){
+  $('#phaseDots').innerHTML='<i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i>';
+  $('#bossHp').style.width='0%'; $('#bossHpN').textContent='0';
+  $('#bossSprite').style.filter='grayscale(1) brightness(.5)';
+  $('#bossSprite').style.transform='rotate(18deg)';
+  $('#phaseLabel').textContent='النصر 🏆';
+  $('#bossCard').innerHTML='<div class="center"><div style="font-size:44px">🏆</div>'+
+    '<div class="big shineTxt" style="margin-top:6px">غلبت الزعيم!</div>'+
+    '<div class="mini" style="margin-top:4px;direction:ltr">The Hollow Warden · Greenvale</div>'+
+    '<div class="mini" style="margin-top:6px">+250 XP · مفتاح Silverport · 8 كلمات</div>'+
+    '<div class="row" style="justify-content:center;gap:8px;margin-top:10px"><span class="pill gold ltr"><span dir="ltr">+250 XP</span></span><span class="pill teal">🗝️ Silverport</span></div></div>';
+  addXp(250,null); confetti(195,260,34); buzz(60);
+}
+/* ================= chat ================= */
+var CHIPS=['Hello Mira!','I am fine, thank you.','I go to market yesterday.','How much is this?','I want learn English.'];
+function initChat(){
+  $('#chatLog').innerHTML='';
+  $('#chatChips').innerHTML=CHIPS.map(function(c){return '<button class="chip" onclick="sendChat(this.textContent)">'+c+'</button>'}).join('');
+  botSay('Greetings, traveler. I am Mira, keeper of words. Tell me — how was your day?');
+}
+function botSay(txt){
+  var log=$('#chatLog');
+  var t=document.createElement('div'); t.className='typing'; t.innerHTML='<i></i><i></i><i></i>';
+  log.appendChild(t); log.scrollTop=log.scrollHeight;
+  setTimeout(function(){
+    t.remove();
+    var m=document.createElement('div'); m.className='msg them'; m.textContent=txt;
+    log.appendChild(m); log.scrollTop=log.scrollHeight;
+  },700+Math.random()*500);
+}
+function meSay(txt){
+  var m=document.createElement('div'); m.className='msg me'; m.textContent=txt;
+  $('#chatLog').appendChild(m); $('#chatLog').scrollTop=$('#chatLog').scrollHeight;
+}
+var FIX=[
+ {re:/I go (to .*?) yesterday/i, fix:'I <b>went</b> to … yesterday', note:'الماضي من go هو went.'},
+ {re:/I want learn/i, fix:'I <b>want to learn</b>', note:'بعد want بنحط to + فعل.'},
+ {re:/he don['’]?t/i, fix:'he <b>doesn’t</b>', note:'he/she/it معاها doesn’t.'},
+ {re:/I am agree/i, fix:'I <b>agree</b>', note:'agree فعل، مش صفة.'},
+ {re:/I no /i, fix:'I <b>don’t</b> …', note:'النفي في المضارع بـ don’t.'}
+];
+function sendChat(txt){
+  var inp=$('#chatIn');
+  var t=(txt||inp.value||'').trim();
+  if(!t) return;
+  inp.value=''; meSay(t); buzz(8);
+  var hit=null;
+  for(var i=0;i<FIX.length;i++){ if(FIX[i].re.test(t)){ hit=FIX[i]; break; } }
+  setTimeout(function(){
+    if(hit){
+      var m=document.createElement('div'); m.className='msg them';
+      m.innerHTML='Good try! Small fix:<div class="corr">✏️ '+hit.fix+'<br><span style="color:#ffb3bb;font-weight:600">'+hit.note+'</span></div><div class="good">+10 XP · الكلمة دخلت المراجعة</div>';
+      $('#chatLog').appendChild(m); $('#chatLog').scrollTop=$('#chatLog').scrollHeight;
+      addXp(10,m); buzz(20);
+      setTimeout(function(){ botSay('Now try again — say it the right way.'); },900);
+    } else {
+      botSay('Well said! Your words are clear. Ask me about the market, or tell me what you bought.');
+      addXp(5,null);
+    }
+  },400);
+}
+
+/* ================= match ================= */
+var MPOOL=[['bargain','مساومة'],['receipt','إيصال'],['aisle','ممر'],['refund','استرداد'],['cashier','الكاشير'],['queue','طابور']];
+var mSel=null, mDone=0;
+function buildMatch(){
+  mSel=null; mDone=0; $('#matchScore').textContent='0 / 5'; $('#matchHint').textContent='اختار كلمة إنجليزي وبعدين معناها بالعربي';
+  var pool=MPOOL.slice().sort(function(){return Math.random()-.5}).slice(0,5);
+  var cards=[];
+  pool.forEach(function(p,i){ cards.push({id:i,txt:p[0],en:true}); cards.push({id:i,txt:p[1],en:false}); });
+  cards.sort(function(){return Math.random()-.5});
+  $('#matchGrid').innerHTML=cards.map(function(c){
+    return '<button class="mCard" data-id="'+c.id+'" data-en="'+c.en+'" onclick="mTap(this)"><span class="'+(c.en?'en':'')+'">'+c.txt+'</span></button>';
+  }).join('');
+}
+function mTap(el){
+  if(el.classList.contains('done')) return;
+  if(!mSel){ mSel=el; el.classList.add('sel'); buzz(6); return; }
+  if(mSel===el){ el.classList.remove('sel'); mSel=null; return; }
+  if(mSel.dataset.en===el.dataset.en){ mSel.classList.remove('sel'); mSel=null; toast('اختار كلمة وبعدين معناها'); return; }
+  if(mSel.dataset.id===el.dataset.id){
+    mSel.classList.remove('sel'); mSel.classList.add('done'); el.classList.add('done');
+    mSel=null; mDone++; $('#matchScore').textContent=mDone+' / 5';
+    addXp(12,el); buzz(15);
+    if(mDone===5){ setTimeout(function(){ toast('🎉 كسبت اللعبة! +60 XP'); addXp(60,null); confetti(195,320,26); },400); }
+  } else {
+    el.classList.add('err'); mSel.classList.add('err');
+    var a=mSel, b=el; mSel=null; buzz(40);
+    setTimeout(function(){ a.classList.remove('err','sel'); b.classList.remove('err'); },420);
+  }
+}
+
+/* ================= scramble ================= */
+var SCR=[
+ {en:'I would like a refund please',ar:'عايز أسترد فلوسي لو سمحت',words:['I','would','like','a','refund','please']},
+ {en:'How much is this shirt',ar:'القميص ده بكام؟',words:['How','much','is','this','shirt']},
+ {en:'She goes to the market every Friday',ar:'هي بتروح السوق كل جمعة',words:['She','goes','to','the','market','every','Friday']}
+];
+var scrI=0, scrBuilt=[], scrDone=0;
+function buildScramble(){
+  scrI=Math.floor(Math.random()*SCR.length); scrBuilt=[]; paintScramble();
+}
+function paintScramble(){
+  var s=SCR[scrI];
+  $('#scrAr').textContent='« '+s.ar+' »';
+  var bank=s.words.map(function(w,i){return {w:w,i:i}}).sort(function(){return Math.random()-.5});
+  $('#scrBank').innerHTML=bank.map(function(b){
+    return '<button class="chip" style="font-size:13px;padding:9px 14px" onclick="scrPick(this,'+b.i+')">'+b.w+'</button>';
+  }).join('');
+  paintBuiltOnly();
+  $('#scrFb').className='fb';
+}
+function paintBuiltOnly(){
+  $('#scrBuilt').innerHTML=scrBuilt.map(function(w,i){return '<button class="chip" style="background:rgba(60,232,196,.2);border-color:rgba(60,232,196,.5)" onclick="scrRemove('+i+')">'+w+'</button>'}).join('');
+}
+function scrPick(el,idx){
+  scrBuilt.push(SCR[scrI].words[idx]); el.remove(); paintBuiltOnly(); buzz(6);
+}
+function scrRemove(i){ scrBuilt.splice(i,1); paintScramble(); }
+function checkScramble(){
+  var fb=$('#scrFb'), target=SCR[scrI].en;
+  var got=scrBuilt.join(' ');
+  if(got===target){
+    fb.className='fb ok show'; fb.innerHTML='✅ <b>صح!</b> '+target+'.';
+    scrDone++; $('#scrScore').textContent=scrDone+' / 3'; addXp(20,fb); confetti(195,330,18);
+    setTimeout(function(){ buildScramble(); },1300);
+  } else if(scrBuilt.length<SCR[scrI].words.length){
+    fb.className='fb bad show'; fb.innerHTML='لسه ناقص كلمات — كمّل الجملة.';
+  } else {
+    fb.className='fb bad show'; fb.innerHTML='❌ مش مظبوط. الترتيب الصح: <b style="direction:ltr;display:inline-block">'+target+'</b>';
+    buzz(40);
+  }
+}
+/* ================= bag ================= */
+function renderBag(f){
+  f=f||'all';
+  var h='';
+  WORDS.forEach(function(w){
+    if(f!=='all' && w.st!==f) return;
+    var lab = w.st==='known'?'متقنة':w.st==='review'?'بتتراجع':'جديدة';
+    h+='<button class="wCard" onclick="openWord(\''+w.en+'\')">'+
+      '<div class="ring" style="--p:'+w.p+'"></div>'+
+      '<div class="w">'+w.en+'</div><div class="m">'+w.ar+'</div>'+
+      '<div class="pill" style="margin-top:8px;font-size:9.5px">'+lab+' · '+w.p+'%</div></button>';
+  });
+  $('#bagGrid').innerHTML=h;
+}
+function filterBag(el,f){
+  $$('#bagFilters .fchip').forEach(function(c){c.classList.remove('on')});
+  el.classList.add('on'); renderBag(f);
+}
+function openWord(en){
+  var w=null; WORDS.forEach(function(x){if(x.en===en) w=x});
+  if(!w) return;
+  toast(w.en+' — '+w.ar);
+  speak(w.en);
+}
+
+/* ================= character ================= */
+function renderWeek(){
+  var days=['س','ح','ن','ث','ر','خ','ج'], h='';
+  for(var i=0;i<7;i++){
+    h+='<div class="day '+(i<6?'on':'')+'"><div>'+days[i]+'</div><div class="d">'+(i<6?'✓':'·')+'</div></div>';
+  }
+  $('#weekRow').innerHTML=h;
+}
+
+/* ================= settings ================= */
+function toggleSw(el){ el.classList.toggle('on'); buzz(8); }
+function googleSign(){
+  var b=$('#gBtn');
+  b.innerHTML='<span style="font-size:15px">⏳</span> بيتصل بجوجل...';
+  setTimeout(function(){
+    b.innerHTML='<span style="font-size:17px">✓</span> متصل · ziad@gmail.com';
+    b.style.background='linear-gradient(135deg,#3ce8c4,#0ea5a0)'; b.style.color='#04211f';
+    $('#accName').textContent='ziad@gmail.com'; $('#accSub').textContent='التقدم محفوظ في السحابة ✓';
+    toast('اتصلت بجوجل · تقدمك بقى محفوظ'); confetti(195,180,20);
+  },1500);
+}
+
+/* ================= init ================= */
+paintXp(); renderLevels(); renderLessonWords(); paintSrs(); renderMap(); renderBag(); renderWeek();
+buildMatch(); buildScramble(); initChat();
+$('#srsCard').addEventListener('click',function(){ srs(true) });
+$('#chatIn').addEventListener('keydown',function(e){ if(e.key==='Enter') sendChat(); });
+if(location.hash){ var hh=location.hash.slice(1);
+  if(hh==='quest'){ qStep=0; renderQuest(); }
+  if(hh==='boss'){ bPhase=0; bossHp=4; heroHp=3; renderBoss(); }
+  if(hh==='lessons'){ openLevel(1); }
+  if(document.getElementById('s-'+hh)){ stack=[hh]; cur=hh; } }
+paint();
+</script>
+</body>
+</html>
