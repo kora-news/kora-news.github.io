@@ -13,6 +13,7 @@ const SNAP       = (typeof window !== 'undefined' && window.__KN_SNAPSHOT__) || 
 const MAX_FILES  = 3;                     // أقصى عدد ملفات في البوست
 const MAX_BYTES  = 16 * 1024 * 1024;      // 16 ميجا للملف
 const PUBLISH_URL = 'https://kora-news-publisher.ww8m3a.workers.dev/publish'; // Worker النشر المباشر (مفيش أي سر هنا)
+const REWRITE_URL = PUBLISH_URL.replace(/\/publish$/, '/rewrite');   // نفس الـ Worker، إعادة صياغة بـ Workers AI
 const LS_PUBKEY  = 'kn-studio:publish-key';           // كود النشر بيتحفظ على الجهاز بس
 
 const $  = (s) => document.querySelector(s);
@@ -317,6 +318,7 @@ async function sendPost() {
 
 /* ---------------- النشر المباشر على الصفحة ---------------- */
 let publishing = false;
+let rewriting = false;
 
 function getPubKey() {
   try { return localStorage.getItem(LS_PUBKEY) || ''; } catch (e) { return ''; }
@@ -357,22 +359,26 @@ function pubStatus(text, kind, link) {
     (link ? ' · <a href="' + esc(link) + '" target="_blank" rel="noopener">افتح البوست</a>' : '');
 }
 
+function pubLabel() {
+  const el = $('#pubBtnLabel');
+  if (el) el.textContent = mode === 'rephrase' ? 'أعد صياغته' : 'انشر على الصفحة';
+}
+
 function syncPublish() {
   const btn = $('#publishBtn');
   if (!btn) return;
-  const ready = !publishing && !!getPubKey() && !!$('#draft').value.trim() && mode === 'asis';
+  pubLabel();
+  const ready = !publishing && !rewriting && !!getPubKey() && !!$('#draft').value.trim();
   btn.classList.toggle('is-off', !ready);
   if (ready) btn.removeAttribute('aria-disabled');
   else btn.setAttribute('aria-disabled', 'true');
 }
 
-async function publishNow() {
-  const text = $('#draft').value.trim();
+async function publishText(text) {
   const key = getPubKey();
   const img = (($('#pubImage') && $('#pubImage').value) || '').trim();
-  if (!text) return toast('اكتب النص الأول');
+  if (!text) return toast('مفيش نص ينشر');
   if (!key) { const i = $('#pubKey'); if (i) i.focus(); return toast('حط كود النشر الأول'); }
-  if (mode !== 'asis') return toast('النشر المباشر مع «انشره زي ما هو» — إعادة الصياغة على واتساب');
   if (attachments.length && !img) return toast('الصور من الجهاز مش بتترفع مباشرة — حط رابط صورة أو ابعتها على واتساب');
   if (publishing) return;
 
@@ -406,6 +412,61 @@ async function publishNow() {
     publishing = false;
     syncPublish();
   }
+}
+
+function publishNow() {
+  const text = $('#draft').value.trim();
+  if (!text) return toast('اكتب النص الأول');
+  return publishText(text);
+}
+
+async function rewriteNow() {
+  const text = $('#draft').value.trim();
+  const key = getPubKey();
+  if (!text) return toast('اكتب النص الأول');
+  if (!key) { const i = $('#pubKey'); if (i) i.focus(); return toast('حط كود النشر الأول'); }
+  if (rewriting || publishing) return;
+
+  rewriting = true;
+  syncPublish();
+  pubStatus('بيعيد الصياغة… ثواني', 'busy');
+
+  try {
+    const res = await fetch(REWRITE_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ key: key, text: text })
+    });
+    let data = {};
+    try { data = await res.json(); } catch (e) {}
+
+    if (res.status === 401) {
+      pubStatus('كود النشر غلط — اضغط «تغيير» وحط الكود الصح.', 'err');
+      return;
+    }
+    if (!res.ok || !data.ok || !data.text) {
+      pubStatus('فشلت إعادة الصياغة: ' + (data.message || data.error || ('HTTP ' + res.status)), 'err');
+      return;
+    }
+    $('#rwText').value = data.text;
+    $('#rwWrap').hidden = false;
+    pubStatus('النسخة الجديدة جاهزة — عدّلها لو عايز وبعدين انشرها.', 'ok');
+    const w = $('#rwWrap');
+    if (w && w.scrollIntoView) w.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  } catch (err) {
+    pubStatus('فشلت إعادة الصياغة: مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
+  } finally {
+    rewriting = false;
+    syncPublish();
+  }
+}
+
+function resetRewrite() {
+  const w = $('#rwWrap');
+  if (w) w.hidden = true;
+  const t = $('#rwText');
+  if (t) t.value = '';
+  pubStatus('');
 }
 
 /* ---------------- ui plumbing ---------------- */
@@ -453,6 +514,7 @@ function init() {
   let saveT;
   draft.addEventListener('input', () => {
     syncSend();
+    syncPublish();
     clearTimeout(saveT);
     saveT = setTimeout(() => { try { localStorage.setItem(LS_DRAFT, draft.value); } catch (e) {} }, 300);
   });
@@ -474,7 +536,8 @@ function init() {
       b.setAttribute('aria-checked', on ? 'true' : 'false');
     });
     $('#modeHint').textContent = HINTS[mode];
-    pubStatus('');
+    resetRewrite();
+    syncPublish();
     syncSend();
   }));
 
@@ -493,7 +556,18 @@ function init() {
     if (e.key === 'Enter') { e.preventDefault(); const b = $('#pubKeySave'); if (b) b.click(); }
   });
   const pubBtn = $('#publishBtn');
-  if (pubBtn) pubBtn.addEventListener('click', publishNow);
+  if (pubBtn) pubBtn.addEventListener('click', () => {
+    if (mode === 'rephrase') rewriteNow();
+    else publishNow();
+  });
+  const rwPub = $('#rwPublish');
+  if (rwPub) rwPub.addEventListener('click', () => {
+    const t = ($('#rwText').value || '').trim();
+    if (!t) return toast('النسخة الجديدة فاضية');
+    publishText(t);
+  });
+  const rwReset = $('#rwReset');
+  if (rwReset) rwReset.addEventListener('click', resetRewrite);
 
   $('#sendBtn').addEventListener('click', sendPost);
 

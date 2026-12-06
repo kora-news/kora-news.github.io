@@ -16,7 +16,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=6">
+<link rel="stylesheet" href="app.css?v=7">
 </head>
 <body>
 
@@ -134,10 +134,23 @@
       <input type="url" id="pubImage" class="pub-image" placeholder="رابط صورة (اختياري)" inputmode="url" autocomplete="off" aria-label="رابط صورة للنشر">
       <button class="btn-pub is-off" id="publishBtn" type="button" aria-disabled="true">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-3-6-7-2z"/></svg>
-        انشر على الصفحة
+        <span id="pubBtnLabel">أعد صياغته</span>
       </button>
       <p class="pub-status" id="pubStatus" hidden></p>
-      <p class="hint mut small">النشر المباشر بيشتغل مع «انشره زي ما هو». لو اخترت «أعد صياغته» ابعته على واتساب الأول.</p>
+
+      <div class="rw" id="rwWrap" hidden>
+        <label class="rw-label" for="rwText">النسخة المعاد صياغتها — عدّلها زي ما تحب قبل النشر</label>
+        <textarea id="rwText" class="rw-text" rows="7" spellcheck="false" aria-label="النسخة المعاد صياغتها"></textarea>
+        <div class="rw-actions">
+          <button class="btn-pub" id="rwPublish" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-3-6-7-2z"/></svg>
+            انشر النسخة دي
+          </button>
+          <button type="button" class="link-btn" id="rwReset">ارجع للأصل</button>
+        </div>
+      </div>
+
+      <p class="hint mut small" id="pubHint">في وضع «أعد صياغته» الزرار بيعيد الصياغة هنا في التطبيق، وتعدّل النسخة قبل ما تنشرها. وفي وضع «انشره زي ما هو» بينشر المسودة زي ما هي.</p>
     </div>
 
     <button class="btn-wa is-off" id="sendBtn" type="button" aria-disabled="true">
@@ -168,6 +181,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <noscript><p class="wrap">التطبيق محتاج JavaScript.</p></noscript>
-<script src="app.js?v=6" defer></script>
+<script src="app.js?v=7" defer></script>
 </body>
 </html>
