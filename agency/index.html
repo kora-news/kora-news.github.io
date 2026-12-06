@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>لوحة وكالة كورة نيوز</title>
 <style>
-:root{--bg:#0d0b1a;--card:#171430;--line:#2a2552;--tx:#eceaff;--mut:#9a95c7;--ac:#e5383b;--gold:#f2c14e;--ok:#3ecf8e}
+:root{--bg:#0d0b1a;--card:#171430;--line:#2a2552;--tx:#eceaff;--mut:#9a95c7;--ac:#e5383b;--gold:#f2c14e;--ok:#3ecf8e;--blue:#5b8def}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,Segoe UI,Tahoma,sans-serif}
 header{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
 h1{margin:0;font-size:20px}h1 span{color:var(--gold)}
@@ -13,16 +13,29 @@ main{max-width:1000px;margin:0 auto;padding:16px;display:grid;gap:16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
 .kpi b{display:block;font-size:26px;margin-top:6px}
+.kpi .note{display:block;color:var(--mut);font-size:11px;margin-top:4px;line-height:1.5}
 .na{color:var(--mut);font-size:15px!important;font-weight:400}
 h2{font-size:16px;margin:0 0 10px;color:var(--gold)}
 ul{list-style:none;margin:0;padding:0}li{padding:9px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 li:first-child{border-top:0}a{color:#8ab4ff}
 .tag{font-size:12px;padding:2px 8px;border-radius:99px;border:1px solid var(--line)}
 .s-شغال{color:var(--ok);border-color:var(--ok)}.s-محجوب{color:var(--ac);border-color:var(--ac)}
+.s-جزئي{color:var(--gold);border-color:var(--gold)}.s-غير{color:var(--mut)}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.chart{display:flex;align-items:flex-end;gap:6px;height:110px;margin-top:8px}
+.chart .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%}
+.chart .bar{width:100%;background:linear-gradient(180deg,var(--blue),#33518f);border-radius:5px 5px 0 0;min-height:2px}
+.chart .bar.g{background:linear-gradient(180deg,var(--gold),#8a6d1f)}
+.chart .v{font-size:10px;color:var(--mut)}
+.chart .d{font-size:9px;color:var(--mut);white-space:nowrap}
 </style></head><body>
 <header><h1>لوحة وكالة <span>كورة نيوز</span></h1><div class="mut" id="upd"></div></header>
 <main>
 <section class="grid" id="kpis"></section>
+<section class="card"><h2>آخر 7 أيام</h2><div class="charts">
+<div><div class="mut">الوصول اليومي (مستخدمين فريدين)</div><div class="chart" id="ch-reach"></div></div>
+<div><div class="mut">التفاعل اليومي</div><div class="chart" id="ch-eng"></div></div>
+</div></section>
 <section class="card"><h2>الموافقات المعلّقة</h2><div id="appr"></div>
 <p class="mut">الموافقة بتتم من واتساب: ترد "تمام" أو "عدّل" أو "ارفض" على المحتوى. ممنوع النشر قبل الموافقة في فترة التشغيل الأولى.</p></section>
 <section class="card"><h2>آخر الريلز</h2><ul id="reels"></ul></section>
@@ -30,14 +43,27 @@ li:first-child{border-top:0}a{color:#8ab4ff}
 <p class="mut" id="src"></p>
 </main>
 <script>
+const fmt=n=>n.toLocaleString('ar-EG');
+const dt=s=>{const d=new Date(s);return isNaN(d)?'':d.toLocaleString('ar-EG',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})};
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
 const $=id=>document.getElementById(id);
-$('upd').textContent='آخر تحديث: '+new Date(d.updated_at).toLocaleString('ar-EG');
-const k=[['المتابعين',d.page.followers],['الوصول',d.metrics.reach,d.blocked.reach],['التفاعل',d.metrics.engagement,d.blocked.engagement],['مشاهدات الريلز',d.metrics.reel_views,d.blocked.reel_views],['التعليقات',d.metrics.comments,d.blocked.comments],['الرسائل',d.metrics.messages,d.blocked.messages]];
-$('kpis').innerHTML=k.map(x=>'<div class="card kpi"><span class="mut">'+x[0]+'</span><b'+(x[1]==null?' class="na"':'')+'>'+(x[1]==null?'غير متاح':x[1].toLocaleString('ar-EG'))+'</b>'+(x[1]==null?'<span class="mut">'+x[2]+'</span>':'')+'</div>').join('');
-$('appr').innerHTML=d.approvals.length?'<ul>'+d.approvals.map(a=>'<li>'+a.title+'</li>').join('')+'</ul>':'<span class="mut">لا يوجد محتوى منتظر موافقة الآن.</span>';
-$('reels').innerHTML=d.reels.map(r=>'<li><a href="'+r.url+'">'+r.title+'</a><span class="mut">'+new Date(r.created).toLocaleString('ar-EG')+'</span></li>').join('');
-$('emp').innerHTML=d.employees.map(e=>'<li><span>'+e.name+' <span class="mut">'+e.role+'</span></span><span class="tag s-'+e.status+'">'+e.status+'</span></li>').join('');
-$('src').textContent='المصدر: '+d.source+'. أي رقم مش ظاهر محجوب بالصلاحيات، مش صفر.';
-});
+const m=d.metrics||{},n=d.metric_notes||{},b=d.blocked||{};
+$('upd').textContent='آخر تحديث: '+dt(d.updated_at)+(d.window?' · '+d.window:'');
+const k=[['المتابعين',d.page&&d.page.followers,n.followers],
+['الوصول',m.reach,n.reach],['مرات الظهور',m.impressions,n.impressions],
+['التفاعل',m.engagement,n.engagement],['مشاهدات الفيديو',m.reel_views,n.reel_views],
+['زيارات الصفحة',m.page_views,n.page_views],['التعليقات',m.comments,n.comments],
+['محادثات ماسنجر',m.messages,n.messages]];
+$('kpis').innerHTML=k.map(x=>'<div class="card kpi"><span class="mut">'+x[0]+'</span><b'+(x[1]==null?' class="na"':'')+'>'+(x[1]==null?'غير متاح':fmt(x[1]))+'</b><span class="note">'+(x[1]==null?(b[Object.keys(m).find(q=>m[q]===x[1])]||'')+ '':'')+(x[2]||'')+'</span></div>').join('');
+const chart=(el,key,cls)=>{
+  const days=d.daily||[];if(!days.length){el.innerHTML='<span class="mut">لا بيانات</span>';return}
+  const max=Math.max(1,...days.map(x=>x[key]||0));
+  el.innerHTML=days.map(x=>{const v=x[key]||0;return '<div class="col"><span class="v">'+fmt(v)+'</span><div class="bar '+cls+'" style="height:'+Math.max(3,Math.round(v/max*80))+'%"></div><span class="d">'+x.date.slice(5)+'</span></div>'}).join('');
+};
+chart($('ch-reach'),'reach','');chart($('ch-eng'),'engagement','g');
+$('appr').innerHTML=(d.approvals&&d.approvals.length)?'<ul>'+d.approvals.map(a=>'<li>'+a.title+'</li>').join('')+'</ul>':'<span class="mut">لا يوجد محتوى منتظر موافقة الآن.</span>';
+$('reels').innerHTML=(d.reels||[]).map(r=>'<li><a href="'+r.url+'" target="_blank" rel="noopener">'+r.title+'</a><span class="mut">'+dt(r.created_time||r.created)+'</span></li>').join('')||'<li class="mut">لا ريلز</li>';
+$('emp').innerHTML=(d.employees||[]).map(e=>'<li><span>'+e.name+' <span class="mut">'+e.role+'</span></span><span class="tag s-'+(e.status||'').split(' ')[0]+'">'+e.status+'</span></li>').join('');
+$('src').textContent='المصدر: '+(d.source||'')+'. الأرقام من Graph API مباشرة، وأي رقم مش ظاهر محجوب بالصلاحيات مش صفر.';
+}).catch(e=>{document.getElementById('src').textContent='تعذّر تحميل البيانات: '+e});
 </script></body></html>
