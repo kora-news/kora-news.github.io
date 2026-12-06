@@ -1,0 +1,36 @@
+{
+  "updated_at": "2026-12-06T02:15:00+02:00",
+  "source": "Graph API (Kora News Publisher), قراءة مباشرة",
+  "page": {"name": "Kora News", "api_id": "122316284294859", "followers": 2880, "fans": 2880},
+  "metrics": {
+    "reach": null, "impressions": null, "engagement": null,
+    "reel_views": null, "comments": null, "messages": null
+  },
+  "blocked": {
+    "reach": "يحتاج read_insights",
+    "impressions": "يحتاج read_insights",
+    "engagement": "يحتاج pages_read_engagement على مستوى الأب",
+    "reel_views": "يحتاج read_insights",
+    "comments": "يحتاج pages_read_user_content",
+    "messages": "يحتاج pages_messaging"
+  },
+  "reels": [
+    {"id": "2137879543506006", "created": "2026-12-05T21:53:35+02:00", "title": "مانشستر يونايتد 3-1 كوفنتري", "url": "https://www.facebook.com/reel/2137879543506006/"},
+    {"id": "1457385512660230", "created": "2026-12-05T18:21:42+02:00", "title": "تشيلسي 3-0 ليفربول", "url": "https://www.facebook.com/reel/1457385512660230/"},
+    {"id": "1160068076618507", "created": "2026-12-05T14:43:05+02:00", "title": "إنتر قبل مواجهة فروزينوني", "url": "https://www.facebook.com/reel/1160068076618507/"}
+  ],
+  "posts": [
+    {"id": "122316284294859_122328870626020302", "created": "2026-12-05T21:53:49+02:00"}
+  ],
+  "approvals": [],
+  "employees": [
+    {"name": "باحث الأخبار", "status": "شغال", "role": "رادار الأخبار والنتائج"},
+    {"name": "وكيل الموقع / الكتابة", "status": "شغال", "role": "المقالات والكابشن"},
+    {"name": "الناشر", "status": "شغال", "role": "النشر على الصفحة"},
+    {"name": "وكيل الريلز", "status": "شغال", "role": "إنتاج الريلز"},
+    {"name": "بيانات اللاعبين", "status": "شغال", "role": "ملفات اللاعبين"},
+    {"name": "المحلل", "status": "محجوب", "role": "يحتاج Insights"},
+    {"name": "مدير المجتمع", "status": "محجوب", "role": "يحتاج صلاحيات تعليقات ورسائل"},
+    {"name": "الإعلانات", "status": "غير موجود", "role": "لا إنفاق من غير موافقة زياد"}
+  ]
+}

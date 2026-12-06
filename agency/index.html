@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>لوحة وكالة كورة نيوز</title>
+<style>
+:root{--bg:#0d0b1a;--card:#171430;--line:#2a2552;--tx:#eceaff;--mut:#9a95c7;--ac:#e5383b;--gold:#f2c14e;--ok:#3ecf8e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,Segoe UI,Tahoma,sans-serif}
+header{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+h1{margin:0;font-size:20px}h1 span{color:var(--gold)}
+.mut{color:var(--mut);font-size:13px}
+main{max-width:1000px;margin:0 auto;padding:16px;display:grid;gap:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:26px;margin-top:6px}
+.na{color:var(--mut);font-size:15px!important;font-weight:400}
+h2{font-size:16px;margin:0 0 10px;color:var(--gold)}
+ul{list-style:none;margin:0;padding:0}li{padding:9px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+li:first-child{border-top:0}a{color:#8ab4ff}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;border:1px solid var(--line)}
+.s-شغال{color:var(--ok);border-color:var(--ok)}.s-محجوب{color:var(--ac);border-color:var(--ac)}
+</style></head><body>
+<header><h1>لوحة وكالة <span>كورة نيوز</span></h1><div class="mut" id="upd"></div></header>
+<main>
+<section class="grid" id="kpis"></section>
+<section class="card"><h2>الموافقات المعلّقة</h2><div id="appr"></div>
+<p class="mut">الموافقة بتتم من واتساب: ترد "تمام" أو "عدّل" أو "ارفض" على المحتوى. ممنوع النشر قبل الموافقة في فترة التشغيل الأولى.</p></section>
+<section class="card"><h2>آخر الريلز</h2><ul id="reels"></ul></section>
+<section class="card"><h2>الفريق</h2><ul id="emp"></ul></section>
+<p class="mut" id="src"></p>
+</main>
+<script>
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+const $=id=>document.getElementById(id);
+$('upd').textContent='آخر تحديث: '+new Date(d.updated_at).toLocaleString('ar-EG');
+const k=[['المتابعين',d.page.followers],['الوصول',d.metrics.reach,d.blocked.reach],['التفاعل',d.metrics.engagement,d.blocked.engagement],['مشاهدات الريلز',d.metrics.reel_views,d.blocked.reel_views],['التعليقات',d.metrics.comments,d.blocked.comments],['الرسائل',d.metrics.messages,d.blocked.messages]];
+$('kpis').innerHTML=k.map(x=>'<div class="card kpi"><span class="mut">'+x[0]+'</span><b'+(x[1]==null?' class="na"':'')+'>'+(x[1]==null?'غير متاح':x[1].toLocaleString('ar-EG'))+'</b>'+(x[1]==null?'<span class="mut">'+x[2]+'</span>':'')+'</div>').join('');
+$('appr').innerHTML=d.approvals.length?'<ul>'+d.approvals.map(a=>'<li>'+a.title+'</li>').join('')+'</ul>':'<span class="mut">لا يوجد محتوى منتظر موافقة الآن.</span>';
+$('reels').innerHTML=d.reels.map(r=>'<li><a href="'+r.url+'">'+r.title+'</a><span class="mut">'+new Date(r.created).toLocaleString('ar-EG')+'</span></li>').join('');
+$('emp').innerHTML=d.employees.map(e=>'<li><span>'+e.name+' <span class="mut">'+e.role+'</span></span><span class="tag s-'+e.status+'">'+e.status+'</span></li>').join('');
+$('src').textContent='المصدر: '+d.source+'. أي رقم مش ظاهر محجوب بالصلاحيات، مش صفر.';
+});
+</script></body></html>
