@@ -14,6 +14,7 @@ const MAX_FILES  = 3;                     // أقصى عدد ملفات في ا�
 const MAX_BYTES  = 16 * 1024 * 1024;      // 16 ميجا للملف
 const PUBLISH_URL = 'https://kora-news-publisher.ww8m3a.workers.dev/publish'; // Worker النشر المباشر (مفيش أي سر هنا)
 const REWRITE_URL = PUBLISH_URL.replace(/\/publish$/, '/rewrite');   // نفس الـ Worker، إعادة صياغة بـ Workers AI
+const MEDIA_URL   = PUBLISH_URL.replace(/\/publish$/, '/media');    // رفع صورة/فيديو من الموبايل
 const LS_PUBKEY  = 'kn-studio:publish-key';           // كود النشر بيتحفظ على الجهاز بس
 
 const $  = (s) => document.querySelector(s);
@@ -330,6 +331,7 @@ function setPubKey(v) {
   } catch (e) {}
   renderKeyState();
   syncPublish();
+  syncMedia();
 }
 function renderKeyState() {
   const row = $('#pubKeyRow');
@@ -469,6 +471,124 @@ function resetRewrite() {
   pubStatus('');
 }
 
+/* ---------------- نشر صورة أو فيديو من الموبايل ---------------- */
+const MAX_MEDIA_BYTES = 60 * 1024 * 1024;
+let mediaFile = null, mediaObjectUrl = null, mediaPublishing = false;
+
+function pmStatus(text, kind, link) {
+  const el = $('#pmStatus');
+  if (!el) return;
+  if (!text) { el.hidden = true; el.innerHTML = ''; return; }
+  el.hidden = false;
+  el.className = 'pub-status' + (kind ? ' is-' + kind : '');
+  el.innerHTML = esc(text) +
+    (link ? ' · <a href="' + esc(link) + '" target="_blank" rel="noopener">افتح البوست</a>' : '');
+}
+
+function syncMedia() {
+  const btn = $('#pmPublish');
+  if (!btn) return;
+  const ready = !mediaPublishing && !!mediaFile && !!getPubKey();
+  btn.classList.toggle('is-off', !ready);
+  if (ready) btn.removeAttribute('aria-disabled');
+  else btn.setAttribute('aria-disabled', 'true');
+}
+
+function renderMedia() {
+  const prev = $('#pmPreview');
+  if (!prev) return;
+  if (!mediaFile) {
+    prev.hidden = true;
+    const t = $('#pmThumb'); if (t) t.innerHTML = '';
+    syncMedia();
+    return;
+  }
+  const isVid = (mediaFile.type || '').startsWith('video/');
+  const thumb = $('#pmThumb');
+  if (thumb) {
+    thumb.innerHTML = isVid
+      ? '<video src="' + mediaObjectUrl + '" muted playsinline preload="metadata"></video>'
+      : '<img src="' + mediaObjectUrl + '" alt="">';
+  }
+  const name = $('#pmName'); if (name) name.textContent = mediaFile.name;
+  const info = $('#pmInfo');
+  if (info) info.textContent = fmtSize(mediaFile.size) + ' · ' + (isVid ? 'فيديو' : 'صورة');
+  prev.hidden = false;
+  syncMedia();
+}
+
+function setMedia(file) {
+  if (!file) return;
+  if (!/^(image|video)\//.test(file.type || '')) return toast('صور وفيديو بس');
+  if (file.size > MAX_MEDIA_BYTES) return toast('الملف أكبر من ٦٠ ميجا — اختار ملف أصغر');
+  clearMedia(true);
+  mediaFile = file;
+  mediaObjectUrl = URL.createObjectURL(file);
+  const cap = $('#pmCaption');
+  if (cap && !cap.value.trim()) {
+    const d = $('#draft');
+    if (d && d.value.trim()) cap.value = d.value.trim();
+  }
+  pmStatus('');
+  renderMedia();
+}
+
+function clearMedia(silent) {
+  if (mediaObjectUrl) { try { URL.revokeObjectURL(mediaObjectUrl); } catch (e) {} }
+  mediaObjectUrl = null;
+  mediaFile = null;
+  const inp = $('#pmFile');
+  if (inp) inp.value = '';
+  if (!silent) { pmStatus(''); renderMedia(); }
+}
+
+async function publishMedia() {
+  if (!mediaFile) return toast('اختار صورة أو فيديو الأول');
+  const key = getPubKey();
+  if (!key) { const i = $('#pubKey'); if (i) i.focus(); return toast('حط كود النشر الأول'); }
+  if (mediaPublishing) return;
+
+  const caption = (($('#pmCaption') && $('#pmCaption').value) || '').trim();
+  const kind = (mediaFile.type || '').startsWith('video/') ? 'video' : 'photo';
+  const file = mediaFile;
+
+  mediaPublishing = true;
+  syncMedia();
+  pmStatus('بيرفع الملف وينشر… ممكن ياخد شوية', 'busy');
+
+  try {
+    const fd = new FormData();
+    fd.append('file', file, file.name);
+    fd.append('caption', caption);
+    fd.append('kind', kind);
+
+    const res = await fetch(MEDIA_URL, {
+      method: 'POST',
+      headers: { Authorization: 'Bearer ' + key },
+      body: fd
+    });
+
+    const raw = await res.text();
+    let data = {};
+    try { data = JSON.parse(raw); } catch (e) {}
+    const msg = data.error || data.message || data.detail ||
+      (raw && raw.length < 300 ? raw : '') || ('HTTP ' + res.status);
+
+    if (!res.ok || !data.ok) {
+      pmStatus('فشل النشر: ' + msg, 'err');
+      return;
+    }
+    const link = data.post_url || data.url || data.permalink || data.link || '';
+    pmStatus('اتنشر على الصفحة', 'ok', link);
+    toast('اتنشر على الصفحة');
+  } catch (err) {
+    pmStatus('فشل النشر: مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
+  } finally {
+    mediaPublishing = false;
+    syncMedia();
+  }
+}
+
 /* ---------------- ui plumbing ---------------- */
 let toastT;
 function toast(msg) {
@@ -560,6 +680,23 @@ function init() {
     if (mode === 'rephrase') rewriteNow();
     else publishNow();
   });
+  const pmPick = $('#pmPick');
+  const pmInput = $('#pmFile');
+  if (pmPick && pmInput) {
+    pmPick.addEventListener('click', () => pmInput.click());
+    pmInput.addEventListener('change', () => {
+      const f = pmInput.files && pmInput.files[0];
+      if (f) setMedia(f);
+    });
+  }
+  const pmRemove = $('#pmRemove');
+  if (pmRemove) pmRemove.addEventListener('click', () => clearMedia());
+  const pmBtn = $('#pmPublish');
+  if (pmBtn) pmBtn.addEventListener('click', publishMedia);
+  const pmCap = $('#pmCaption');
+  if (pmCap) pmCap.addEventListener('input', syncMedia);
+  renderMedia();
+
   const rwPub = $('#rwPublish');
   if (rwPub) rwPub.addEventListener('click', () => {
     const t = ($('#rwText').value || '').trim();
