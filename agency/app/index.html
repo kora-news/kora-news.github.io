@@ -16,7 +16,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=5">
+<link rel="stylesheet" href="app.css?v=6">
 </head>
 <body>
 
@@ -86,7 +86,7 @@
   <!-- ================= بوست جديد ================= -->
   <section id="screen-new" class="screen" aria-label="بوست جديد" hidden>
     <h2 class="screen-title">بوست جديد</h2>
-    <p class="screen-sub">اكتب الفكرة، ضيف صورة أو ريل لو حبيت، وابعتها على واتساب.</p>
+    <p class="screen-sub">اكتب الفكرة، وانشرها على الصفحة مباشرة — أو ابعتها على واتساب لو عايز إعادة صياغة.</p>
 
     <div class="compose">
       <textarea id="draft" rows="6" maxlength="3000"
@@ -122,6 +122,24 @@
 
     <p class="hint" id="modeHint">هبعت النص على واتساب، وأعيد صياغته، وأرجعهولك توافق عليه قبل النشر.</p>
 
+    <div class="publish">
+      <div class="pub-head">
+        <h3>انشر على الصفحة</h3>
+        <span class="mut small" id="pubKeyState">لسه محتاج كود النشر</span>
+      </div>
+      <div class="pub-key" id="pubKeyRow">
+        <input type="password" id="pubKey" placeholder="كود النشر" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="كود النشر">
+        <button type="button" class="link-btn" id="pubKeySave">حفظ</button>
+      </div>
+      <input type="url" id="pubImage" class="pub-image" placeholder="رابط صورة (اختياري)" inputmode="url" autocomplete="off" aria-label="رابط صورة للنشر">
+      <button class="btn-pub is-off" id="publishBtn" type="button" aria-disabled="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-3-6-7-2z"/></svg>
+        انشر على الصفحة
+      </button>
+      <p class="pub-status" id="pubStatus" hidden></p>
+      <p class="hint mut small">النشر المباشر بيشتغل مع «انشره زي ما هو». لو اخترت «أعد صياغته» ابعته على واتساب الأول.</p>
+    </div>
+
     <button class="btn-wa is-off" id="sendBtn" type="button" aria-disabled="true">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M8.6 8.2c.3-.1.6 0 .8.3l.9 1.5c.1.2.1.5-.1.7l-.5.6c-.1.2-.2.4 0 .6.5.8 1.4 1.6 2.3 2 .3.1.5.1.7-.1l.6-.6c.2-.2.4-.2.6-.1l1.5.8c.3.2.4.5.3.8-.3.9-1.2 1.4-2.2 1.3-2.6-.3-5-2.7-5.3-5.3-.1-1 .4-1.9 1.4-2.2z"/></svg>
       ابعته على واتساب
@@ -150,6 +168,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <noscript><p class="wrap">التطبيق محتاج JavaScript.</p></noscript>
-<script src="app.js?v=5" defer></script>
+<script src="app.js?v=6" defer></script>
 </body>
 </html>

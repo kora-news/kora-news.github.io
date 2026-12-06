@@ -12,6 +12,8 @@ const STALE_MIN  = 45;                    // بعد كده بنقول إن ال�
 const SNAP       = (typeof window !== 'undefined' && window.__KN_SNAPSHOT__) || null; // نسخة مدمجة في تطبيق الأندرويد
 const MAX_FILES  = 3;                     // أقصى عدد ملفات في البوست
 const MAX_BYTES  = 16 * 1024 * 1024;      // 16 ميجا للملف
+const PUBLISH_URL = 'https://kora-news-publisher.ww8m3a.workers.dev/publish'; // Worker النشر المباشر (مفيش أي سر هنا)
+const LS_PUBKEY  = 'kn-studio:publish-key';           // كود النشر بيتحفظ على الجهاز بس
 
 const $  = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
@@ -242,6 +244,8 @@ function syncSend() {
   } else {
     note.hidden = true;
   }
+
+  syncPublish();
 }
 
 function renderFiles() {
@@ -311,6 +315,99 @@ async function sendPost() {
   window.location.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
 }
 
+/* ---------------- النشر المباشر على الصفحة ---------------- */
+let publishing = false;
+
+function getPubKey() {
+  try { return localStorage.getItem(LS_PUBKEY) || ''; } catch (e) { return ''; }
+}
+function setPubKey(v) {
+  try {
+    if (v) localStorage.setItem(LS_PUBKEY, v);
+    else localStorage.removeItem(LS_PUBKEY);
+  } catch (e) {}
+  renderKeyState();
+  syncPublish();
+}
+function renderKeyState() {
+  const row = $('#pubKeyRow');
+  const state = $('#pubKeyState');
+  const has = !!getPubKey();
+  if (row) row.hidden = has;
+  if (state) {
+    state.innerHTML = has
+      ? 'الكود محفوظ على الجهاز · <button type="button" class="link-btn" id="pubKeyChange">تغيير</button>'
+      : 'لسه محتاج كود النشر';
+    const ch = $('#pubKeyChange');
+    if (ch) ch.addEventListener('click', () => {
+      setPubKey('');
+      const i = $('#pubKey');
+      if (i) { i.value = ''; i.focus(); }
+    });
+  }
+}
+
+function pubStatus(text, kind, link) {
+  const el = $('#pubStatus');
+  if (!el) return;
+  if (!text) { el.hidden = true; el.innerHTML = ''; return; }
+  el.hidden = false;
+  el.className = 'pub-status' + (kind ? ' is-' + kind : '');
+  el.innerHTML = esc(text) +
+    (link ? ' · <a href="' + esc(link) + '" target="_blank" rel="noopener">افتح البوست</a>' : '');
+}
+
+function syncPublish() {
+  const btn = $('#publishBtn');
+  if (!btn) return;
+  const ready = !publishing && !!getPubKey() && !!$('#draft').value.trim() && mode === 'asis';
+  btn.classList.toggle('is-off', !ready);
+  if (ready) btn.removeAttribute('aria-disabled');
+  else btn.setAttribute('aria-disabled', 'true');
+}
+
+async function publishNow() {
+  const text = $('#draft').value.trim();
+  const key = getPubKey();
+  const img = (($('#pubImage') && $('#pubImage').value) || '').trim();
+  if (!text) return toast('اكتب النص الأول');
+  if (!key) { const i = $('#pubKey'); if (i) i.focus(); return toast('حط كود النشر الأول'); }
+  if (mode !== 'asis') return toast('النشر المباشر مع «انشره زي ما هو» — إعادة الصياغة على واتساب');
+  if (attachments.length && !img) return toast('الصور من الجهاز مش بتترفع مباشرة — حط رابط صورة أو ابعتها على واتساب');
+  if (publishing) return;
+
+  publishing = true;
+  syncPublish();
+  pubStatus('بيتنشر على الصفحة…', 'busy');
+
+  try {
+    const body = img ? { key: key, text: text, image_url: img } : { key: key, text: text };
+    const res = await fetch(PUBLISH_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body)
+    });
+    let data = {};
+    try { data = await res.json(); } catch (e) {}
+
+    if (res.status === 401) {
+      pubStatus('كود النشر غلط — اضغط «تغيير» وحط الكود الصح.', 'err');
+      return;
+    }
+    if (!res.ok || !data.ok) {
+      pubStatus('فشل النشر: ' + (data.message || data.error || ('HTTP ' + res.status)), 'err');
+      return;
+    }
+    pubStatus('اتنشر على الصفحة', 'ok', data.post_url);
+    toast('اتنشر على الصفحة');
+  } catch (err) {
+    pubStatus('فشل النشر: مش قادر أوصل للسيرفر' + (err && err.message ? ' (' + err.message + ')' : ''), 'err');
+  } finally {
+    publishing = false;
+    syncPublish();
+  }
+}
+
 /* ---------------- ui plumbing ---------------- */
 let toastT;
 function toast(msg) {
@@ -377,8 +474,26 @@ function init() {
       b.setAttribute('aria-checked', on ? 'true' : 'false');
     });
     $('#modeHint').textContent = HINTS[mode];
+    pubStatus('');
     syncSend();
   }));
+
+  /* direct publish */
+  renderKeyState();
+  const keySave = $('#pubKeySave');
+  if (keySave) keySave.addEventListener('click', () => {
+    const v = ($('#pubKey').value || '').trim();
+    if (!v) return toast('الصق كود النشر الأول');
+    setPubKey(v);
+    $('#pubKey').value = '';
+    toast('اتحفظ الكود على الجهاز');
+  });
+  const keyInput = $('#pubKey');
+  if (keyInput) keyInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { e.preventDefault(); const b = $('#pubKeySave'); if (b) b.click(); }
+  });
+  const pubBtn = $('#publishBtn');
+  if (pubBtn) pubBtn.addEventListener('click', publishNow);
 
   $('#sendBtn').addEventListener('click', sendPost);
 
