@@ -604,7 +604,7 @@ async function publishMedia() {
     const raw = await res.text();
     let data = {};
     try { data = JSON.parse(raw); } catch (e) {}
-    const msg = data.error || data.message || data.detail ||
+    const msg = data.message || data.error || data.detail ||
       (raw && raw.length < 300 ? raw : '') || ('HTTP ' + res.status);
 
     if (res.status === 401 || res.status === 403) {
