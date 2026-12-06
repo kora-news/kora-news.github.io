@@ -236,6 +236,7 @@ fs.writeFileSync(path.join(DIST, 'index.html'), home);
 fs.copyFileSync(path.join(ROOT,'assets/news-search.js'),path.join(DIST,'assets/news-search.js'));
 fs.cpSync(path.join(ROOT,'assets/video'),path.join(DIST,'assets/video'),{recursive:true});
 if (fs.existsSync(path.join(ROOT,'agency'))) fs.cpSync(path.join(ROOT,'agency'),path.join(DIST,'agency'),{recursive:true});
+if (fs.existsSync(path.join(ROOT,'apps'))) fs.cpSync(path.join(ROOT,'apps'),path.join(DIST,'apps'),{recursive:true});
 
 // post pages
 for (const p of posts) {
