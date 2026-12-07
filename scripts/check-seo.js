@@ -30,7 +30,17 @@ for (const url of urls) {
 const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
 assert(robots.includes('Sitemap: ' + base + '/sitemap.xml'));
 assert(!robots.includes('Disallow: /'));
-const posts = fs.readdirSync(path.join(root, 'posts')).filter(x => x.endsWith('.md'));
+// Mirror build.js: a post without usable hero art is skipped by the build, so it
+// must not be required in the sitemap either.
+function publishable(filename) {
+  const text = fs.readFileSync(path.join(root, 'posts', filename), 'utf8');
+  const image = (text.match(/^image:\s*(.+)$/m) || [])[1];
+  if (!image) return false;
+  const social = (text.match(/^social_image:\s*(.+)$/m) || [])[1];
+  const exists = f => fs.existsSync(path.join(root, 'assets', 'img', f.trim()));
+  return exists(image) && (!social || exists(social));
+}
+const posts = fs.readdirSync(path.join(root, 'posts')).filter(x => x.endsWith('.md') && publishable(x));
 for (const filename of posts) {
   const text = fs.readFileSync(path.join(root, 'posts', filename), 'utf8');
   const slug = text.match(/^slug:\s*(.+)$/m)[1].trim();
