@@ -122,6 +122,8 @@ ${canon !== undefined && BASE_URL ? `<link rel="canonical" href="${BASE_URL}/${c
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${rel}assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7FD4GLYDSV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7FD4GLYDSV');</script>
 </head>
 <body>`;
 }
@@ -331,12 +333,12 @@ const privacy = head('سياسة الخصوصية | Privacy Policy | ' + SITE_NA
   <article class="post about" lang="ar" dir="rtl">
     <h1>سياسة الخصوصية</h1>
     <div class="post-body">
-      <p>آخر تحديث: 30 نوفمبر 2026.</p>
+      <p>آخر تحديث: 7 ديسمبر 2026.</p>
       <p>${SITE_NAME} موقع أخبار كرة قدم. نحن لا نطلب منك أي بيانات شخصية ولا نجمعها عمدا.</p>
       <h2>ما الذي نجمعه</h2>
       <ul>
         <li>لا توجد حسابات أو تسجيل دخول أو نماذج اشتراك أو تعليقات على الموقع.</li>
-        <li>لا نستخدم أدوات تحليلات أو إعلانات أو ملفات تعريف ارتباط (كوكيز) خاصة بنا.</li>
+        <li>نستخدم Google Analytics 4 عشان نعرف عدد الزوار والصفحات اللي بتتقرأ والزائر جاي منين. الأداة بتحفظ ملفات تعريف ارتباط (كوكيز) على جهازك وتبعت بيانات استخدام مجهولة الهوية لجوجل. مفيش إعلانات ولا بيع بيانات ولا ربط البيانات بأي حساب أو اسم.</li>
         <li>الموقع مستضاف على GitHub Pages، وقد تسجل الاستضافة بيانات تقنية قياسية مثل عنوان الشبكة (IP) ونوع المتصفح ووقت الزيارة. هذه السجلات عند الجهة المستضيفة وليست لدينا، وتخضع لسياسة GitHub.</li>
         <li>تُحمّل صفحاتنا خط Cairo من Google Fonts، فقد يستقبل هذا المزود عنوان الشبكة لزائر الموقع لتحميل الخط.</li>
       </ul>
@@ -350,12 +352,12 @@ const privacy = head('سياسة الخصوصية | Privacy Policy | ' + SITE_NA
   <article class="post about" lang="en" dir="ltr" style="text-align:left">
     <h1>Privacy Policy</h1>
     <div class="post-body">
-      <p>Last updated: 30 November 2026.</p>
+      <p>Last updated: 7 December 2026.</p>
       <p>${SITE_NAME_LATIN} is a football news website. We do not ask for personal data and do not collect it on purpose.</p>
       <h2>What we collect</h2>
       <ul>
         <li>The site has no accounts, sign-in, subscription forms or comments.</li>
-        <li>We do not run our own analytics, advertising or cookies.</li>
+        <li>We use Google Analytics 4 to see how many people visit, which pages they read and where they come from. It sets its own cookies on your device and sends anonymous usage data to Google. We run no advertising, we sell no data, and we do not link this data to any account or name.</li>
         <li>The site is hosted on GitHub Pages. The host may record standard technical logs such as IP address, browser type and visit time. Those logs are kept by the host, not by us, and fall under GitHub's policy.</li>
         <li>Our pages load the Cairo font from Google Fonts, so that provider may receive a visitor's IP address to serve the font.</li>
       </ul>
