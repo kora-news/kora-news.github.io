@@ -206,6 +206,21 @@ fs.mkdirSync(path.join(DIST, 'assets', 'img'), { recursive: true });
 
 const posts = fs.readdirSync(POSTS_DIR).filter(f => f.endsWith('.md'))
   .map(f => parsePost(path.join(POSTS_DIR, f)))
+  .filter(p => {
+    // A post without usable hero/social art would crash the whole build, so skip
+    // that one post with a loud warning and keep building the rest of the site.
+    if (!p.image) {
+      console.warn('WARNING: skipping post ' + (p.slug || '(no slug)') + ' - missing frontmatter: image');
+      return false;
+    }
+    if (!p.social_image) console.warn('WARNING: post ' + p.slug + ' has no social_image, falling back to image');
+    const missingFiles = [...new Set([p.image, p.social_image].filter(Boolean))].filter(f => !fs.existsSync(path.join(ROOT, 'assets', 'img', f)));
+    if (missingFiles.length) {
+      console.warn('WARNING: skipping post ' + (p.slug || '(no slug)') + ' - image file not found: assets/img/' + missingFiles.join(', assets/img/'));
+      return false;
+    }
+    return true;
+  })
   .sort((a, b) => new Date(b.date) - new Date(a.date));
 
 if (!posts.length) throw new Error('No posts found in posts/');
