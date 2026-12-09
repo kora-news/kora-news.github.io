@@ -1,0 +1,64 @@
+{
+  "id": "yarek-gasiorowski",
+  "nameAr": "ياريك غاسيوروفسكي",
+  "nameEn": "Yarek Gasiorowski",
+  "squadName": "Yarek Gasiorowski",
+  "clubId": "psv",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-09T18:22:27+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـآيندهوفن وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "آيندهوفن: قائمة الفريق الأول 2026/27",
+      "url": "https://www.psv.nl/teams/team"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Yarek Gasiorowski",
+      "url": "https://en.wikipedia.org/wiki/Yarek_Gasiorowski"
+    }
+  ],
+  "nationalityAr": "إسباني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "إسباني، مدافع. انضم إلى آيندهوفن في 2025 قادمًا من فالنسيا.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2022 إلى 2024",
+      "clubAr": "فالنسيا ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2025",
+      "clubAr": "فالنسيا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "آيندهوفن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:27+02:00"
+  },
+  "birthDate": "2005-01-12"
+}

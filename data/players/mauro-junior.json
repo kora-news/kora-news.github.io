@@ -1,0 +1,73 @@
+{
+  "id": "mauro-junior",
+  "nameAr": "ماورو جونيور",
+  "nameEn": "Mauro Júnior",
+  "squadName": "Mauro Júnior",
+  "clubId": "psv",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-09T18:22:27+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـآيندهوفن وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "آيندهوفن: قائمة الفريق الأول 2026/27",
+      "url": "https://www.psv.nl/teams/team"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Mauro Júnior",
+      "url": "https://en.wikipedia.org/wiki/Mauro_J%C3%BAnior"
+    }
+  ],
+  "nationalityAr": "برازيلي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "برازيلي، مدافع. انضم إلى آيندهوفن في 2017 قادمًا من ديبورتيفو برازيل.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "في 2017",
+      "clubAr": "ديبورتيفو برازيل",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2017 إلى 2019",
+      "clubAr": "آيندهوفن (الاحتياطي)",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2017 حتى الآن",
+      "clubAr": "آيندهوفن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2020",
+      "clubAr": "هيراكليس ألميلو",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:27+02:00"
+  },
+  "birthDate": "1999-05-06"
+}

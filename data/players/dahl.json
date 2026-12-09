@@ -1,0 +1,100 @@
+{
+  "id": "dahl",
+  "nameAr": "صامويل دال",
+  "nameEn": "Dahl",
+  "squadName": "Dahl",
+  "clubId": "benfica",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-09T18:22:27+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـبنفيكا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "بنفيكا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.slbenfica.pt/en-us/futebol/plantel-principal"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Dahl",
+      "url": "https://en.wikipedia.org/wiki/Dahl"
+    }
+  ],
+  "nationalityAr": "سويدي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "سويدي، مدافع. وصل إلى بنفيكا معارًا في 2025 من روما ثم انتقل نهائيًا.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "في 2019",
+      "clubAr": "فاستيراس",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2019",
+      "clubAr": "فاستيراس إيك",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "أوريبرو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "ديورغاردن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2025",
+      "clubAr": "روما",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2025",
+      "clubAr": "بنفيكا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "بنفيكا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:27+02:00"
+  },
+  "birthDate": "2003-03-04"
+}

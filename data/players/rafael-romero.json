@@ -1,0 +1,44 @@
+{
+  "id": "rafael-romero",
+  "nameAr": "رافائيل روميرو",
+  "nameEn": "Rafael Romero",
+  "squadName": "Rafael Romero",
+  "clubId": "sevilla",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-09T18:22:28+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـإشبيلية وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "إشبيلية: قائمة الفريق الأول 2026/27",
+      "url": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Rafael Romero",
+      "url": "https://en.wikipedia.org/wiki/Rafael_Romero"
+    }
+  ],
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "حارس مرمى. ضمن قائمة إشبيلية الرسمية لموسم 2026/27. سجل ويكيبيديا المتاح ينتهي عند محطته السابقة، ولم نجد مصدرًا يوثق تفاصيل الانتقال، فسجلناه كفجوة.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "2026/27",
+      "clubAr": "إشبيلية",
+      "typeAr": "قائمة الفريق الأول",
+      "textAr": "ضمن قائمة النادي الرسمية لموسم 2026/27؛ سجل ويكيبيديا لا يذكر هذا الانتقال، فلم نضف تفاصيله.",
+      "sourceIds": [
+        "squad"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:28+02:00"
+  }
+}

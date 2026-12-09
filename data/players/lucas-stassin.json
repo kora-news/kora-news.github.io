@@ -1,0 +1,82 @@
+{
+  "id": "lucas-stassin",
+  "nameAr": "لوكاس ستاسان",
+  "nameEn": "Lucas Stassin",
+  "squadName": "Lucas Stassin",
+  "clubId": "sevilla",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-09T18:22:28+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـإشبيلية وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "إشبيلية: قائمة الفريق الأول 2026/27",
+      "url": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Lucas Stassin",
+      "url": "https://en.wikipedia.org/wiki/Lucas_Stassin"
+    }
+  ],
+  "nationalityAr": "بلجيكي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "بلجيكي، مهاجم. وصل إلى إشبيلية معارًا في 2026، وكانت محطته السابقة سانت إتيان.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "أندرلخت (الاحتياطي)",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "أندرلخت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "فيسترلو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "سانت إتيان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "إشبيلية",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:28+02:00"
+  },
+  "birthDate": "2004-11-29"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "lenglet",
+  "nameAr": "كليمان لونغليه",
+  "nameEn": "Lenglet",
+  "squadName": "Lenglet",
+  "clubId": "benfica",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-09T18:22:27+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـبنفيكا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "بنفيكا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.slbenfica.pt/en-us/futebol/plantel-principal"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Lenglet",
+      "url": "https://en.wikipedia.org/wiki/Lenglet"
+    }
+  ],
+  "nationalityAr": "فرنسي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "فرنسي، مدافع. وصل إلى بنفيكا معارًا في 2026، وكانت محطته السابقة أتلتيكو مدريد.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2012 إلى 2014",
+      "clubAr": "نانسي ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2013 إلى 2017",
+      "clubAr": "نانسي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2017 إلى 2018",
+      "clubAr": "إشبيلية",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2025",
+      "clubAr": "برشلونة",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "توتنهام",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "أستون فيلا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2025",
+      "clubAr": "أتلتيكو مدريد",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "أتلتيكو مدريد",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "بنفيكا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:27+02:00"
+  },
+  "birthDate": "1995-06-17"
+}

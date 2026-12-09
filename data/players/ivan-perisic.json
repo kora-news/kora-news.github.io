@@ -1,0 +1,136 @@
+{
+  "id": "ivan-perisic",
+  "nameAr": "إيفان بيريشيتش",
+  "nameEn": "Ivan Perišić",
+  "squadName": "Ivan Perišić",
+  "clubId": "psv",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-09T18:22:27+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـآيندهوفن وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "آيندهوفن: قائمة الفريق الأول 2026/27",
+      "url": "https://www.psv.nl/teams/team"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Ivan Perišić",
+      "url": "https://en.wikipedia.org/wiki/Ivan_Peri%C5%A1i%C4%87"
+    }
+  ],
+  "nationalityAr": "كرواتي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "كرواتي، مهاجم. انضم إلى آيندهوفن في 2024 قادمًا من هايدوك سبليت.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2006 إلى 2009",
+      "clubAr": "سوشو ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2009",
+      "clubAr": "روسلاريه",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2009 إلى 2011",
+      "clubAr": "كلوب بروج",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2011 إلى 2013",
+      "clubAr": "دورتموند",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2013 إلى 2015",
+      "clubAr": "فولفسبورغ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 إلى 2022",
+      "clubAr": "إنتر ميلان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2020",
+      "clubAr": "بايرن ميونخ",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2024",
+      "clubAr": "توتنهام",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2024",
+      "clubAr": "هايدوك سبليت",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2024",
+      "clubAr": "هايدوك سبليت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "آيندهوفن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:27+02:00"
+  },
+  "birthDate": "1989-02-02"
+}

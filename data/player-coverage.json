@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
   "targetCount": 915,
-  "profileCount": 830,
+  "profileCount": 914,
   "players": [
     {
       "clubId": "ac-milan",
@@ -1704,9 +1704,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "trubin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1715,9 +1715,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "samuel-soares",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1726,9 +1726,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "diogo-ferreira",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1737,9 +1737,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lenglet",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1748,9 +1748,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "circati",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1759,9 +1759,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "bah",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1770,9 +1770,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dahl",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1781,9 +1781,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "gabriel-indio",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1792,9 +1792,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "el-karouani",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1803,9 +1803,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tomas-araujo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1814,9 +1814,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "banjaqui",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1825,9 +1825,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jose-neto",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1836,9 +1836,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "barrenechea",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1847,9 +1847,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "aursnes",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1858,9 +1858,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sudakov",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1869,9 +1869,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "manu",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1880,9 +1880,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "barreiro",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1891,9 +1891,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "echeverri",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1902,9 +1902,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "joao-palhinha",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1913,9 +1913,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lukebakio",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1924,9 +1924,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kaminski",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1935,9 +1935,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "pavlidis",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1946,9 +1946,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "schjelderup",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1957,9 +1957,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jhon-duran",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1968,9 +1968,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "prestianni",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1979,9 +1979,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "rafa",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "benfica",
@@ -1990,9 +1990,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "anisio",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "borussia-dortmund",
@@ -8161,9 +8161,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "odysseas-vlachodimos",
-      "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
     },
     {
       "clubId": "nottingham-forest",
@@ -8436,9 +8436,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nick-olij",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8447,9 +8447,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "matej-kovar",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8458,9 +8458,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tijn-smolenaars",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8469,9 +8469,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lutsharel-geertruida",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8480,9 +8480,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "yarek-gasiorowski",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8491,9 +8491,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "armando-obispo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8502,9 +8502,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ryan-flamingo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8513,9 +8513,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sergino-dest",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8524,9 +8524,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mauro-junior",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8535,9 +8535,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "filip-kostic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8546,9 +8546,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kiliann-sildillia",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8557,9 +8557,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "fabian-merien",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8568,9 +8568,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "adamo-nagalo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8579,9 +8579,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "paul-wanner",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8590,9 +8590,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "guus-til",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8601,9 +8601,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sven-mijnans",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8612,9 +8612,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jerdy-schouten",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8623,9 +8623,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kodai-sano",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8634,9 +8634,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "noah-fernandez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8645,9 +8645,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ayoni-santos",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8656,9 +8656,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ivan-perisic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8667,9 +8667,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ruben-van-bommel",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8678,9 +8678,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ricardo-pepi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8689,9 +8689,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sami-ouaissa",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8700,9 +8700,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alassane-plea",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8711,9 +8711,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "esmir-bajraktarevic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8722,9 +8722,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mikkel-bro-hansen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8733,9 +8733,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dennis-man",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",
@@ -8744,9 +8744,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psv.nl/teams/team",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sam-lammers",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "real-madrid",
@@ -9041,9 +9041,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "odysseas-vlachodimos",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9052,9 +9052,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "fran-gonzalez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9063,9 +9063,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "rafael-romero",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9074,9 +9074,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "juan-iglesias",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9085,9 +9085,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "julio-diaz",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9096,9 +9096,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kike-salas",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9107,9 +9107,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "andres-castrin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9118,9 +9118,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "arouna-sangante",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9129,9 +9129,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "gabriel-suazo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9140,9 +9140,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jose-angel-carmona",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9151,9 +9151,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "marcao",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9162,9 +9162,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "iker-munoz",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9173,9 +9173,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lucien-agoume",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9184,9 +9184,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "giorgi-kochorashvili",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9195,9 +9195,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "manu-bueno",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9206,9 +9206,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jon-guridi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9217,9 +9217,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "youssouf-fofana",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9228,9 +9228,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nico-guillen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9239,9 +9239,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alfon-gonzalez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9250,9 +9250,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "robbie-ure",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9261,9 +9261,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "peque-fernandez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9272,9 +9272,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ruben-vargas",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9283,9 +9283,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "isaac-romero",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9294,9 +9294,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lucas-stassin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9305,9 +9305,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "felix-correia",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9316,9 +9316,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "chidera-ejuke",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9327,9 +9327,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "manuel-angel-castillo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9338,9 +9338,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "miguel-sierra",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",
@@ -9349,9 +9349,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ibrahima-sow",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",

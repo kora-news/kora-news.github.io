@@ -1,65 +1,100 @@
 {
   "id": "odysseas-vlachodimos",
-  "nameAr": "أوديسياس فلاكوديموس",
+  "nameAr": "أوديسياس فلاخوديموس",
   "nameEn": "Odysseas Vlachodimos",
   "squadName": "Odysseas Vlachodimos",
-  "clubId": "newcastle-united",
-  "birthDate": "1994-04-26",
-  "nationalityAr": "ألماني",
+  "clubId": "sevilla",
   "positionAr": "حارس مرمى",
-  "checkedAt": "2026-11-29T11:20:57+02:00",
+  "checkedAt": "2026-12-09T18:22:28+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـإشبيلية وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "إشبيلية: قائمة الفريق الأول 2026/27",
+      "url": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Odysseas Vlachodimos",
+      "url": "https://en.wikipedia.org/wiki/Odysseas_Vlachodimos"
+    }
+  ],
+  "nationalityAr": "يوناني",
   "sourceIds": [
     "squad",
     "wiki"
   ],
-  "statusAr": "ضمن قائمة الفريق الأول الحالية لـنيوكاسل يونايتد وفق قائمة الدوري الإنجليزي الممتاز.",
-  "summaryAr": "حارس مرمى ألماني، من مواليد 1994. ضمن الفريق الأول الحالي لدى نيوكاسل يونايتد.",
-  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
-  "career": [],
-  "sources": [
+  "summaryAr": "يوناني، حارس مرمى. وصل إلى إشبيلية معارًا في 2025، وكانت محطته السابقة Newcastle United.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
     {
-      "id": "squad",
-      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
-      "url": "https://www.premierleague.com/clubs/23/Newcastle-United/overview"
-    },
-    {
-      "id": "wiki",
-      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
-      "url": "https://en.wikipedia.org/wiki/Odysseas_Vlachodimos"
-    },
-    {
-      "id": "pl-stats",
-      "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
-      "url": "https://www.premierleague.com/stats"
-    }
-  ],
-  "stats": [
-    {
-      "competitionAr": "الدوري الإنجليزي الممتاز",
-      "season": "2026/27",
-      "clubAr": "نيوكاسل يونايتد",
-      "appearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "through": "2026-12-06",
-      "checkedAt": "2026-12-06T18:04:00+02:00",
+      "whenAr": "من 2012 إلى 2015",
+      "clubAr": "VfB Stuttgart II",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
       "sourceIds": [
-        "pl-stats"
-      ],
-      "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة سندرلاند في 6 ديسمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 إلى 2016",
+      "clubAr": "شتوتغارت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2016 إلى 2018",
+      "clubAr": "Panathinaikos",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2023",
+      "clubAr": "بنفيكا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "نوتنغهام فورست",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "Newcastle United",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "إشبيلية",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
     }
   ],
   "photo": {
-    "file": "odysseas-vlachodimos-newcastle-united-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
-    "currentClubId": "newcastle-united",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/111452.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T12:18:41+02:00"
-  }
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:28+02:00"
+  },
+  "birthDate": "1994-04-26"
 }

@@ -1,0 +1,118 @@
+{
+  "id": "marcao",
+  "nameAr": "ماركاو",
+  "nameEn": "Marcão",
+  "squadName": "Marcão",
+  "clubId": "sevilla",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-09T18:22:28+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـإشبيلية وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "إشبيلية: قائمة الفريق الأول 2026/27",
+      "url": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Marcão",
+      "url": "https://en.wikipedia.org/wiki/Marc%C3%A3o"
+    }
+  ],
+  "nationalityAr": "برازيلي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "برازيلي، مدافع. انضم إلى إشبيلية في 2022 قادمًا من غلطة سراي.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "في 2014",
+      "clubAr": "أفاي",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 إلى 2018",
+      "clubAr": "أتلتيكو بارانينسي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2015",
+      "clubAr": "غواراتينغيتا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2016",
+      "clubAr": "فيروفياريا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2017",
+      "clubAr": "أتلتيكو غويانيينسي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2017 إلى 2018",
+      "clubAr": "ريو أفي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2019",
+      "clubAr": "تشافيس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2022",
+      "clubAr": "غلطة سراي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 حتى الآن",
+      "clubAr": "إشبيلية",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:28+02:00"
+  },
+  "birthDate": "1996-06-05"
+}

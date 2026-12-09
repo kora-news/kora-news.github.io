@@ -1,0 +1,55 @@
+{
+  "id": "samuel-soares",
+  "nameAr": "صامويل سواريس",
+  "nameEn": "Samuel Soares",
+  "squadName": "Samuel Soares",
+  "clubId": "benfica",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-09T18:22:27+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـبنفيكا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "بنفيكا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.slbenfica.pt/en-us/futebol/plantel-principal"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Samuel Soares",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Soares"
+    }
+  ],
+  "nationalityAr": "برتغالي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "برتغالي، حارس مرمى. خرّجته أكاديمية بنفيكا وهو ضمن الفريق الأول.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2021 إلى 2023",
+      "clubAr": "بنفيكا ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 حتى الآن",
+      "clubAr": "بنفيكا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:27+02:00"
+  },
+  "birthDate": "2002-06-15"
+}

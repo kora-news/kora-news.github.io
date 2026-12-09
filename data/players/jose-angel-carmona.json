@@ -1,0 +1,73 @@
+{
+  "id": "jose-angel-carmona",
+  "nameAr": "خوسيه أنخل كارمونا",
+  "nameEn": "José Ángel Carmona",
+  "squadName": "José Ángel Carmona",
+  "clubId": "sevilla",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-09T18:22:28+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـإشبيلية وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "إشبيلية: قائمة الفريق الأول 2026/27",
+      "url": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: José Ángel Carmona",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_%C3%81ngel_Carmona"
+    }
+  ],
+  "nationalityAr": "إسباني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "إسباني، مدافع. خرّجته أكاديمية إشبيلية وهو ضمن الفريق الأول.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2020 إلى 2022",
+      "clubAr": "إشبيلية أتلتيكو",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 حتى الآن",
+      "clubAr": "إشبيلية",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2023",
+      "clubAr": "إلتشي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "خيتافي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:28+02:00"
+  },
+  "birthDate": "2002-01-29"
+}

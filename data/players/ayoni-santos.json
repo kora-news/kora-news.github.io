@@ -1,0 +1,73 @@
+{
+  "id": "ayoni-santos",
+  "nameAr": "أيوني سانتوس",
+  "nameEn": "Ayoni Santos",
+  "squadName": "Ayoni Santos",
+  "clubId": "psv",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-09T18:22:27+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـآيندهوفن وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "آيندهوفن: قائمة الفريق الأول 2026/27",
+      "url": "https://www.psv.nl/teams/team"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Ayoni Santos",
+      "url": "https://en.wikipedia.org/wiki/Ayoni_Santos"
+    }
+  ],
+  "nationalityAr": "كابو فيردي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "كابو فيردي، لاعب وسط. انضم إلى آيندهوفن في 2026 قادمًا من سبارتا روتردام.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2023 إلى 2026",
+      "clubAr": "سبارتا روتردام",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 إلى 2026",
+      "clubAr": "سبارتا روتردام",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "آيندهوفن (الاحتياطي)",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "آيندهوفن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:27+02:00"
+  },
+  "birthDate": "2005-07-18"
+}

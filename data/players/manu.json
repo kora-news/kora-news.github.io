@@ -1,0 +1,73 @@
+{
+  "id": "manu",
+  "nameAr": "مانو سيلفا",
+  "nameEn": "Manu",
+  "squadName": "Manu",
+  "clubId": "benfica",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-09T18:22:27+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـبنفيكا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "بنفيكا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.slbenfica.pt/en-us/futebol/plantel-principal"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Manu",
+      "url": "https://en.wikipedia.org/wiki/Manu"
+    }
+  ],
+  "nationalityAr": "برتغالي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "برتغالي، لاعب وسط. انضم إلى بنفيكا في 2025 قادمًا من فيتوريا غيماريش.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2020 إلى 2023",
+      "clubAr": "فييرينسي",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2023",
+      "clubAr": "فيتوريا غيماريش ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2025",
+      "clubAr": "فيتوريا غيماريش",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "بنفيكا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:27+02:00"
+  },
+  "birthDate": "2001-06-12"
+}

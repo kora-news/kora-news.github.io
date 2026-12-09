@@ -1,0 +1,91 @@
+{
+  "id": "kaminski",
+  "nameAr": "ياكوب كامينسكي",
+  "nameEn": "Kaminski",
+  "squadName": "Kaminski",
+  "clubId": "benfica",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-09T18:22:27+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـبنفيكا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "بنفيكا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.slbenfica.pt/en-us/futebol/plantel-principal"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Kaminski",
+      "url": "https://en.wikipedia.org/wiki/Kaminski"
+    }
+  ],
+  "nationalityAr": "بولندي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "بولندي، مهاجم. انضم إلى بنفيكا في 2026 قادمًا من كولن.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "في 2019",
+      "clubAr": "ليخ بوزنان ٢",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2022",
+      "clubAr": "ليخ بوزنان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2026",
+      "clubAr": "فولفسبورغ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 إلى 2026",
+      "clubAr": "كولن",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2026",
+      "clubAr": "كولن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "بنفيكا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:22:27+02:00"
+  },
+  "birthDate": "2002-06-05"
+}
