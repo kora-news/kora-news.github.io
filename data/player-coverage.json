@@ -1,6 +1,6 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
-  "targetCount": 803,
+  "targetCount": 830,
   "profileCount": 803,
   "players": [
     {
@@ -738,7 +738,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "amadou-onana",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "aston-villa",
@@ -3719,7 +3719,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "axel-disasi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "crystal-palace",
@@ -3862,7 +3862,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "honest-ahanor",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "crystal-palace",
@@ -3994,7 +3994,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "sebastian-williams",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "current-shirt-rights-unconfirmed"
     },
     {
       "clubId": "crystal-palace",
@@ -7218,6 +7218,303 @@
       "profileId": "dermot-mee",
       "profileStatus": "published",
       "photoStatus": "current-shirt-rights-unconfirmed"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Alex Meret",
+      "number": 1,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Claudio Pugliese",
+      "number": 12,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Nikita Contini",
+      "number": 14,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Vanja Milinković-Savić",
+      "number": 32,
+      "positionAr": "حارس مرمى",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Alessandro Buongiorno",
+      "number": 4,
+      "positionAr": "مدافع",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Benoît Ntambue Badiashile",
+      "number": 5,
+      "positionAr": "مدافع",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Amir Rrahmani",
+      "number": 13,
+      "positionAr": "مدافع",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Rafa Marín",
+      "number": 16,
+      "positionAr": "مدافع",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Mathias Olivera",
+      "number": 17,
+      "positionAr": "مدافع",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Giovanni Di Lorenzo",
+      "number": 22,
+      "positionAr": "مدافع",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Sam Beukema",
+      "number": 31,
+      "positionAr": "مدافع",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Luca Marianucci",
+      "number": 35,
+      "positionAr": "مدافع",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Leonardo Spinazzola",
+      "number": 37,
+      "positionAr": "مدافع",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Costantino Favasuli",
+      "number": 2,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Billy Gilmour",
+      "number": 6,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Scott McTominay",
+      "number": 8,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Kevin De Bruyne",
+      "number": 11,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Stanislav Lobotka",
+      "number": 68,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "André-Frank Zambo Anguissa",
+      "number": 99,
+      "positionAr": "لاعب وسط",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "David Neres",
+      "number": 7,
+      "positionAr": "مهاجم",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Rasmus Højlund",
+      "number": 19,
+      "positionAr": "مهاجم",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Lorenzo Lucca",
+      "number": 20,
+      "positionAr": "مهاجم",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Matteo Politano",
+      "number": 21,
+      "positionAr": "مهاجم",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Giovane",
+      "number": 23,
+      "positionAr": "مهاجم",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Antonio Vergara",
+      "number": 26,
+      "positionAr": "مهاجم",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Alisson",
+      "number": 27,
+      "positionAr": "مهاجم",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
+    },
+    {
+      "clubId": "napoli",
+      "nameEn": "Noa Lang",
+      "number": 70,
+      "positionAr": "مهاجم",
+      "squadSource": "https://sscnapoli.it/stagione/rosa",
+      "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
     },
     {
       "clubId": "newcastle-united",

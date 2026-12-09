@@ -1,0 +1,408 @@
+{
+  "id": "napoli",
+  "nameAr": "نابولي",
+  "nameEn": "Napoli",
+  "leagueAr": "إيطاليا",
+  "checkedAt": "2026-12-09T11:10:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "الأكثر تتويجا مع النادي غير موثق.",
+    "آخر نتيجة مكتملة لم تُوثق بعد من مصدرين.",
+    "قائمة الهدافين من مرجع غير رسمي (ويكيبيديا) حتى 31 يوليو 2025 ولا تشمل ما بعد ذلك."
+  ],
+  "history": {
+    "textAr": "تأسس نابولي عام 1926 ويلعب على ملعب دييجو أرماندو مارادونا، الذي كان يسمى سان باولو منذ 1959 وأعيدت تسميته بعد وفاة مارادونا عام 2020 بحسب المرجع. أعاد المنتج أوريليو دي لورينتيس تأسيس النادي عام 2004 بعد إفلاسه، وعاد إلى الدوري الإيطالي الممتاز عام 2007. يضم سجل النادي الرسمي 4 ألقاب دوري و6 كأس إيطاليا ولقب كأس الاتحاد الأوروبي 1988/89 و3 كؤوس سوبر، آخرها موسم 2025/26. يلعب بالقميص السماوي.",
+    "sourceIds": [
+      "club-overview",
+      "honors",
+      "history"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية كما تعدها رابطة الدوري الإيطالي.",
+    "asOf": "2026-12-09",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإيطالي الممتاز",
+        "count": 4,
+        "seasons": [
+          "1986/87",
+          "1989/90",
+          "2022/23",
+          "2024/25"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "club-overview"
+        ]
+      },
+      {
+        "competitionAr": "كأس إيطاليا",
+        "count": 6,
+        "seasons": [
+          "1961/62",
+          "1975/76",
+          "1986/87",
+          "2011/12",
+          "2013/14",
+          "2019/20"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "club-overview"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الإيطالي",
+        "count": 3,
+        "seasons": [
+          "1990/91",
+          "2014/15",
+          "2025/26"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "club-overview"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الأوروبي (يويفا)",
+        "count": 1,
+        "seasons": [
+          "1988/89"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "club-overview"
+        ]
+      }
+    ],
+    "noteAr": "الأعداد تطابق إجمالي موقع النادي الرسمي (4 و6 و1 و3)."
+  },
+  "topScorers": {
+    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في المباريات الرسمية بحسب المرجع.",
+    "asOf": "2025-07-31",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "ديريس مرتنز",
+        "nameEn": "Dries Mertens",
+        "goals": 148,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "لورينتسو إنسيني",
+        "nameEn": "Lorenzo Insigne",
+        "goals": 122,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "ماريك هامشيك",
+        "nameEn": "Marek Hamšík",
+        "goals": 121,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "دييجو مارادونا",
+        "nameEn": "Diego Maradona",
+        "goals": 115,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "أتيلا سالوسترو",
+        "nameEn": "Attila Sallustro",
+        "goals": 108,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "إدينسون كافاني",
+        "nameEn": "Edinson Cavani",
+        "goals": 104,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "أنطونيو فوياك",
+        "nameEn": "Antonio Vojak",
+        "goals": 103,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "جوزيه ألتافيني",
+        "nameEn": "José Altafini",
+        "goals": 97,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "كاريكا",
+        "nameEn": "Careca",
+        "goals": 96,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "جونزالو هيجواين",
+        "nameEn": "Gonzalo Higuaín",
+        "goals": 91,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "الأرقام حتى 31 يوليو 2025؛ لم تُحدث بعدها."
+  },
+  "latestResult": {
+    "status": "unresolved",
+    "noteAr": "لم تُوثق آخر نتيجة بعد من مصدرين، فلا نعرض رقما غير مؤكد."
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "كأس السوبر الإيطالي",
+    "season": "2025/26",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في جدول الألقاب الرسمي لرابطة الدوري. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors",
+      "club-overview"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-09",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "current-squad",
+      "title": "قائمة الفريق الأول 2026/27 على موقع النادي",
+      "url": "https://sscnapoli.it/stagione/rosa",
+      "publisher": "SSC Napoli",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:10:00+02:00",
+      "noteAr": "الأسماء والأرقام والمراكز كما تعرضها صفحة الروزا الرسمية؛ الأسماء بصيغة الصفحة."
+    },
+    {
+      "id": "club-overview",
+      "title": "SSC Napoli: النادي ورسالته",
+      "url": "https://sscnapoli.it/en/il-club",
+      "publisher": "SSC Napoli",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:10:00+02:00",
+      "noteAr": "تأسيس 1926 وإجمالي الألقاب: 4 دوري و6 كأس إيطاليا و1 كأس الاتحاد الأوروبي و3 كأس سوبر."
+    },
+    {
+      "id": "honors",
+      "title": "Napoli: palmares",
+      "url": "https://en.legaseriea.it/team/napoli/palmares",
+      "publisher": "Lega Serie A",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:10:00+02:00",
+      "noteAr": "جدول الألقاب بمواسمها كما تنشره رابطة الدوري الإيطالي."
+    },
+    {
+      "id": "history",
+      "title": "SSC Napoli: التاريخ",
+      "url": "https://en.wikipedia.org/wiki/S.S.C._Napoli",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:10:00+02:00",
+      "noteAr": "مرجع غير رسمي للملعب وإعادة التأسيس 2004 والعودة للدوري 2007."
+    },
+    {
+      "id": "scorers",
+      "title": "List of S.S.C. Napoli records and statistics",
+      "url": "https://en.wikipedia.org/wiki/List_of_S.S.C._Napoli_records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:10:00+02:00",
+      "noteAr": "جدول الهدافين حتى 31 يوليو 2025، مباريات رسمية فقط."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-09T11:10:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما تعرضه صفحة الروزا الرسمية للنادي لموسم 2026/27 عند المراجعة. المراكز كما يصنفها النادي.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Alex Meret",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Claudio Pugliese",
+        "number": 12,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Nikita Contini",
+        "number": 14,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Vanja Milinković-Savić",
+        "number": 32,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Alessandro Buongiorno",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Benoît Ntambue Badiashile",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Amir Rrahmani",
+        "number": 13,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Rafa Marín",
+        "number": 16,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Mathias Olivera",
+        "number": 17,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Giovanni Di Lorenzo",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Sam Beukema",
+        "number": 31,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Luca Marianucci",
+        "number": 35,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Leonardo Spinazzola",
+        "number": 37,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Costantino Favasuli",
+        "number": 2,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Billy Gilmour",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Scott McTominay",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Kevin De Bruyne",
+        "number": 11,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Stanislav Lobotka",
+        "number": 68,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "André-Frank Zambo Anguissa",
+        "number": 99,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "David Neres",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Rasmus Højlund",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Lorenzo Lucca",
+        "number": 20,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Matteo Politano",
+        "number": 21,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Giovane",
+        "number": 23,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Antonio Vergara",
+        "number": 26,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Alisson",
+        "number": 27,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Noa Lang",
+        "number": 70,
+        "positionAr": "مهاجم"
+      }
+    ]
+  }
+}

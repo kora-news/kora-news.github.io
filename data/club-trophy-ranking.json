@@ -1695,6 +1695,45 @@
         }
       ],
       "noteAr": "ألقاب الدرجة الثالثة فقط؛ لا يشمل الوصافات ولا ملاحق الصعود."
+    },
+    {
+      "id": "napoli",
+      "total": 14,
+      "items": [
+        {
+          "labelAr": "الدوري الإيطالي الممتاز",
+          "count": 4,
+          "urls": [
+            "https://en.legaseriea.it/team/napoli/palmares",
+            "https://sscnapoli.it/en/il-club"
+          ]
+        },
+        {
+          "labelAr": "كأس إيطاليا",
+          "count": 6,
+          "urls": [
+            "https://en.legaseriea.it/team/napoli/palmares",
+            "https://sscnapoli.it/en/il-club"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الإيطالي",
+          "count": 3,
+          "urls": [
+            "https://en.legaseriea.it/team/napoli/palmares",
+            "https://sscnapoli.it/en/il-club"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الأوروبي (يويفا)",
+          "count": 1,
+          "urls": [
+            "https://en.legaseriea.it/team/napoli/palmares",
+            "https://sscnapoli.it/en/il-club"
+          ]
+        }
+      ],
+      "noteAr": "الأعداد من موقع النادي ورابطة الدوري الإيطالي."
     }
   ]
 }
