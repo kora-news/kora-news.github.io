@@ -163,6 +163,16 @@
       "publishedOn": null,
       "checkedAt": "2026-12-09T11:30:00+02:00",
       "noteAr": "الألقاب الوطنية والقارية بمواسمها؛ كأس أندلسيا (18) إقليمية ولا تحسب."
+    },
+    {
+      "id": "odysseas-loan",
+      "title": "Odysseas rejoins Sevilla on season-long loan",
+      "url": "https://www.newcastleunited.com/en/news/odysseas-rejoins-sevilla-on-season-long-loan",
+      "publisher": "Newcastle United",
+      "kind": "official",
+      "publishedOn": "2026-07-01",
+      "checkedAt": "2026-12-09T18:30:00+02:00",
+      "noteAr": "إعارة موسم 2026/27 من نيوكاسل إلى إشبيلية."
     }
   ],
   "squad": {
@@ -170,13 +180,16 @@
     "checkedAt": "2026-12-09T11:30:00+02:00",
     "scopeAr": "الفريق الأول للرجال: 29 لاعبا ثبتت أسماؤهم بأرقام النادي الرسمية أو قائمة الاستدعاء الرسمية، والمراكز من Marca. لاعبو الأكاديمية الذين لم يظهروا في قائمة رسمية لم يدرجوا.",
     "sourceIds": [
-      "current-squad"
+      "current-squad",
+      "odysseas-loan"
     ],
     "items": [
       {
         "nameEn": "Odysseas Vlachodimos",
         "number": 1,
-        "positionAr": "حارس مرمى"
+        "positionAr": "حارس مرمى",
+        "loanFromClubId": "newcastle-united",
+        "loanNoteAr": "معار من نيوكاسل"
       },
       {
         "nameEn": "Fran González",

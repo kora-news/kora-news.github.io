@@ -43,7 +43,7 @@ function buildClubs({root,dist,head,header,footer,esc,fmtDate,news}) {
   const historicalNames=historyByName(root);
   const historicalName=x=>{const id=historicalNames.get(norm(x.nameEn))||historicalNames.get(norm(x.nameAr));return id?`<a class="squad-profile-link" href="../players/${esc(id)}.html">${esc(x.nameAr||x.nameEn)}</a>`:esc(x.nameAr||x.nameEn);};
   const profileByName=new Map(playerProfiles.map(p=>[p.clubId+'|'+p.squadName,p]));
-  const playerName=(c,p)=>{const profile=profileByName.get(c.id+'|'+p.nameEn);return profile?`<a class="squad-profile-link" href="../players/${esc(profile.id)}.html">${esc(p.nameEn)}</a>`:esc(p.nameEn);};
+  const playerName=(c,p)=>{const profile=profileByName.get((p.loanFromClubId||c.id)+'|'+p.nameEn);const loan=p.loanFromClubId?` <span class="loan-note">(${esc(p.loanNoteAr||'معار')})</span>`:'';return profile?`<a class="squad-profile-link" href="../players/${esc(profile.id)}.html">${esc(p.nameEn)}</a>${loan}`:esc(p.nameEn)+loan;};
   const dir = process.env.CLUBS_DATA_DIR || path.join(root,'data','clubs');
   const records = new Map();
   if(fs.existsSync(dir)) for(const f of fs.readdirSync(dir).filter(x=>x.endsWith('.json'))) {
