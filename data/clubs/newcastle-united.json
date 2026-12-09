@@ -284,7 +284,8 @@
     "checkedAt": "2026-11-29T11:12:00+02:00",
     "scopeAr": "الفريق الأول للرجال كما يظهر في سجل الدوري الإنجليزي الممتاز لموسم 2026/27 عند المراجعة. لا تشمل القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف الدوري الأربعة العام، وليست تشكيلًا لمباراة.",
     "sourceIds": [
-      "current-squad"
+      "current-squad",
+      "odysseas-loan"
     ],
     "items": [
       {
@@ -445,7 +446,9 @@
       {
         "nameEn": "Odysseas Vlachodimos",
         "number": null,
-        "positionAr": "حارس مرمى"
+        "positionAr": "حارس مرمى",
+        "profileClubId": "sevilla",
+        "loanNoteAr": "معار إلى إشبيلية"
       }
     ]
   },
@@ -525,6 +528,16 @@
       "publishedOn": null,
       "checkedAt": "2026-11-29T11:12:00+02:00",
       "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    },
+    {
+      "id": "odysseas-loan",
+      "title": "Odysseas rejoins Sevilla on season-long loan",
+      "url": "https://www.newcastleunited.com/en/news/odysseas-rejoins-sevilla-on-season-long-loan",
+      "publisher": "Newcastle United",
+      "kind": "official",
+      "publishedOn": "2026-07-01",
+      "checkedAt": "2026-12-09T18:35:00+02:00",
+      "noteAr": "إعارة موسم 2026/27 من نيوكاسل إلى إشبيلية."
     }
   ]
 }
