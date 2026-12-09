@@ -1734,6 +1734,104 @@
         }
       ],
       "noteAr": "الأعداد من موقع النادي ورابطة الدوري الإيطالي."
+    },
+    {
+      "id": "psv",
+      "total": 55,
+      "items": [
+        {
+          "labelAr": "الدوري الهولندي (إريديفيزي)",
+          "count": 27,
+          "urls": [
+            "https://www.psv.nl/club/historie/erelijst"
+          ]
+        },
+        {
+          "labelAr": "كأس هولندا (KNVB)",
+          "count": 11,
+          "urls": [
+            "https://www.psv.nl/club/historie/erelijst"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الهولندي",
+          "count": 15,
+          "urls": [
+            "https://www.psv.nl/club/historie/erelijst"
+          ]
+        },
+        {
+          "labelAr": "كأس أوروبا للأندية البطلة",
+          "count": 1,
+          "urls": [
+            "https://www.psv.nl/club/historie/erelijst"
+          ]
+        },
+        {
+          "labelAr": "كأس الاتحاد الأوروبي (يويفا)",
+          "count": 1,
+          "urls": [
+            "https://www.psv.nl/club/historie/erelijst"
+          ]
+        }
+      ],
+      "noteAr": "الأعداد محسوبة من قائمة جوائز النادي الرسمية."
+    },
+    {
+      "id": "benfica",
+      "total": 88,
+      "items": [
+        {
+          "labelAr": "كأس أوروبا للأندية البطلة",
+          "count": 2,
+          "urls": [
+            "https://www.slbenfica.pt/pt-pt/instituicao/clube/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس لاتينا",
+          "count": 1,
+          "urls": [
+            "https://www.slbenfica.pt/pt-pt/instituicao/clube/palmares"
+          ]
+        },
+        {
+          "labelAr": "الدوري البرتغالي",
+          "count": 38,
+          "urls": [
+            "https://www.slbenfica.pt/pt-pt/instituicao/clube/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس البرتغال",
+          "count": 26,
+          "urls": [
+            "https://www.slbenfica.pt/pt-pt/instituicao/clube/palmares"
+          ]
+        },
+        {
+          "labelAr": "بطولة البرتغال (الكامبيونيتو)",
+          "count": 3,
+          "urls": [
+            "https://www.slbenfica.pt/pt-pt/instituicao/clube/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر البرتغالي",
+          "count": 10,
+          "urls": [
+            "https://www.slbenfica.pt/pt-pt/instituicao/clube/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس الرابطة البرتغالية",
+          "count": 8,
+          "urls": [
+            "https://www.slbenfica.pt/pt-pt/instituicao/clube/palmares"
+          ]
+        }
+      ],
+      "noteAr": "الأعداد من صفحة الألقاب الرسمية للنادي؛ تستثني البطولات الإقليمية."
     }
   ]
 }

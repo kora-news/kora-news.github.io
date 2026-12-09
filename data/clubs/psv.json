@@ -1,0 +1,342 @@
+{
+  "id": "psv",
+  "nameAr": "بي إس في أيندهوفن",
+  "nameEn": "PSV Eindhoven",
+  "leagueAr": "هولندا",
+  "checkedAt": "2026-12-09T11:30:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "قائمة الهدافين التاريخيين لم تُوثق بعد.",
+    "الأكثر تتويجا مع النادي غير موثق.",
+    "آخر نتيجة مكتملة لم تُوثق بعد من مصدرين.",
+    "التاريخ والتأسيس: لم يُدرج منه إلا ما في قائمة الجوائز الرسمية."
+  ],
+  "history": {
+    "textAr": "يسجل موقع PSV الرسمي في قائمة جوائزه 27 لقبا للدوري الهولندي آخرها 2025/26، و11 لقبا لكأس هولندا، و15 لقبا للسوبر الهولندي، ولقب كأس أوروبا للأندية البطلة 1987/88 ولقب كأس الاتحاد الأوروبي 1977/78.",
+    "sourceIds": [
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية كما يعرضها موقع النادي الرسمي؛ البطولات الإقليمية لا تدرج ولا تحسب.",
+    "asOf": "2026-12-09",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الهولندي (إريديفيزي)",
+        "count": 27,
+        "seasons": [
+          "1928/1929",
+          "1934/1935",
+          "1950/1951",
+          "1962/1963",
+          "1974/1975",
+          "1975/1976",
+          "1977/1978",
+          "1985/1986",
+          "1986/1987",
+          "1987/1988",
+          "1988/1989",
+          "1990/1991",
+          "1991/1992",
+          "1996/1997",
+          "1999/2000",
+          "2000/2001",
+          "2002/2003",
+          "2004/2005",
+          "2005/2006",
+          "2006/2007",
+          "2007/2008",
+          "2014/2015",
+          "2015/2016",
+          "2017/2018",
+          "2023/2024",
+          "2024/2025",
+          "2025/2026"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس هولندا (KNVB)",
+        "count": 11,
+        "seasons": [
+          "1949/1950",
+          "1973/1974",
+          "1975/1976",
+          "1987/1988",
+          "1988/1989",
+          "1989/1990",
+          "1995/1996",
+          "2004/2005",
+          "2011/2012",
+          "2021/2022",
+          "2022/2023"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الهولندي",
+        "count": 15,
+        "seasons": [
+          "1992/1993",
+          "1996/1997",
+          "1997/1998",
+          "1998/1999",
+          "2000/2001",
+          "2001/2002",
+          "2003/2004",
+          "2008/2009",
+          "2012/2013",
+          "2015/2016",
+          "2016/2017",
+          "2021/2022",
+          "2022/2023",
+          "2023/2024",
+          "2025/2026"
+        ],
+        "noteAr": "الموقع يسميه Super Cup؛ يُعرف بدرع يوهان كرويف.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس أوروبا للأندية البطلة",
+        "count": 1,
+        "seasons": [
+          "1987/1988"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الاتحاد الأوروبي (يويفا)",
+        "count": 1,
+        "seasons": [
+          "1977/1978"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": ""
+  },
+  "topScorers": {
+    "scopeAr": "الهدافون التاريخيون",
+    "asOf": "2026-12-09",
+    "complete": false,
+    "items": [],
+    "noteAr": "لم نوثق قائمة الهدافين التاريخيين بعد من مصدر موثوق، فلا نعرض أرقاما غير مؤكدة."
+  },
+  "latestResult": {
+    "status": "unresolved",
+    "noteAr": "لم تُوثق آخر نتيجة بعد من مصدرين، فلا نعرض رقما غير مؤكد."
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الهولندي (إريديفيزي)",
+    "season": "2025/26",
+    "wonOn": null,
+    "noteAr": "أحدث لقب دوري في قائمة جوائز النادي. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-09",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "current-squad",
+      "title": "فريق PSV الأول على موقع النادي",
+      "url": "https://www.psv.nl/teams/team",
+      "publisher": "PSV",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "noteAr": "الأسماء والأرقام والمراكز كما تعرضها صفحة الفريق الرسمية."
+    },
+    {
+      "id": "honors",
+      "title": "PSV: الإريليست (قائمة الجوائز)",
+      "url": "https://www.psv.nl/club/historie/erelijst",
+      "publisher": "PSV",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "noteAr": "جدول الجوائز بمواسمها، والأعداد محسوبة من صفوفه."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-09T11:30:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما تعرضه صفحة الفريق الرسمية عند المراجعة. المراكز كما يصنفها النادي.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Nick Olij",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Matej Kovář",
+        "number": 32,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Tijn Smolenaars",
+        "number": 51,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Lutsharel Geertruida",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Yarek Gasiorowski",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Armando Obispo",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ryan Flamingo",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Sergiño Dest",
+        "number": 8,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Mauro Júnior",
+        "number": 17,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Filip Kostić",
+        "number": 18,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Kiliann Sildillia",
+        "number": 25,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Fabian Merién",
+        "number": 38,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Adamo Nagalo",
+        "number": 39,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Paul Wanner",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Guus Til",
+        "number": 20,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Sven Mijnans",
+        "number": 21,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jerdy Schouten",
+        "number": 22,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Kodai Sano",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Noah Fernandez",
+        "number": 31,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ayoni Santos",
+        "number": 35,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ivan Perišić",
+        "number": 5,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ruben van Bommel",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ricardo Pepi",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Sami Ouaissa",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Alassane Pléa",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Esmir Bajraktarevic",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Mikkel Bro Hansen",
+        "number": 23,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Dennis Man",
+        "number": 27,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Sam Lammers",
+        "number": 29,
+        "positionAr": "مهاجم"
+      }
+    ]
+  }
+}

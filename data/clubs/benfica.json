@@ -1,0 +1,284 @@
+{
+  "id": "benfica",
+  "nameAr": "بنفيكا",
+  "nameEn": "Benfica",
+  "leagueAr": "البرتغال",
+  "checkedAt": "2026-12-09T11:30:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "مواسم الألقاب غير معروضة في صفحة النادي، فالأعداد فقط.",
+    "قائمة الهدافين التاريخيين لم تُوثق بعد.",
+    "الأكثر تتويجا مع النادي غير موثق.",
+    "آخر نتيجة مكتملة لم تُوثق بعد من مصدرين."
+  ],
+  "history": {
+    "textAr": "يعرض موقع بنفيكا الرسمي في سجل ألقابه: 38 لقبا للدوري البرتغالي، و26 لكأس البرتغال، ولقبين في كأس أوروبا للأندية البطلة، و10 كؤوس سوبر، و8 كؤوس رابطة، و3 ألقاب في بطولة البرتغال، ولقب كأس لاتينا.",
+    "sourceIds": [
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية كما يعرضها موقع النادي الرسمي؛ البطولات الإقليمية لا تدرج ولا تحسب.",
+    "asOf": "2026-12-09",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "كأس أوروبا للأندية البطلة",
+        "count": 2,
+        "seasons": [],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس لاتينا",
+        "count": 1,
+        "seasons": [],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري البرتغالي",
+        "count": 38,
+        "seasons": [],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس البرتغال",
+        "count": 26,
+        "seasons": [],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "بطولة البرتغال (الكامبيونيتو)",
+        "count": 3,
+        "seasons": [],
+        "noteAr": "بطولة وطنية قبل الدوري، كما تعدها صفحة النادي.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر البرتغالي",
+        "count": 10,
+        "seasons": [],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الرابطة البرتغالية",
+        "count": 8,
+        "seasons": [],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": ""
+  },
+  "topScorers": {
+    "scopeAr": "الهدافون التاريخيون",
+    "asOf": "2026-12-09",
+    "complete": false,
+    "items": [],
+    "noteAr": "لم نوثق قائمة الهدافين التاريخيين بعد من مصدر موثوق، فلا نعرض أرقاما غير مؤكدة."
+  },
+  "latestResult": {
+    "status": "unresolved",
+    "noteAr": "لم تُوثق آخر نتيجة بعد من مصدرين، فلا نعرض رقما غير مؤكد."
+  },
+  "latestTrophy": {
+    "status": "unresolved",
+    "noteAr": "لم يُوثق أحدث لقب وتاريخه بعد لأن صفحة الألقاب الرسمية لا تعرض المواسم."
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-09",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "current-squad",
+      "title": "الفريق الأول على موقع بنفيكا",
+      "url": "https://www.slbenfica.pt/en-us/futebol/plantel-principal",
+      "publisher": "SL Benfica",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "noteAr": "الأرقام والمراكز كما يعرضها الموقع؛ الأسماء بالصيغة المعروضة (غالبا اسم العائلة فقط)."
+    },
+    {
+      "id": "honors",
+      "title": "بنفيكا: سجل الألقاب الرسمية",
+      "url": "https://www.slbenfica.pt/pt-pt/instituicao/clube/palmares",
+      "publisher": "SL Benfica",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "noteAr": "الأعداد كما تعرضها الصفحة، دون المواسم. بطولة لشبونة (10) وتاتشا دي أونرا (18) إقليميتان ولا تحسبان هنا."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-09T11:30:00+02:00",
+    "scopeAr": "الفريق الأول للرجال كما يعرضه موقع النادي عند المراجعة. المراكز كما يصنفها النادي.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Trubin",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Samuel Soares",
+        "number": 24,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Diogo Ferreira",
+        "number": 50,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Lenglet",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Circati",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Bah",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Dahl",
+        "number": 26,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Gabriel Índio",
+        "number": 33,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "El Karouani",
+        "number": 34,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Tomás Araújo",
+        "number": 44,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Banjaqui",
+        "number": 58,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "José Neto",
+        "number": 62,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Barrenechea",
+        "number": 5,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Aursnes",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Sudakov",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Manu",
+        "number": 16,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Barreiro",
+        "number": 18,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Echeverri",
+        "number": 30,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "João Palhinha",
+        "number": 36,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Lukebakio",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Kaminski",
+        "number": 13,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Pavlidis",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Schjelderup",
+        "number": 21,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Jhon Durán",
+        "number": 22,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Prestianni",
+        "number": 25,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Rafa",
+        "number": 27,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Anísio",
+        "number": 72,
+        "positionAr": "مهاجم"
+      }
+    ]
+  }
+}
