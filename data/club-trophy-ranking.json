@@ -1832,6 +1832,48 @@
         }
       ],
       "noteAr": "الأعداد من صفحة الألقاب الرسمية للنادي؛ تستثني البطولات الإقليمية."
+    },
+    {
+      "id": "sevilla",
+      "total": 15,
+      "items": [
+        {
+          "labelAr": "الدوري الأوروبي (يويفا)",
+          "count": 7,
+          "urls": [
+            "https://sevillafc.es/el-club/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس إسبانيا",
+          "count": 5,
+          "urls": [
+            "https://sevillafc.es/el-club/palmares"
+          ]
+        },
+        {
+          "labelAr": "الدوري الإسباني",
+          "count": 1,
+          "urls": [
+            "https://sevillafc.es/el-club/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الإسباني",
+          "count": 1,
+          "urls": [
+            "https://sevillafc.es/el-club/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الأوروبي",
+          "count": 1,
+          "urls": [
+            "https://sevillafc.es/el-club/palmares"
+          ]
+        }
+      ],
+      "noteAr": "الأعداد من صفحة الألقاب الرسمية؛ تستثني كأس أندلسيا الإقليمية."
     }
   ]
 }

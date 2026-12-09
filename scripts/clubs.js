@@ -34,6 +34,7 @@ const CLUBS = [
   ['napoli','نابولي','Napoli','italy','إيطاليا'],
   ['psv','بي إس في أيندهوفن','PSV Eindhoven','netherlands','هولندا'],
   ['benfica','بنفيكا','Benfica','portugal','البرتغال'],
+  ['sevilla','إشبيلية','Sevilla','spain','إسبانيا'],
   ['borussia-dortmund','بوروسيا دورتموند','Borussia Dortmund','germany','ألمانيا']
 ].map(([id,nameAr,nameEn,leagueId,leagueAr])=>({id,nameAr,nameEn,leagueId,leagueAr}));
 

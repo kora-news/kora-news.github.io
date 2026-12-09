@@ -1,0 +1,323 @@
+{
+  "id": "sevilla",
+  "nameAr": "إشبيلية",
+  "nameEn": "Sevilla",
+  "leagueAr": "إسبانيا",
+  "checkedAt": "2026-12-09T11:30:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "المراكز من مصدر صحفي (Marca) لا من النادي.",
+    "لاعبون ظهروا في مصدر صحفي فقط (فابيو كاردوسو وغيره) لم يدرجوا.",
+    "قائمة الهدافين التاريخيين لم تُوثق بعد.",
+    "الأكثر تتويجا مع النادي غير موثق.",
+    "آخر نتيجة مكتملة لم تُوثق بعد من مصدرين."
+  ],
+  "history": {
+    "textAr": "يعرض موقع إشبيلية الرسمي في سجل ألقابه 7 ألقاب في الدوري الأوروبي (آخرها 2022/23)، و5 في كأس إسبانيا، ولقب الدوري الإسباني 1945/46، والسوبر الإسباني 2006/07، والسوبر الأوروبي 2005/06. يلعب على ملعب رامون سانشيز بيثخوان.",
+    "sourceIds": [
+      "honors"
+    ]
+  },
+  "honors": {
+    "scopeAr": "بطولات الفريق الأول للرجال الوطنية والقارية كما يعرضها موقع النادي الرسمي؛ البطولات الإقليمية لا تدرج ولا تحسب.",
+    "asOf": "2026-12-09",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الأوروبي (يويفا)",
+        "count": 7,
+        "seasons": [
+          "2005/2006",
+          "2006/2007",
+          "2013/2014",
+          "2014/2015",
+          "2015/2016",
+          "2019/2020",
+          "2022/2023"
+        ],
+        "noteAr": "يشمل كأس الاتحاد الأوروبي بمسماه السابق كما يعرضه النادي.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس إسبانيا",
+        "count": 5,
+        "seasons": [
+          "1934/1935",
+          "1938/1939",
+          "1947/1948",
+          "2006/2007",
+          "2009/2010"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الإسباني",
+        "count": 1,
+        "seasons": [
+          "1945/1946"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الإسباني",
+        "count": 1,
+        "seasons": [
+          "2006/2007"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الأوروبي",
+        "count": 1,
+        "seasons": [
+          "2005/2006"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": ""
+  },
+  "topScorers": {
+    "scopeAr": "الهدافون التاريخيون",
+    "asOf": "2026-12-09",
+    "complete": false,
+    "items": [],
+    "noteAr": "لم نوثق قائمة الهدافين التاريخيين بعد من مصدر موثوق، فلا نعرض أرقاما غير مؤكدة."
+  },
+  "latestResult": {
+    "status": "unresolved",
+    "noteAr": "لم تُوثق آخر نتيجة بعد من مصدرين، فلا نعرض رقما غير مؤكد."
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الأوروبي (يويفا)",
+    "season": "2022/23",
+    "wonOn": null,
+    "noteAr": "أحدث لقب في سجل الألقاب الرسمي للنادي. تاريخ حسمه غير مثبت هنا.",
+    "sourceIds": [
+      "honors"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-09",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "current-squad",
+      "title": "القائمة الرسمية للأرقام 2026/27 (Sevilla FC)",
+      "url": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "publisher": "Sevilla FC",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "noteAr": "أرقام القمصان والأسماء من موقع النادي (4 سبتمبر 2026)."
+    },
+    {
+      "id": "positions",
+      "title": "قائمة الفريق ومراكز اللاعبين 2026/27 (Marca)",
+      "url": "https://www.marca.com/resultados/futbol/sevilla/plantilla/C179.html",
+      "publisher": "Marca",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "noteAr": "المراكز والأرقام لبقية اللاعبين؛ مصدر صحفي وليس رسميا."
+    },
+    {
+      "id": "squad-list",
+      "title": "قائمة 24 لاعبا للمرحلة الثالثة (Sevilla FC)",
+      "url": "https://sevillafc.es/actualidad/noticias/squad-list-sevilla-fc-atletico-madrid-laliga-2026-2027",
+      "publisher": "Sevilla FC",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "noteAr": "أسماء اللاعبين الذين استدعاهم الجهاز الفني في أغسطس 2026."
+    },
+    {
+      "id": "honors",
+      "title": "Sevilla FC: الألقاب",
+      "url": "https://sevillafc.es/el-club/palmares",
+      "publisher": "Sevilla FC",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "noteAr": "الألقاب الوطنية والقارية بمواسمها؛ كأس أندلسيا (18) إقليمية ولا تحسب."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-09T11:30:00+02:00",
+    "scopeAr": "الفريق الأول للرجال: 29 لاعبا ثبتت أسماؤهم بأرقام النادي الرسمية أو قائمة الاستدعاء الرسمية، والمراكز من Marca. لاعبو الأكاديمية الذين لم يظهروا في قائمة رسمية لم يدرجوا.",
+    "sourceIds": [
+      "current-squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Odysseas Vlachodimos",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Fran González",
+        "number": 13,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Rafael Romero",
+        "number": 33,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Juan Iglesias",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Julio Díaz",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Kike Salas",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Andrés Castrín",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Arouna Sangante",
+        "number": 12,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Gabriel Suazo",
+        "number": 17,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "José Ángel Carmona",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Marcão",
+        "number": 23,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Iker Muñoz",
+        "number": 34,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Lucien Agoumé",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Giorgi Kochorashvili",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Manu Bueno",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Jon Guridi",
+        "number": 18,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Youssouf Fofana",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nico Guillén",
+        "number": 27,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Alfon González",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Robbie Ure",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Peque Fernández",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Rubén Vargas",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Isaac Romero",
+        "number": 16,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Lucas Stassin",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Félix Correia",
+        "number": 20,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Chidera Ejuke",
+        "number": 21,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Manuel Ángel Castillo",
+        "number": 26,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Miguel Sierra",
+        "number": 30,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ibrahima Sow",
+        "number": 37,
+        "positionAr": "مهاجم"
+      }
+    ]
+  }
+}
