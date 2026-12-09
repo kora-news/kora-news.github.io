@@ -1,0 +1,124 @@
+{
+  "id": "vanja-milinkovic-savic",
+  "nameAr": "فانيا ميلينكوفيتش-سافيتش",
+  "nameEn": "Vanja Milinković-Savić",
+  "squadName": "Vanja Milinković-Savić",
+  "clubId": "napoli",
+  "birthDate": "1997-02-20",
+  "nationalityAr": "صربي",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-09T18:11:52+02:00",
+  "sourceIds": [
+    "current",
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن الفريق الأول الحالي لنابولي وفق قائمة النادي الرسمية.",
+  "summaryAr": "حارس صربي بدأ في مانشستر يونايتد ثم تثبت في تورينو من 2017 حتى 2026 قبل انتقاله إلى نابولي.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: صفحة اللاعب الرسمية تعرض إجماليات دون تحديد المسابقات أو تاريخ تغطية، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2014 إلى 2015",
+      "clubAr": "مانشستر يونايتد",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2014 إلى 2015",
+      "clubAr": "فويفودينا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2016 إلى 2017",
+      "clubAr": "ليتشيا غدانسك",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2017 إلى 2026",
+      "clubAr": "تورينو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2019",
+      "clubAr": "سبال",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2019",
+      "clubAr": "أسكولي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2020",
+      "clubAr": "ستاندارد لييج",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 إلى 2026",
+      "clubAr": "نابولي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "نابولي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "current",
+      "title": "نابولي: صفحة اللاعب الرسمية",
+      "url": "https://sscnapoli.it/stagione/rosa/vanja-milinkovic-savic"
+    },
+    {
+      "id": "squad",
+      "title": "نابولي: قائمة الفريق الأول 2026/27",
+      "url": "https://sscnapoli.it/stagione/rosa"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: Vanja Milinković-Savić",
+      "url": "https://en.wikipedia.org/wiki/Vanja_Milinkovi%C4%87-Savi%C4%87"
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:11:52+02:00"
+  }
+}

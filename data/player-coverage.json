@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
   "targetCount": 915,
-  "profileCount": 803,
+  "profileCount": 830,
   "players": [
     {
       "clubId": "ac-milan",
@@ -7523,9 +7523,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alex-meret",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7534,9 +7534,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "claudio-pugliese",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7545,9 +7545,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nikita-contini",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7556,9 +7556,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "vanja-milinkovic-savic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7567,9 +7567,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alessandro-buongiorno",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7578,9 +7578,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "benoit-ntambue-badiashile",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7589,9 +7589,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "amir-rrahmani",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7600,9 +7600,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "rafa-marin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7611,9 +7611,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mathias-olivera",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7622,9 +7622,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "giovanni-di-lorenzo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7633,9 +7633,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sam-beukema",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7644,9 +7644,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "luca-marianucci",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7655,9 +7655,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "leonardo-spinazzola",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7666,9 +7666,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "costantino-favasuli",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7677,9 +7677,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "billy-gilmour",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7688,9 +7688,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "scott-mctominay",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7699,9 +7699,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kevin-de-bruyne",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7710,9 +7710,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "stanislav-lobotka",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7721,9 +7721,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "andre-frank-zambo-anguissa",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7732,9 +7732,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "david-neres",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7743,9 +7743,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "rasmus-hjlund",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7754,9 +7754,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lorenzo-lucca",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7765,9 +7765,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "matteo-politano",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7776,9 +7776,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "giovane",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7787,9 +7787,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "antonio-vergara",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7798,9 +7798,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alisson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",
@@ -7809,9 +7809,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://sscnapoli.it/stagione/rosa",
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "noa-lang",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "newcastle-united",

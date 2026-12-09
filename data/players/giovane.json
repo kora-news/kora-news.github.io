@@ -1,0 +1,88 @@
+{
+  "id": "giovane",
+  "nameAr": "جيوفاني",
+  "nameEn": "Giovane",
+  "squadName": "Giovane",
+  "clubId": "napoli",
+  "birthDate": "2003-11-24",
+  "nationalityAr": "برازيلي",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-09T18:11:52+02:00",
+  "sourceIds": [
+    "current",
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن الفريق الأول الحالي لنابولي وفق قائمة النادي الرسمية.",
+  "summaryAr": "مهاجم برازيلي بدأ في كابيفاريانو وكورينثيانز، ولعب لهيلاس فيرونا في 2025/26 قبل انضمامه إلى نابولي في 2026.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: صفحة اللاعب الرسمية تعرض إجماليات دون تحديد المسابقات أو تاريخ تغطية، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "كابيفاريانو",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "كورينثيانز",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2025",
+      "clubAr": "كورينثيانز",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 إلى 2026",
+      "clubAr": "هيلاس فيرونا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "نابولي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "current",
+      "title": "نابولي: صفحة اللاعب الرسمية",
+      "url": "https://sscnapoli.it/stagione/rosa/giovane"
+    },
+    {
+      "id": "squad",
+      "title": "نابولي: قائمة الفريق الأول 2026/27",
+      "url": "https://sscnapoli.it/stagione/rosa"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: Giovane (footballer, born 2003)",
+      "url": "https://en.wikipedia.org/wiki/Giovane_%28footballer%2C_born_2003%29"
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:11:52+02:00"
+  }
+}

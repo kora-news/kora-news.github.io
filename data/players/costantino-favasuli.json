@@ -1,0 +1,88 @@
+{
+  "id": "costantino-favasuli",
+  "nameAr": "كوستانتينو فافاسولي",
+  "nameEn": "Costantino Favasuli",
+  "squadName": "Costantino Favasuli",
+  "clubId": "napoli",
+  "birthDate": "2004-04-26",
+  "nationalityAr": "إيطالي",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-09T18:11:52+02:00",
+  "sourceIds": [
+    "current",
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن الفريق الأول الحالي لنابولي وفق قائمة النادي الرسمية.",
+  "summaryAr": "لاعب وسط إيطالي لعب لفيورنتينا مع إعارات لتيرنانا وباري ثم لكاتانزارو، وانضم إلى نابولي في 2026 معارًا.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: صفحة اللاعب الرسمية تعرض إجماليات دون تحديد المسابقات أو تاريخ تغطية، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2023 إلى 2025",
+      "clubAr": "فيورنتينا",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "تيرنانا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2025",
+      "clubAr": "باري",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "كاتانزارو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "نابولي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "current",
+      "title": "نابولي: صفحة اللاعب الرسمية",
+      "url": "https://sscnapoli.it/stagione/rosa/costantino-favasuli"
+    },
+    {
+      "id": "squad",
+      "title": "نابولي: قائمة الفريق الأول 2026/27",
+      "url": "https://sscnapoli.it/stagione/rosa"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: Costantino Favasuli",
+      "url": "https://en.wikipedia.org/wiki/Costantino_Favasuli"
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:11:52+02:00"
+  }
+}

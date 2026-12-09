@@ -1,0 +1,88 @@
+{
+  "id": "andre-frank-zambo-anguissa",
+  "nameAr": "أندريه-فرانك زامبو أنغيسا",
+  "nameEn": "André-Frank Zambo Anguissa",
+  "squadName": "André-Frank Zambo Anguissa",
+  "clubId": "napoli",
+  "birthDate": "1995-11-16",
+  "nationalityAr": "كاميروني",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-09T18:11:52+02:00",
+  "sourceIds": [
+    "current",
+    "squad",
+    "wiki"
+  ],
+  "statusAr": "ضمن الفريق الأول الحالي لنابولي وفق قائمة النادي الرسمية.",
+  "summaryAr": "لاعب وسط كاميروني لعب لمارسيليا وفولهام، ووصل إلى نابولي معارًا في 2021/22 ثم انتقل نهائيًا في 2022.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: صفحة اللاعب الرسمية تعرض إجماليات دون تحديد المسابقات أو تاريخ تغطية، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2015 إلى 2018",
+      "clubAr": "مارسيليا",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2022",
+      "clubAr": "فولهام",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2020",
+      "clubAr": "فياريال",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "نابولي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 حتى الآن",
+      "clubAr": "نابولي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "current",
+      "title": "نابولي: صفحة اللاعب الرسمية",
+      "url": "https://sscnapoli.it/stagione/rosa/andre-frank-anguissa"
+    },
+    {
+      "id": "squad",
+      "title": "نابولي: قائمة الفريق الأول 2026/27",
+      "url": "https://sscnapoli.it/stagione/rosa"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا: Frank Anguissa",
+      "url": "https://en.wikipedia.org/wiki/Frank_Anguissa"
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-09T18:11:52+02:00"
+  }
+}
