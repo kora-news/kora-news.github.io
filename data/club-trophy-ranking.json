@@ -1951,6 +1951,62 @@
         }
       ],
       "noteAr": "الأعداد من صفحة ألقاب النادي الرسمية، واللي بتعد 61 بطولة."
+    },
+    {
+      "id": "roma",
+      "total": 18,
+      "items": [
+        {
+          "labelAr": "الدوري الإيطالي (سكوديتو)",
+          "count": 3,
+          "urls": [
+            "https://www.asroma.com/en/club/history/honours"
+          ]
+        },
+        {
+          "labelAr": "كأس إيطاليا",
+          "count": 9,
+          "urls": [
+            "https://www.asroma.com/en/club/history/honours"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الإيطالي",
+          "count": 2,
+          "urls": [
+            "https://www.asroma.com/en/club/history/honours"
+          ]
+        },
+        {
+          "labelAr": "دوري المؤتمر الأوروبي (كونفرنس ليج)",
+          "count": 1,
+          "urls": [
+            "https://www.asroma.com/en/club/history/honours"
+          ]
+        },
+        {
+          "labelAr": "كأس المعارض الدولية (فيرز كاب)",
+          "count": 1,
+          "urls": [
+            "https://www.asroma.com/en/club/history/honours"
+          ]
+        },
+        {
+          "labelAr": "كأس كوني",
+          "count": 1,
+          "urls": [
+            "https://www.asroma.com/en/club/history/honours"
+          ]
+        },
+        {
+          "labelAr": "كأس إنجلترا وإيطاليا (أنجلو إيطاليان)",
+          "count": 1,
+          "urls": [
+            "https://www.asroma.com/en/club/history/honours"
+          ]
+        }
+      ],
+      "noteAr": "الأعداد من جدول ألقاب النادي الرسمي؛ مش داخل فيها دوري الدرجة التانية 1951/52."
     }
   ]
 }

@@ -1,0 +1,449 @@
+{
+  "id": "roma",
+  "nameAr": "روما",
+  "nameEn": "AS Roma",
+  "leagueAr": "إيطاليا",
+  "checkedAt": "2026-12-10T10:40:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "قائمة الهدافين التاريخيين من ويكيبيديا بتاريخ 28 يوليو 2021، ولم تُحدَّث بعدها؛ مفيش لاعب في الفريق الحالي قريب من رقم المركز العاشر (79 هدف) حسب جدول المشاركات المؤرخ يناير 2026.",
+    "الأكثر تتويجا بين لاعبي النادي غير موثق بمصدر يحسمه.",
+    "النادي بيثقف قائمة ألقابه على 18 لقب ومش بيدخل فيها دوري الدرجة التانية 1951/52 اللي بيوثقه في قسم منفصل، فمش محسوب هنا."
+  ],
+  "history": {
+    "textAr": "روما اتأسس سنة 1927 من دمج أندية، ولعب في دوري الدرجة الأولى الإيطالي طول تاريخه ما عدا موسم 1951/1952، وبيلعب على ملعب الأولمبيكو في روما من 1953 واللي بيشاركه مع لاتسيو (ويكيبيديا). كسب الدوري الإيطالي 3 مرات (1941/42 و1982/83 و2000/01)، وكأس إيطاليا 9 مرات، وكأس السوبر الإيطالي مرتين، وكأس المعارض الدولية سنة 1961، وأول نسخة من دوري المؤتمر الأوروبي سنة 2022. وصل لنهائي كأس أوروبا 1983/84 ونهائي كأس الاتحاد الأوروبي 1990/91 ونهائي الدوري الأوروبي 2022/23 وخسرهم (ويكيبيديا). في موسم 2025/26 خلص الدوري في المركز التالت (ويكيبيديا).",
+    "sourceIds": [
+      "honors",
+      "wiki"
+    ]
+  },
+  "honors": {
+    "scopeAr": "ألقاب الفريق الأول للرجال كما يعرضها جدول الألقاب الرسمي للنادي، بما فيها البطولات المتوقفة اللي بيعدها.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الإيطالي (سكوديتو)",
+        "count": 3,
+        "seasons": [
+          "1941/1942",
+          "1982/1983",
+          "2000/2001"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس إيطاليا",
+        "count": 9,
+        "seasons": [
+          "1963/1964",
+          "1968/1969",
+          "1979/1980",
+          "1980/1981",
+          "1983/1984",
+          "1985/1986",
+          "1990/1991",
+          "2006/2007",
+          "2007/2008"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الإيطالي",
+        "count": 2,
+        "seasons": [
+          "2001",
+          "2007"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "دوري المؤتمر الأوروبي (كونفرنس ليج)",
+        "count": 1,
+        "seasons": [
+          "2021/2022"
+        ],
+        "noteAr": "أول نسخة من البطولة.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس المعارض الدولية (فيرز كاب)",
+        "count": 1,
+        "seasons": [
+          "1960/1961"
+        ],
+        "noteAr": "بطولة أوروبية متوقفة، ويعتبرها يويفا سلف كأس الاتحاد الأوروبي.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس كوني",
+        "count": 1,
+        "seasons": [
+          "1928"
+        ],
+        "noteAr": "بطولة إيطالية متوقفة، والنادي بيعدها في قائمته.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس إنجلترا وإيطاليا (أنجلو إيطاليان)",
+        "count": 1,
+        "seasons": [
+          "1971/1972"
+        ],
+        "noteAr": "بطولة متوقفة بين أندية إنجليزية وإيطالية.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "مجموع الصفوف 18 لقب، وده اللي بيعرضه النادي في جدول ألقابه."
+  },
+  "topScorers": {
+    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في كل المسابقات بحسب المرجع.",
+    "asOf": "2021-07-28",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "فرانشيسكو توتي",
+        "nameEn": "Francesco Totti",
+        "goals": 307,
+        "sourceIds": [
+          "records"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "روبرتو بروتزو",
+        "nameEn": "Roberto Pruzzo",
+        "goals": 138,
+        "sourceIds": [
+          "records"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "إدين دجيكو",
+        "nameEn": "Edin Džeko",
+        "goals": 119,
+        "sourceIds": [
+          "records"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "أميديو أماندي",
+        "nameEn": "Amedeo Amadei",
+        "goals": 111,
+        "sourceIds": [
+          "records"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "رودولفو فولك",
+        "nameEn": "Rodolfo Volk",
+        "goals": 106,
+        "sourceIds": [
+          "records"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "بيدرو مانفريديني",
+        "nameEn": "Pedro Manfredini",
+        "goals": 104,
+        "sourceIds": [
+          "records"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "فينشينزو مونتيلا",
+        "nameEn": "Vincenzo Montella",
+        "goals": 102,
+        "sourceIds": [
+          "records"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "أبيل بالبو",
+        "nameEn": "Abel Balbo",
+        "goals": 87,
+        "sourceIds": [
+          "records"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "ماركو ديلفيكيو",
+        "nameEn": "Marco Delvecchio",
+        "goals": 81,
+        "sourceIds": [
+          "records"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "دينو دا كوستا",
+        "nameEn": "Dino Da Costa",
+        "goals": 79,
+        "sourceIds": [
+          "records"
+        ]
+      }
+    ],
+    "noteAr": "الأرقام حتى 28 يوليو 2021؛ لم تُحدث بعدها."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-12-08",
+    "competitionAr": "دوري أبطال أوروبا",
+    "homeTeamAr": "روما",
+    "awayTeamAr": "سبورتينج لشبونة",
+    "homeScore": 0,
+    "awayScore": 0,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "ماتش من غير أهداف في الأولمبيكو في الجولة السادسة. هدف دونیيل مالين اتلغى بداعي التسلل قبل نهاية الشوط الأول، وهدف سبورتينج عن طريق لويس سواريز اتلغى للتسلل، وطلب جزاء لسبورتينج اترفض بعد مراجعة الفيديو. نتيجة مسجلة وقت الفحص وليست تحديثا حيا.",
+    "sourceIds": [
+      "match",
+      "fi"
+    ],
+    "checkedAt": "2026-12-10T10:40:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "دوري المؤتمر الأوروبي (كونفرنس ليج)",
+    "season": "2021/2022",
+    "wonOn": "2022-05-25",
+    "noteAr": "كسب النهائي 1-0 على فينورد في تيرانا بهدف زانيولو في الدقيقة 32، ودي كانت أول نسخة من البطولة.",
+    "sourceIds": [
+      "honors"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-10",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "squad",
+      "title": "AS Roma: players and staff (men's team)",
+      "url": "https://www.asroma.com/en/men/players-and-staff",
+      "publisher": "AS Roma",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T10:40:00+02:00",
+      "noteAr": "صفحة الفريق الرسمية؛ الأرقام والمراكز والأسماء كما تعرضها."
+    },
+    {
+      "id": "honors",
+      "title": "AS Roma: Men's Honours",
+      "url": "https://www.asroma.com/en/club/history/honours",
+      "publisher": "AS Roma",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T10:40:00+02:00",
+      "noteAr": "جدول الألقاب الرسمي مع تفاصيل النهائيات وتواريخها."
+    },
+    {
+      "id": "wiki",
+      "title": "AS Roma — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/A.S._Roma",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": "2026-12-01",
+      "checkedAt": "2026-12-10T10:40:00+02:00",
+      "noteAr": "التأسيس والملعب وموسم 2025/26 ومواسم بعض الألقاب."
+    },
+    {
+      "id": "records",
+      "title": "List of AS Roma records and statistics",
+      "url": "https://en.wikipedia.org/wiki/List_of_AS_Roma_records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": "2026-05-05",
+      "checkedAt": "2026-12-10T10:40:00+02:00",
+      "noteAr": "جدول الهدافين التاريخيين مؤرخ 28 يوليو 2021."
+    },
+    {
+      "id": "match",
+      "title": "Roma 0 0 Sporting CP",
+      "url": "https://www.asroma.com/en/news/76348/roma-0-0-sporting-cp",
+      "publisher": "AS Roma",
+      "kind": "official",
+      "publishedOn": "2026-12-08",
+      "checkedAt": "2026-12-10T10:40:00+02:00",
+      "noteAr": "صفحة النادي عن ماتش الجولة السادسة في 8 ديسمبر 2026."
+    },
+    {
+      "id": "fi",
+      "title": "UCL | Roma 0-0 Sporting CP: Frustrating stalemate slows progress",
+      "url": "https://football-italia.net/ucl-roma-0-0-sporting-cp-frustrating-stalemate/",
+      "publisher": "Football Italia",
+      "kind": "media",
+      "publishedOn": "2026-12-08",
+      "checkedAt": "2026-12-10T10:40:00+02:00",
+      "noteAr": "تفاصيل الماتش: الأهداف الملغاة وطلب الجزاء."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-10T10:40:00+02:00",
+    "scopeAr": "قائمة الفريق الأول للرجال كما تعرضها صفحة النادي الرسمية؛ الأرقام والمراكز زي ما هي عليها.",
+    "sourceIds": [
+      "squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Santiago Castro",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Donyell Malen",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Matias Soulé",
+        "number": 18,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Paulo Dybala",
+        "number": 21,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Antonio Arena",
+        "number": 68,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Bryan Cristante",
+        "number": 4,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Lorenzo Pellegrini",
+        "number": 7,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Marten de Roon",
+        "number": 15,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Manu Kone",
+        "number": 17,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Niccolò Pisilli",
+        "number": 61,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Rodrigo Mora",
+        "number": 86,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Devyne Rensch",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Konstantinos Koulierakis",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Evan Ndicka",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nahuel Molina",
+        "number": 20,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Mario Hermoso",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Gianluca Mancini",
+        "number": 23,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Leonardo Balerdi",
+        "number": 26,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Wesley",
+        "number": 43,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Emanuele Lulli",
+        "number": 77,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Daniele Ghilardi",
+        "number": 87,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Devis Vasquez",
+        "number": 32,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Giorgio De Marzi",
+        "number": 70,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Pierluigi Gollini",
+        "number": 95,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Mile Svilar",
+        "number": 99,
+        "positionAr": "حارس مرمى"
+      }
+    ]
+  }
+}
