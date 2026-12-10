@@ -1,0 +1,82 @@
+{
+  "id": "dilane-bakwa",
+  "nameAr": "ديلان باكوا",
+  "nameEn": "Dilane Bakwa",
+  "squadName": "Dilane Bakwa",
+  "clubId": "lille",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـليل وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "ليل: قائمة الفريق الأول 2026/27",
+      "url": "https://losc.fr/effectif/lille/76"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Dilane Bakwa",
+      "url": "https://en.wikipedia.org/wiki/Dilane_Bakwa"
+    }
+  ],
+  "nationalityAr": "فرنسي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "فرنسي، مهاجم. وصل إلى ليل معارًا في 2026، وكانت محطته السابقة نوتنغهام فورست.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2019 إلى 2023",
+      "clubAr": "بوردو ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2020 إلى 2023",
+      "clubAr": "بوردو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2025",
+      "clubAr": "ستراسبورغ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "نوتنغهام فورست",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "ليل",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2002-08-26"
+}

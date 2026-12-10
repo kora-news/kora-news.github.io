@@ -1,0 +1,91 @@
+{
+  "id": "salis-abdul-samed",
+  "nameAr": "ساليس عبد الصمد",
+  "nameEn": "Salis Abdul Samed",
+  "squadName": "Salis Abdul Samed",
+  "clubId": "nice",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـنيس وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "نيس: قائمة الفريق الأول 2026/27",
+      "url": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Salis Abdul Samed",
+      "url": "https://en.wikipedia.org/wiki/Salis_Abdul_Samed"
+    }
+  ],
+  "nationalityAr": "غاني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "غاني، لاعب وسط. انضم إلى نيس في 2025 قادمًا من سندرلاند.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2019 إلى 2021",
+      "clubAr": "أكاديمية جي إم جي",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2021",
+      "clubAr": "كليرمون",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "كليرمون",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2025",
+      "clubAr": "لانس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2025",
+      "clubAr": "سندرلاند",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "نيس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2000-03-26"
+}

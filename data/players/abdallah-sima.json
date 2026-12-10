@@ -1,0 +1,100 @@
+{
+  "id": "abdallah-sima",
+  "nameAr": "عبد الله سيما",
+  "nameEn": "Abdallah Sima",
+  "squadName": "Abdallah Sima",
+  "clubId": "lens",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلانس وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "لانس: قائمة الفريق الأول 2026/27",
+      "url": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Abdallah Sima",
+      "url": "https://en.wikipedia.org/wiki/Abdallah_Sima"
+    }
+  ],
+  "nationalityAr": "سنغالي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "سنغالي، مهاجم. انضم إلى لانس في 2025 قادمًا من بريست.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2020 إلى 2021",
+      "clubAr": "سلافيا براغ",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2025",
+      "clubAr": "برايتون",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "ستوك سيتي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "أنجيه",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "رينجرز",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2025",
+      "clubAr": "بريست",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "لانس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2001-06-17"
+}

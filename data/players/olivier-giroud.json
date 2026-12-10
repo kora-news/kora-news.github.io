@@ -1,0 +1,127 @@
+{
+  "id": "olivier-giroud",
+  "nameAr": "أوليفييه جيرو",
+  "nameEn": "Olivier Giroud",
+  "squadName": "Olivier Giroud",
+  "clubId": "lille",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـليل وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "ليل: قائمة الفريق الأول 2026/27",
+      "url": "https://losc.fr/effectif/lille/76"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Olivier Giroud",
+      "url": "https://en.wikipedia.org/wiki/Olivier_Giroud"
+    }
+  ],
+  "nationalityAr": "فرنسي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "فرنسي، مهاجم. انضم إلى ليل في 2025 قادمًا من لوس أنجلوس.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2005 إلى 2008",
+      "clubAr": "غرينوبل",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2007 إلى 2008",
+      "clubAr": "إستر",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2008 إلى 2010",
+      "clubAr": "تور",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2010 إلى 2012",
+      "clubAr": "مونبلييه",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2010",
+      "clubAr": "تور",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2012 إلى 2018",
+      "clubAr": "آرسنال",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2021",
+      "clubAr": "تشيلسي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2024",
+      "clubAr": "ميلان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2025",
+      "clubAr": "لوس أنجلوس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "ليل",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "1986-09-30"
+}

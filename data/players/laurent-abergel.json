@@ -1,0 +1,109 @@
+{
+  "id": "laurent-abergel",
+  "nameAr": "لوران أبيرجيل",
+  "nameEn": "Laurent Abergel",
+  "squadName": "Laurent Abergel",
+  "clubId": "nice",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـنيس وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "نيس: قائمة الفريق الأول 2026/27",
+      "url": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Laurent Abergel",
+      "url": "https://en.wikipedia.org/wiki/Laurent_Abergel"
+    }
+  ],
+  "nationalityAr": "فرنسي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "فرنسي، لاعب وسط. انضم إلى نيس في 2026 قادمًا من لوريان.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2012 إلى 2015",
+      "clubAr": "مارسيليا",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2014 إلى 2015",
+      "clubAr": "مارسيليا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2014",
+      "clubAr": "أجاكسيو ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2014 إلى 2015",
+      "clubAr": "أجاكسيو",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 إلى 2017",
+      "clubAr": "أجاكسيو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2017 إلى 2019",
+      "clubAr": "نانسي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2026",
+      "clubAr": "لوريان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "نيس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "1993-02-01"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "basar-onal",
+  "nameAr": "باشار أونال",
+  "nameEn": "Başar Önal",
+  "squadName": "Başar Önal",
+  "clubId": "lille",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـليل وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "ليل: قائمة الفريق الأول 2026/27",
+      "url": "https://losc.fr/effectif/lille/76"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Başar Önal",
+      "url": "https://en.wikipedia.org/wiki/Ba%C5%9Far_%C3%96nal"
+    }
+  ],
+  "nationalityAr": "تركي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "تركي، مهاجم. انضم إلى ليل في 2026 قادمًا من نيميغن.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2022 إلى 2024",
+      "clubAr": "دي غرافشاب",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2026",
+      "clubAr": "نيميغن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "ليل",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2004-07-06"
+}

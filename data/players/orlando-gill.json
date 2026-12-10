@@ -1,0 +1,73 @@
+{
+  "id": "orlando-gill",
+  "nameAr": "أورلاندو غيل",
+  "nameEn": "Orlando Gill",
+  "squadName": "Orlando Gill",
+  "clubId": "lille",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـليل وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "ليل: قائمة الفريق الأول 2026/27",
+      "url": "https://losc.fr/effectif/lille/76"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Orlando Gill",
+      "url": "https://en.wikipedia.org/wiki/Orlando_Gill"
+    }
+  ],
+  "nationalityAr": "باراغوايي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "باراغوايي، حارس مرمى. انضم إلى ليل في 2026 قادمًا من سان لورينزو.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2019 إلى 2023",
+      "clubAr": "سان لورينزو",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2024",
+      "clubAr": "سان لورينزو ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2026",
+      "clubAr": "سان لورينزو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "ليل",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2000-06-11"
+}

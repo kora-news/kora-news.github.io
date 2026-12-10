@@ -1,0 +1,100 @@
+{
+  "id": "michal-skoras",
+  "nameAr": "ميخاو سكوراش",
+  "nameEn": "Michał Skóraś",
+  "squadName": "Michał Skóraś",
+  "clubId": "lens",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلانس وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "لانس: قائمة الفريق الأول 2026/27",
+      "url": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Michał Skóraś",
+      "url": "https://en.wikipedia.org/wiki/Micha%C5%82_Sk%C3%B3ra%C5%9B"
+    }
+  ],
+  "nationalityAr": "بولندي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "بولندي، مدافع. انضم إلى لانس في 2026 قادمًا من غينت.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2017 إلى 2022",
+      "clubAr": "ليخ بوزنان ٢",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2023",
+      "clubAr": "ليخ بوزنان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2019",
+      "clubAr": "بروك-بيت ترماليكا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2019",
+      "clubAr": "راكوف تشيستوخوفا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2025",
+      "clubAr": "كلوب بروج",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 إلى 2026",
+      "clubAr": "غينت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "لانس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2000-02-15"
+}

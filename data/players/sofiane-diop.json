@@ -1,0 +1,82 @@
+{
+  "id": "sofiane-diop",
+  "nameAr": "سفيان ديوپ",
+  "nameEn": "Sofiane Diop",
+  "squadName": "Sofiane Diop",
+  "clubId": "nice",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـنيس وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "نيس: قائمة الفريق الأول 2026/27",
+      "url": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Sofiane Diop",
+      "url": "https://en.wikipedia.org/wiki/Sofiane_Diop"
+    }
+  ],
+  "nationalityAr": "مغربي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "مغربي، مهاجم. انضم إلى نيس في 2022 قادمًا من سوشو.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "في 2018",
+      "clubAr": "رين ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2019",
+      "clubAr": "موناكو",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2022",
+      "clubAr": "موناكو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2020",
+      "clubAr": "سوشو",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 حتى الآن",
+      "clubAr": "نيس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2000-06-09"
+}

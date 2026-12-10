@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
   "targetCount": 1133,
-  "profileCount": 1017,
+  "profileCount": 1130,
   "players": [
     {
       "clubId": "ac-milan",
@@ -6885,9 +6885,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "regis-gurtner",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6896,9 +6896,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mathieu-gorgelin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6907,9 +6907,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "robin-risser",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6918,9 +6918,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ilan-jourdren",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6929,9 +6929,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ruben-aguilar",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6940,9 +6940,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "maik-nawrocki",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6951,9 +6951,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nidal-celik",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6962,9 +6962,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "samson-baidoo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6973,9 +6973,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "matthieu-udol",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6984,9 +6984,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jean-clair-todibo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -6995,9 +6995,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "saud-abdulhamid",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7006,9 +7006,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jonathan-gradit",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7017,9 +7017,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ismaelo-ganiou",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7028,9 +7028,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "souleymane-sagnan",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7039,9 +7039,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kyllian-antonio",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7050,9 +7050,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "michal-skoras",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7061,9 +7061,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "andrija-bulatovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7072,9 +7072,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "yassine-titraoui",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7083,9 +7083,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "amadou-haidara",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7094,9 +7094,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "michael-cuisance",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7105,9 +7105,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "florian-sotoca",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7116,9 +7116,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "thorgan-hazard",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7127,9 +7127,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "florian-thauvin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7138,9 +7138,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "odsonne-edouard",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7149,9 +7149,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "abdallah-sima",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7160,9 +7160,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "junior-kadile",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7171,9 +7171,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "franjo-ivanovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7182,9 +7182,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "moussa-diarra",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lens",
@@ -7193,9 +7193,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
       "rosterCheckedAt": "2026-12-10T16:05:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mezian-mesloub",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7204,9 +7204,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "berke-ozer",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7215,9 +7215,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "orlando-gill",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7226,9 +7226,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tiago-santos",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7237,9 +7237,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "loun-srdanovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7248,9 +7248,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "romain-perraud",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7259,9 +7259,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "calvin-verdonk",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7270,9 +7270,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alexsandro",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7281,9 +7281,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nathan-ngoy",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7292,9 +7292,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tanguy-nianzou",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7303,9 +7303,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "isaac-cossier",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7314,9 +7314,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "maxima-goffi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7325,9 +7325,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "benjamin-andre",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7336,9 +7336,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ngal-ayel-mukau",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7347,9 +7347,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nabil-bentaleb",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7358,9 +7358,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "maurits-kjaergaard",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7369,9 +7369,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "olivier-giroud",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7380,9 +7380,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "hamza-igamane",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7391,9 +7391,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "basar-onal",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7413,9 +7413,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "osame-sahraoui",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7424,9 +7424,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ayase-ueda",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7435,9 +7435,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "gaetan-perrin",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7446,9 +7446,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dilane-bakwa",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7457,9 +7457,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "soriba-diaoune",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7468,9 +7468,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "hakon-haraldsson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "lille",
@@ -7479,9 +7479,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://losc.fr/effectif/lille/76",
       "rosterCheckedAt": "2026-12-10T13:00:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ethan-mbappe",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "liverpool",
@@ -9382,9 +9382,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "yehvann-diouf",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9393,9 +9393,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "martin-ponsot",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9404,9 +9404,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "teddy-boulhendi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9415,9 +9415,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ali-abdi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9426,9 +9426,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mohamed-abdelmonem",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9437,9 +9437,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "niels-nkounkou",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9448,9 +9448,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "antoine-mendy",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9459,9 +9459,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alidu-seidu",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9470,9 +9470,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "youssouf-ndayishimiye",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9481,9 +9481,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "moise-bombito",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9492,9 +9492,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "hamza-koutoune",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9503,9 +9503,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jonathan-clauss",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9514,9 +9514,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "hicham-boudaoui",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9525,9 +9525,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "gauthier-hein",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9536,9 +9536,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "morgan-sanson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9547,9 +9547,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "laurent-abergel",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9558,9 +9558,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "issiaga-camara",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9569,9 +9569,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "axel-witsel",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9580,9 +9580,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nassim-laarej",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9591,9 +9591,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "junior-mandza",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9602,9 +9602,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "djibril-coulibaly",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9613,9 +9613,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "everton",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9624,9 +9624,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "salis-abdul-samed",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9635,9 +9635,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mohammed-amoura",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9646,9 +9646,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "sofiane-diop",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9657,9 +9657,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "elye-wahi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9668,9 +9668,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "isak-jansson",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9679,9 +9679,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nathan-ngoumou",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nice",
@@ -9690,9 +9690,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
       "rosterCheckedAt": "2026-12-10T17:18:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "zoumana-diallo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -11428,9 +11428,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "fabian-bredlow",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11439,9 +11439,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "marius-funk",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11450,9 +11450,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dennis-seimen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11461,9 +11461,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "stefan-drljaca",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11472,9 +11472,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ameen-al-dakhil",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11483,9 +11483,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ramon-hendriks",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11494,9 +11494,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "josha-vagnoman",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11505,9 +11505,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "maximilian-mittelstadt",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11516,9 +11516,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "luca-jaquez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11527,9 +11527,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "leonidas-stergiou",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11538,9 +11538,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lorenz-assignon",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11549,9 +11549,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dan-axel-zagadou",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11560,9 +11560,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jeff-chabot",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11571,9 +11571,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "finn-jeltsch",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11582,9 +11582,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "angelo-stiller",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11593,9 +11593,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "chris-fuhrich",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11604,9 +11604,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "bilal-el-khannouss",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11615,9 +11615,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "atakan-karazor",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11626,9 +11626,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "grischa-promel",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11637,9 +11637,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nikolas-nartey",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11648,9 +11648,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ertugrul-yigit",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11659,9 +11659,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jarzinho-malanga",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11670,9 +11670,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "yanik-spalt",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11681,9 +11681,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tiago-tomas",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11692,9 +11692,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ermedin-demirovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11703,9 +11703,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dzenan-pejcinovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11714,9 +11714,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jamie-leweling",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11725,9 +11725,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "deniz-undav",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11736,9 +11736,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "justin-diehl",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "stuttgart",
@@ -11747,9 +11747,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/",
       "rosterCheckedAt": "2026-12-10T14:30:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "leo-sauer",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",

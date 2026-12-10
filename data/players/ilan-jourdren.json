@@ -1,0 +1,38 @@
+{
+  "id": "ilan-jourdren",
+  "nameAr": "إيلان جوردن",
+  "nameEn": "Ilan Jourdren",
+  "squadName": "Ilan Jourdren",
+  "clubId": "lens",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلانس وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "لانس: قائمة الفريق الأول 2026/27",
+      "url": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs"
+    }
+  ],
+  "sourceIds": [
+    "squad"
+  ],
+  "summaryAr": "حارس مرمى. ضمن قائمة لانس الرسمية لموسم 2026/27، ولا يتوفر سجل مسيرة موثق، فلا نضيف محطات غير مؤكدة.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا لأن المصدر لا يحدد المسابقات ولا تاريخ التغطية.",
+  "career": [
+    {
+      "whenAr": "2026/27",
+      "clubAr": "لانس",
+      "typeAr": "قائمة الفريق الأول",
+      "textAr": "ضمن قائمة النادي الرسمية للموسم.",
+      "sourceIds": [
+        "squad"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  }
+}

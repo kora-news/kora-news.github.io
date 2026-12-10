@@ -1,0 +1,91 @@
+{
+  "id": "ramon-hendriks",
+  "nameAr": "رامون هندريكس",
+  "nameEn": "Ramon Hendriks",
+  "squadName": "Ramon Hendriks",
+  "clubId": "stuttgart",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـشتوتجارت وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "شتوتجارت: قائمة الفريق الأول 2026/27",
+      "url": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Ramon Hendriks",
+      "url": "https://en.wikipedia.org/wiki/Ramon_Hendriks"
+    }
+  ],
+  "nationalityAr": "هولندي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "هولندي، مدافع. انضم إلى شتوتجارت في 2024 قادمًا من فيتيسه.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2021 إلى 2024",
+      "clubAr": "فينورد",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2021",
+      "clubAr": "ناك بريدا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "أوترخت",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "يونغ أوترخت",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "فيتيسه",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "شتوتغارت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2001-07-18"
+}

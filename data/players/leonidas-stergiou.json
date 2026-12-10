@@ -1,0 +1,91 @@
+{
+  "id": "leonidas-stergiou",
+  "nameAr": "ليونيداس ستيرغيو",
+  "nameEn": "Leonidas Stergiou",
+  "squadName": "Leonidas Stergiou",
+  "clubId": "stuttgart",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـشتوتجارت وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "شتوتجارت: قائمة الفريق الأول 2026/27",
+      "url": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Leonidas Stergiou",
+      "url": "https://en.wikipedia.org/wiki/Leonidas_Stergiou"
+    }
+  ],
+  "nationalityAr": "سويسري",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "سويسري، مدافع. وصل إلى شتوتجارت معارًا في 2023 من سانت غالن ثم انتقل نهائيًا.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2018 إلى 2019",
+      "clubAr": "سانت غالن ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2024",
+      "clubAr": "سانت غالن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "شتوتغارت",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "شتوتغارت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "شتوتجارت ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2026",
+      "clubAr": "هايدنهايم",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2002-03-03"
+}

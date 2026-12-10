@@ -1,0 +1,73 @@
+{
+  "id": "stefan-drljaca",
+  "nameAr": "ستيفان درلياتشا",
+  "nameEn": "Stefan Drljaca",
+  "squadName": "Stefan Drljaca",
+  "clubId": "stuttgart",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـشتوتجارت وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "شتوتجارت: قائمة الفريق الأول 2026/27",
+      "url": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Stefan Drljaca",
+      "url": "https://en.wikipedia.org/wiki/Stefan_Drljaca"
+    }
+  ],
+  "nationalityAr": "ألماني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "ألماني، حارس مرمى. انضم إلى شتوتجارت في 2024 قادمًا من دينامو دريسدن.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2018 إلى 2020",
+      "clubAr": "هوفنهايم ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2020 إلى 2022",
+      "clubAr": "دورتموند ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2024",
+      "clubAr": "دينامو دريسدن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "شتوتجارت ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "1999-04-20"
+}

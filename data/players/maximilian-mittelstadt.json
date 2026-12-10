@@ -1,0 +1,64 @@
+{
+  "id": "maximilian-mittelstadt",
+  "nameAr": "ماكسيميليان ميتلشتيت",
+  "nameEn": "Maximilian Mittelstädt",
+  "squadName": "Maximilian Mittelstädt",
+  "clubId": "stuttgart",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـشتوتجارت وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "شتوتجارت: قائمة الفريق الأول 2026/27",
+      "url": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Maximilian Mittelstädt",
+      "url": "https://en.wikipedia.org/wiki/Maximilian_Mittelst%C3%A4dt"
+    }
+  ],
+  "nationalityAr": "ألماني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "ألماني، مدافع. انضم إلى شتوتجارت في 2023 قادمًا من هيرتا برلين.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "في 2015",
+      "clubAr": "هيرتا برلين ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 إلى 2023",
+      "clubAr": "هيرتا برلين",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 حتى الآن",
+      "clubAr": "شتوتغارت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "1997-03-18"
+}

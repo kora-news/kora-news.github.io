@@ -1,0 +1,91 @@
+{
+  "id": "isak-jansson",
+  "nameAr": "إيزاك يانسون",
+  "nameEn": "Isak Jansson",
+  "squadName": "Isak Jansson",
+  "clubId": "nice",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـنيس وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "نيس: قائمة الفريق الأول 2026/27",
+      "url": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Isak Jansson",
+      "url": "https://en.wikipedia.org/wiki/Isak_Jansson"
+    }
+  ],
+  "nationalityAr": "سويدي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "سويدي، مهاجم. انضم إلى نيس في 2025 قادمًا من رابيد فيينا.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "في 2018",
+      "clubAr": "سكينه",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2022",
+      "clubAr": "كالمار",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2024",
+      "clubAr": "كارتاخينا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2024",
+      "clubAr": "رابيد فيينا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2025",
+      "clubAr": "رابيد فيينا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "نيس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2002-01-31"
+}

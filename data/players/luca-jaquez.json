@@ -1,0 +1,64 @@
+{
+  "id": "luca-jaquez",
+  "nameAr": "لوكا جاكيز",
+  "nameEn": "Luca Jaquez",
+  "squadName": "Luca Jaquez",
+  "clubId": "stuttgart",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T18:08:57+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـشتوتجارت وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "شتوتجارت: قائمة الفريق الأول 2026/27",
+      "url": "https://www.vfb.de/en/1893/team/squad/seasons/2026-2027/squad/"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Luca Jaquez",
+      "url": "https://en.wikipedia.org/wiki/Luca_Jaquez"
+    }
+  ],
+  "nationalityAr": "سويسري",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "سويسري، مدافع. انضم إلى شتوتجارت في 2025 قادمًا من لوتسيرن.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2021 إلى 2023",
+      "clubAr": "لوتسيرن تحت 21",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2025",
+      "clubAr": "لوتسيرن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "شتوتغارت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T18:08:57+02:00"
+  },
+  "birthDate": "2003-06-02"
+}
