@@ -1,0 +1,456 @@
+{
+  "id": "lens",
+  "nameAr": "لانس",
+  "nameEn": "RC Lens",
+  "leagueAr": "فرنسا",
+  "checkedAt": "2026-12-10T16:05:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "كؤوس شارل دراغو (3) بطولة كأس فرنسية متوقفة، ومذكورة في الجدول ومحسوبة في رقم الألقاب الكبيرة (8) مع توضيح.",
+    "لقب دوري الدرجة التانية (4 مرات) مذكور للمعلومة ومش محسوب في رقم الألقاب الكبيرة.",
+    "سنة تأسيس النادي مش مثبتة في المصادر اللي قريتها، فمش مكتوبة في الصفحة.",
+    "الأكثر تتويجا بين لاعبي النادي غير موثق بمصدر يحسمه.",
+    "قائمة الهدافين من ترانسفرماركت وبتشمل المباريات الرسمية بس؛ مفيش تاريخ تحديث معلن على الصفحة."
+  ],
+  "history": {
+    "textAr": "لانس كسب الدوري الفرنسي مرة واحدة موسم 1997/1998، وكأس فرنسا موسم 2025/2026، وكأس الرابطة موسم 1998/1999، وكأس السوبر الفرنسي موسم 2026/2027. عنده كمان كأس إنترتوتو 2005 و3 كؤوس شارل دراغو، وهي بطولة كأس فرنسية متوقفة. في دوري أبطال أوروبا الموسم ده، كسب بودو/جليمت 4-0 في الجولة السادسة في بولاير-ديليليس، ودي كانت أول خسارة لسلسلة 4 هزائم أوروبية قبلها، وأول فوز على أرضه في البطولة الموسم ده.",
+    "sourceIds": [
+      "tm",
+      "rcl",
+      "gffn"
+    ]
+  },
+  "honors": {
+    "scopeAr": "ألقاب الفريق الأول للرجال بمواسمها حسب جدول ألقاب ترانسفرماركت.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الفرنسي (الدرجة الأولى)",
+        "count": 1,
+        "seasons": [
+          "1997/1998"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس فرنسا",
+        "count": 1,
+        "seasons": [
+          "2025/2026"
+        ],
+        "noteAr": "آخر كأس فرنسا في خزينة النادي.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس الرابطة الفرنسية",
+        "count": 1,
+        "seasons": [
+          "1998/1999"
+        ],
+        "noteAr": "بطولة متوقفة.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الفرنسي (تروفي دي شامبيون)",
+        "count": 1,
+        "seasons": [
+          "2026/2027"
+        ],
+        "noteAr": "آخر لقب كسبه النادي.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس إنترتوتو",
+        "count": 1,
+        "seasons": [
+          "2005/2006"
+        ],
+        "noteAr": "بطولة يويفا متوقفة.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس شارل دراغو",
+        "count": 3,
+        "seasons": [
+          "1958/1959",
+          "1959/1960",
+          "1964/1965"
+        ],
+        "noteAr": "بطولة كأس فرنسية متوقفة للفرق اللي خرجت من كأس فرنسا.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "دوري الدرجة التانية",
+        "count": 4,
+        "seasons": [
+          "1936/1937",
+          "1948/1949",
+          "1972/1973",
+          "2008/2009"
+        ],
+        "noteAr": "لقب في درجة أدنى، ومش محسوب في رقم الألقاب الكبيرة.",
+        "sourceIds": [
+          "tm"
+        ]
+      }
+    ],
+    "noteAr": "8 ألقاب كبيرة (دوري + كأس فرنسا + كأس رابطة + كأس سوبر + إنترتوتو + 3 كؤوس شارل دراغو)؛ لقب دوري الدرجة التانية مذكور للمعلومة بس."
+  },
+  "topScorers": {
+    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في المباريات الرسمية بحسب المرجع.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "أحمد أوجاني",
+        "nameEn": "Ahmed Oudjani",
+        "goals": 124,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "ماريان فيشنيفسكي",
+        "nameEn": "Maryan Wisniewski",
+        "goals": 105,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "جورج ليك",
+        "nameEn": "Georges Lech",
+        "goals": 79,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "روجيه بولي",
+        "nameEn": "Roger Boli",
+        "goals": 75,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "فاريس بوسديرا",
+        "nameEn": "Farès Bousdira",
+        "goals": 69,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "جان ديلوفر",
+        "nameEn": "Jean Deloffre",
+        "goals": 68,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "إيغون يونسون",
+        "nameEn": "Egon Johnsson",
+        "goals": 66,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "باسكال فرانسواز",
+        "nameEn": "Pascal Françoise",
+        "goals": 66,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "كازيمير زوراتشيك",
+        "nameEn": "Casimir Zuraczek",
+        "goals": 63,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "ميشيل ستيفنار",
+        "nameEn": "Michel Stievenard",
+        "goals": 63,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "الأرقام من جدول ترانسفرماركت للهدافين التاريخيين للنادي."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-12-09",
+    "competitionAr": "دوري أبطال أوروبا (الجولة السادسة)",
+    "homeTeamAr": "لانس",
+    "awayTeamAr": "بودو/جليمت",
+    "homeScore": 4,
+    "awayScore": 0,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "فلوريان توفان سجل هدفين (الدقيقة 20 و69)، وفرانجو إيفانوفيتش (34) وأندريا بولاتوفيتش (62) سجلوا الباقي، والشوط الأول خلص 2-0. روبن ريسر حافظ على شباكه نظيفة لأول مرة من كأس السوبر. المدرب ديدييه ديغار. نتيجة مسجلة وقت الفحص وليست تحديثا حيا.",
+    "sourceIds": [
+      "rcl",
+      "gffn"
+    ],
+    "checkedAt": "2026-12-10T16:05:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "كأس السوبر الفرنسي",
+    "season": "2026/2027",
+    "wonOn": null,
+    "noteAr": "آخر لقب في جدول ألقاب النادي؛ مفيش تاريخ نهائي محدد في المصدر اللي قريته.",
+    "sourceIds": [
+      "tm"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-10",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "squad",
+      "title": "RCL: Effectif 2026/2027",
+      "url": "https://www.rclens.fr/fr/equipe-premiere/effectif/joueurs",
+      "publisher": "RC Lens",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T16:05:00+02:00",
+      "noteAr": "صفحة القائمة الرسمية على موقع النادي؛ الأسماء والأرقام والمراكز زي ما بتعرضها."
+    },
+    {
+      "id": "tm",
+      "title": "RC Lens: Club achievements",
+      "url": "https://www.transfermarkt.com/rc-lens/erfolge/verein/826",
+      "publisher": "Transfermarkt",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T16:05:00+02:00",
+      "noteAr": "ألقاب النادي بمواسمها."
+    },
+    {
+      "id": "scorers",
+      "title": "RC Lens: Record goal scorers",
+      "url": "https://www.transfermarkt.com/rc-lens/topTorschuetzen/verein/826",
+      "publisher": "Transfermarkt",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T16:05:00+02:00",
+      "noteAr": "جدول الهدافين التاريخيين للنادي في المباريات الرسمية."
+    },
+    {
+      "id": "rcl",
+      "title": "RC Lens-FK Bodø/Glimt : Conquérants (4-0)",
+      "url": "https://www.rclens.fr/fr/compte-rendu-rclens-bodoglimt-ligue-des-champions-20261209",
+      "publisher": "RC Lens",
+      "kind": "official",
+      "publishedOn": "2026-12-09",
+      "checkedAt": "2026-12-10T16:05:00+02:00",
+      "noteAr": "تقرير الماتش الرسمي: الأهداف ودقايقها والتشكيل."
+    },
+    {
+      "id": "gffn",
+      "title": "MATCH REPORT | Lens 4-0 Bodø/Glimt: Florian Thauvin orchestrates Champions League masterclass",
+      "url": "https://www.getfootballnewsfrance.com/2026/match-report-lens-4-0-bodo-glimt-florian-thauvin-orchestrates-champions-league-masterclass/",
+      "publisher": "Get French Football News",
+      "kind": "media",
+      "publishedOn": "2026-12-09",
+      "checkedAt": "2026-12-10T16:05:00+02:00",
+      "noteAr": "تقرير مستقل للماتش وسياق سلسلة الخسارات الأوروبية قبل الماتش."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-10T16:05:00+02:00",
+    "scopeAr": "قائمة الفريق الأول للرجال كما تعرضها صفحة النادي الرسمية؛ الأرقام والمراكز زي ما هي عليها.",
+    "sourceIds": [
+      "squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Régis Gurtner",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Mathieu Gorgelin",
+        "number": 16,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Robin Risser",
+        "number": 40,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Ilan Jourdren",
+        "number": 60,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Ruben Aguilar",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Maik Nawrocki",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nidal Celik",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Samson Baidoo",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Matthieu Udol",
+        "number": 14,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jean-Clair Todibo",
+        "number": 20,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Saud Abdulhamid",
+        "number": 23,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jonathan Gradit",
+        "number": 24,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ismaelo Ganiou",
+        "number": 25,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Souleymane Sagnan",
+        "number": 31,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Kyllian Antonio",
+        "number": 32,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Michał Skóraś",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Andrija Bulatović",
+        "number": 5,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Yassine Titraoui",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Amadou Haidara",
+        "number": 21,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Michaël Cuisance",
+        "number": 27,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Florian Sotoca",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Thorgan Hazard",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Florian Thauvin",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Odsonne Édouard",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Abdallah Sima",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Junior Kadile",
+        "number": 28,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Franjo Ivanović",
+        "number": 29,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Moussa Diarra",
+        "number": 37,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Mezian Mesloub",
+        "number": 38,
+        "positionAr": "مهاجم"
+      }
+    ]
+  }
+}

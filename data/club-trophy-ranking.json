@@ -2147,6 +2147,55 @@
         }
       ],
       "noteAr": "13 لقب كبير حسب ترانسفرماركت؛ ألقاب الدرجات الأدنى والإقليمية مش محسوبة."
+    },
+    {
+      "id": "lens",
+      "total": 8,
+      "items": [
+        {
+          "labelAr": "الدوري الفرنسي",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/rc-lens/erfolge/verein/826"
+          ]
+        },
+        {
+          "labelAr": "كأس فرنسا",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/rc-lens/erfolge/verein/826"
+          ]
+        },
+        {
+          "labelAr": "كأس الرابطة الفرنسية",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/rc-lens/erfolge/verein/826"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الفرنسي",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/rc-lens/erfolge/verein/826"
+          ]
+        },
+        {
+          "labelAr": "كأس إنترتوتو",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/rc-lens/erfolge/verein/826"
+          ]
+        },
+        {
+          "labelAr": "كأس شارل دراغو",
+          "count": 3,
+          "urls": [
+            "https://www.transfermarkt.com/rc-lens/erfolge/verein/826"
+          ]
+        }
+      ],
+      "noteAr": "8 ألقاب كبيرة حسب ترانسفرماركت، منهم 3 كؤوس شارل دراغو (بطولة كأس فرنسية متوقفة)؛ لقب دوري الدرجة التانية مش محسوب."
     }
   ]
 }
