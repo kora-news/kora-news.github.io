@@ -1,0 +1,418 @@
+{
+  "id": "leipzig",
+  "nameAr": "لايبزيغ",
+  "nameEn": "RB Leipzig",
+  "leagueAr": "ألمانيا",
+  "checkedAt": "2026-12-10T11:16:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "النادي لسه من غير لقب دوري ألماني، فمفيش صف للبوندسليجا في جدول البطولات.",
+    "لقب دوري الدرجة الرابعة وكأس ولاية ساكسونيا مذكورين في الجدول بس مش محسوبين في رقم الألقاب الكبيرة (3).",
+    "سنة تأسيس النادي مش مثبتة في المصادر اللي قريتها النهاردة، فمش مكتوبة في الصفحة.",
+    "الأكثر تتويجا بين لاعبي النادي غير موثق بمصدر يحسمه.",
+    "قائمة الهدافين من ترانسفرماركت، وبتشمل المباريات الرسمية بس؛ مفيش تاريخ تحديث معلن على الصفحة."
+  ],
+  "history": {
+    "textAr": "لايبزيغ مش نادي عريق زي أندية الدوري الألماني التقليدية. ترانسفرماركت بيوضح إنه صعد للدرجة التانية موسم 2013/2014، وللدرجة الأولى موسم 2015/2016، وبيلعب في البوندسليجا من 11 سنة. من ساعتها بقى وصيف الدوري مرتين (2016/2017 و2020/2021)، ووصيف كأس ألمانيا مرتين (2017/2018 و2020/2021)، وبعدها كسب الكأس مرتين ورا بعض (2021/2022 و2022/2023)، وكسب كأس السوبر الألماني في موسم 2023/2024. النادي لسه ما كسبش لقب الدوري الألماني، والرقم ده مش موجود في قائمة ألقابه.",
+    "sourceIds": [
+      "tm"
+    ]
+  },
+  "honors": {
+    "scopeAr": "ألقاب الفريق الأول للرجال بمواسمها حسب جدول ألقاب ترانسفرماركت.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "كأس ألمانيا (DFB-Pokal)",
+        "count": 2,
+        "seasons": [
+          "2021/2022",
+          "2022/2023"
+        ],
+        "noteAr": "من جدول ألقاب ترانسفرماركت، ومكتوب إنه وصيف 2017/2018 و2020/2021 كمان.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الألماني (DFL-Supercup)",
+        "count": 1,
+        "seasons": [
+          "2023/2024"
+        ],
+        "noteAr": "كسبه في موسم 2023/2024.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "دوري الدرجة الرابعة (ريجيوناليجا نوردوست)",
+        "count": 1,
+        "seasons": [
+          "2012/2013"
+        ],
+        "noteAr": "لقب في دوري درجة أدنى، ومش محسوب في رقم الألقاب الكبيرة.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس ولاية ساكسونيا",
+        "count": 2,
+        "seasons": [
+          "2010/2011",
+          "2012/2013"
+        ],
+        "noteAr": "بطولة ولاية للهواة، ومش محسوبة في رقم الألقاب الكبيرة.",
+        "sourceIds": [
+          "tm"
+        ]
+      }
+    ],
+    "noteAr": "3 ألقاب كبيرة (كأس ألمانيا مرتين + كأس السوبر مرة)؛ صفوف الدرجات الأدنى مذكورة للمعلومة بس."
+  },
+  "topScorers": {
+    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في المباريات الرسمية بحسب المرجع.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "تيمو فيرنر",
+        "nameEn": "Timo Werner",
+        "goals": 113,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "يوسف بولسن",
+        "nameEn": "Yussuf Poulsen",
+        "goals": 95,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "دانيال فران",
+        "nameEn": "Daniel Frahn",
+        "goals": 88,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "كريستوفر نكونكو",
+        "nameEn": "Christopher Nkunku",
+        "goals": 77,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "إميل فورشبرغ",
+        "nameEn": "Emil Forsberg",
+        "goals": 71,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "مارسيل زابيتزر",
+        "nameEn": "Marcel Sabitzer",
+        "goals": 52,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "لوا أوبيندا",
+        "nameEn": "Loïs Openda",
+        "goals": 41,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "بنيامين شيشكو",
+        "nameEn": "Benjamin Šeško",
+        "goals": 39,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "ويلي أوربان",
+        "nameEn": "Willi Orbán",
+        "goals": 38,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "دومينيك كايزر",
+        "nameEn": "Dominik Kaiser",
+        "goals": 34,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "الأرقام من جدول ترانسفرماركت للهدافين التاريخيين للنادي."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-12-08",
+    "competitionAr": "دوري أبطال أوروبا (الجولة السادسة)",
+    "homeTeamAr": "مانشستر يونايتد",
+    "awayTeamAr": "لايبزيغ",
+    "homeScore": 1,
+    "awayScore": 1,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "ماسون ماونت سجل ليونايتد في الشوط الأول، وريدلي باكو تعادل للايبزيغ في الدقيقة 63 بتسديدة منخفضة. BBC كتب إن لايبزيغ كان الأفضل إحصائيا: 28 تسديدة و7 على المرمى و46 لمسة في منطقة الجزاء مقابل 18. نتيجة مسجلة وقت الفحص وليست تحديثا حيا.",
+    "sourceIds": [
+      "bbc",
+      "guardian"
+    ],
+    "checkedAt": "2026-12-10T11:16:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "كأس السوبر الألماني",
+    "season": "2023/2024",
+    "wonOn": null,
+    "noteAr": "آخر لقب في جدول ألقاب النادي؛ مفيش تاريخ نهائي محدد في المصدر اللي قريته.",
+    "sourceIds": [
+      "tm"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-10",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "squad",
+      "title": "RB Leipzig: First team squad",
+      "url": "https://rbleipzig.com/en/teams/mens",
+      "publisher": "RB Leipzig",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T11:16:00+02:00",
+      "noteAr": "صفحة الفريق الرسمية على موقع النادي؛ الأسماء والأرقام والمراكز زي ما بتعرضها."
+    },
+    {
+      "id": "tm",
+      "title": "RB Leipzig: Club achievements",
+      "url": "https://www.transfermarkt.com/rb-leipzig/erfolge/verein/23826",
+      "publisher": "Transfermarkt",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T11:16:00+02:00",
+      "noteAr": "ألقاب النادي بمواسمها، والصعود للدرجة الأولى موسم 2015/16، ومراكز الوصافة."
+    },
+    {
+      "id": "scorers",
+      "title": "RB Leipzig: Record goal scorers",
+      "url": "https://www.transfermarkt.com/rb-leipzig/topTorschuetzen/verein/23826",
+      "publisher": "Transfermarkt",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T11:16:00+02:00",
+      "noteAr": "جدول الهدافين التاريخيين للنادي في المباريات الرسمية."
+    },
+    {
+      "id": "bbc",
+      "title": "Man Utd 1-1 Leipzig: Mason Mount scores but no win for Red Devils",
+      "url": "https://www.bbc.com/sport/football/articles/cmjrep17e71vo",
+      "publisher": "BBC Sport",
+      "kind": "media",
+      "publishedOn": "2026-12-08",
+      "checkedAt": "2026-12-10T11:16:00+02:00",
+      "noteAr": "تقرير الماتش: هدف باكو في الدقيقة 63، وأرقام التسديدات."
+    },
+    {
+      "id": "guardian",
+      "title": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+      "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
+      "publisher": "The Guardian",
+      "kind": "media",
+      "publishedOn": "2026-12-08",
+      "checkedAt": "2026-12-10T11:16:00+02:00",
+      "noteAr": "تأكيد النتيجة وهدف باكو."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-10T11:16:00+02:00",
+    "scopeAr": "قائمة الفريق الأول للرجال كما تعرضها صفحة النادي الرسمية؛ الأرقام والمراكز زي ما هي عليها.",
+    "sourceIds": [
+      "squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Ørjan Nyland",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Leopold Zingerle",
+        "number": 25,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Maarten Vandevoordt",
+        "number": 26,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Abdoul Kone",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Maxime Estève",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Willi Orbán",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Lukas Klostermann",
+        "number": 16,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ridle Baku",
+        "number": 17,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "David Raum",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Castello Jr Lukeba",
+        "number": 23,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Max Finkgräfe",
+        "number": 35,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Benjamin Henrichs",
+        "number": 39,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ezechiel Banzuzi",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Assan Ouédraogo",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Brajan Gruda",
+        "number": 10,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nicolas Seiwald",
+        "number": 13,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Christoph Baumgartner",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Rocco Reitz",
+        "number": 20,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Neil El Aynaoui",
+        "number": 21,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Andrija Maksimović",
+        "number": 30,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Benno Kaltefleiter",
+        "number": 37,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Viggo Gebel",
+        "number": 47,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Antonio Nusa",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Marc Guiu",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Johan Bakayoko",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Tidiam Gomis",
+        "number": 27,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Christopher Nkunku",
+        "number": 28,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Rômulo Cardoso",
+        "number": 40,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Samba Konaté",
+        "number": 45,
+        "positionAr": "مهاجم"
+      }
+    ]
+  }
+}

@@ -2056,6 +2056,27 @@
         }
       ],
       "noteAr": "الأعداد من قائمة ألقاب النادي الرسمية؛ لقب الدوري 11 عند النادي و9 عند ترانسفرماركت."
+    },
+    {
+      "id": "leipzig",
+      "total": 3,
+      "items": [
+        {
+          "labelAr": "كأس ألمانيا",
+          "count": 2,
+          "urls": [
+            "https://www.transfermarkt.com/rb-leipzig/erfolge/verein/23826"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الألماني",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/rb-leipzig/erfolge/verein/23826"
+          ]
+        }
+      ],
+      "noteAr": "3 ألقاب كبيرة حسب ترانسفرماركت؛ ألقاب الدرجات الأدنى مش محسوبة."
     }
   ]
 }
