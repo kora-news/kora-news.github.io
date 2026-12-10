@@ -1,0 +1,454 @@
+{
+  "id": "lille",
+  "nameAr": "ليل",
+  "nameEn": "LOSC Lille",
+  "leagueAr": "فرنسا",
+  "checkedAt": "2026-12-10T13:00:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "صفحة القائمة الرسمية بتعرض حارسين بس، وده اللي النادي منشوره وقت المراجعة.",
+    "كأس إنترتوتو: ترانسفرماركت بيعد نسختين (1967/1968 و2004/2005)؛ القديمة مش بطولة يويفا، فمذكورة في الجدول ومش محسوبة في رقم الألقاب الكبيرة (12).",
+    "لقب دوري الدرجة التانية (4 مرات) مذكور للمعلومة ومش محسوب في رقم الألقاب الكبيرة.",
+    "سنة تأسيس النادي مش مثبتة في المصادر اللي قريتها، فمش مكتوبة في الصفحة.",
+    "الأكثر تتويجا بين لاعبي النادي غير موثق بمصدر يحسمه.",
+    "قائمة الهدافين من ترانسفرماركت وبتشمل المباريات الرسمية بس؛ مفيش تاريخ تحديث معلن على الصفحة."
+  ],
+  "history": {
+    "textAr": "ليل كسب الدوري الفرنسي 4 مرات: 1946 و1954 و2011 و2021، وآخر لقب دوري كان موسم 2020/2021. كسب كأس فرنسا 6 مرات، آخرها سنة 2011، وكأس السوبر الفرنسي في موسم 2021/2022. الموقع الرسمي بيحكي إن الفريق كان وصيف الدوري 4 مرات في 1948 و1949 و1950 و1951. ترانسفرماركت بيضيف كأس إنترتوتو 2005، وكأس إنترتوتو بنسخة قديمة سنة 1968. في دوري أبطال أوروبا الموسم ده، ليل كسب شتوتجارت 1-0 في ألمانيا بهدف أياسي أودا في الدقيقة 3.",
+    "sourceIds": [
+      "honors",
+      "tm",
+      "uefa"
+    ]
+  },
+  "honors": {
+    "scopeAr": "ألقاب الفريق الأول للرجال بمواسمها حسب الموقع الرسمي وجدول ألقاب ترانسفرماركت.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الفرنسي (الدرجة الأولى)",
+        "count": 4,
+        "seasons": [
+          "1945/1946",
+          "1953/1954",
+          "2010/2011",
+          "2020/2021"
+        ],
+        "noteAr": "الموقع الرسمي بيذكر نفس الأربع سنوات، ووصافة الدوري 4 مرات في 1948 و1949 و1950 و1951.",
+        "sourceIds": [
+          "honors",
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس فرنسا",
+        "count": 6,
+        "seasons": [
+          "1945/1946",
+          "1946/1947",
+          "1947/1948",
+          "1952/1953",
+          "1954/1955",
+          "2010/2011"
+        ],
+        "noteAr": "المواسم من جدول ألقاب ترانسفرماركت.",
+        "sourceIds": [
+          "honors",
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الفرنسي (تروفي دي شامبيون)",
+        "count": 1,
+        "seasons": [
+          "2021/2022"
+        ],
+        "noteAr": "من جدول ترانسفرماركت.",
+        "sourceIds": [
+          "honors",
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس إنترتوتو",
+        "count": 1,
+        "seasons": [
+          "2004/2005"
+        ],
+        "noteAr": "بطولة يويفا متوقفة.",
+        "sourceIds": [
+          "honors",
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "دوري الدرجة التانية",
+        "count": 4,
+        "seasons": [
+          "1963/1964",
+          "1973/1974",
+          "1977/1978",
+          "1999/2000"
+        ],
+        "noteAr": "لقب في درجة أدنى، ومش محسوب في رقم الألقاب الكبيرة.",
+        "sourceIds": [
+          "honors",
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس إنترتوتو (النسخة القديمة)",
+        "count": 1,
+        "seasons": [
+          "1967/1968"
+        ],
+        "noteAr": "نسخة قديمة مش بطولة يويفا، ومش محسوبة في رقم الألقاب الكبيرة.",
+        "sourceIds": [
+          "honors",
+          "tm"
+        ]
+      }
+    ],
+    "noteAr": "12 لقب كبير (4 دوري + 6 كأس فرنسا + كأس سوبر + إنترتوتو 2005)؛ صفوف الدرجات الأدنى والنسخة القديمة من إنترتوتو مذكورة للمعلومة بس."
+  },
+  "topScorers": {
+    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في المباريات الرسمية بحسب المرجع.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "أندريه ستراب",
+        "nameEn": "André Strappe",
+        "goals": 112,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "جوناثان ديفيد",
+        "nameEn": "Jonathan David",
+        "goals": 109,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "جان بارات",
+        "nameEn": "Jean Baratte",
+        "goals": 99,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "بيير بليميلدينغ",
+        "nameEn": "Pierre Pleimelding",
+        "goals": 77,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "كريستيان كوست",
+        "nameEn": "Christian Coste",
+        "goals": 71,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "برنار لوفيفر",
+        "nameEn": "Bernard Lefèvre",
+        "goals": 64,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "جان فانسان",
+        "nameEn": "Jean Vincent",
+        "goals": 62,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "إيفون دوي",
+        "nameEn": "Yvon Douis",
+        "goals": 61,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "جيرار بوربوت",
+        "nameEn": "Gérard Bourbotte",
+        "goals": 60,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "أندريه غي",
+        "nameEn": "André Guy",
+        "goals": 51,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "الأرقام من جدول ترانسفرماركت للهدافين التاريخيين للنادي."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-12-09",
+    "competitionAr": "دوري أبطال أوروبا (الجولة السادسة)",
+    "homeTeamAr": "شتوتجارت",
+    "awayTeamAr": "ليل",
+    "homeScore": 0,
+    "awayScore": 1,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "أياسي أودا سجل في الدقيقة 3 بعد ما محاولة إبعاد من أمين الدخيل ارتدت من سورييا دياون، فعدّى الدخيل وسجل بالشمال في الزاوية البعيدة. هارالدسون ضرب تسديدة صدها سيمين في الدقيقة 16، وشتوتجارت ضرب العارضة عن طريق كريس فيريش في الدقيقة 60، وستيلر طلقها فوق العارضة في آخر الماتش. دي الخسارة التالتة على التوالي لشتوتجارت في البطولة. نتيجة مسجلة وقت الفحص وليست تحديثا حيا.",
+    "sourceIds": [
+      "bundesliga",
+      "uefa"
+    ],
+    "checkedAt": "2026-12-10T13:00:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "الدوري الفرنسي",
+    "season": "2020/2021",
+    "wonOn": null,
+    "noteAr": "آخر لقب في قائمة النادي الرسمية؛ مفيش تاريخ نهائي محدد في المصدر اللي قريته.",
+    "sourceIds": [
+      "honors",
+      "tm"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-10",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "squad",
+      "title": "LOSC: Effectif",
+      "url": "https://losc.fr/effectif/lille/76",
+      "publisher": "LOSC",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T13:00:00+02:00",
+      "noteAr": "صفحة الفريق الرسمية على موقع النادي؛ الأسماء والأرقام والمراكز زي ما بتعرضها."
+    },
+    {
+      "id": "honors",
+      "title": "LOSC: Palmarès",
+      "url": "https://losc.fr/palmares",
+      "publisher": "LOSC",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T13:00:00+02:00",
+      "noteAr": "صفحة البطولات الرسمية: 4 ألقاب دوري (1946، 1954، 2011، 2021) ووصافة 1948 و1949 و1950 و1951."
+    },
+    {
+      "id": "tm",
+      "title": "LOSC Lille: Club achievements",
+      "url": "https://www.transfermarkt.com/losc-lille/erfolge/verein/1082",
+      "publisher": "Transfermarkt",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T13:00:00+02:00",
+      "noteAr": "ألقاب النادي بمواسمها: 6 كؤوس فرنسا، 4 دوري درجة تانية، كأس سوبر 2021/22، وإنترتوتو."
+    },
+    {
+      "id": "scorers",
+      "title": "LOSC Lille: Record goal scorers",
+      "url": "https://www.transfermarkt.com/losc-lille/topTorschuetzen/verein/1082",
+      "publisher": "Transfermarkt",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T13:00:00+02:00",
+      "noteAr": "جدول الهدافين التاريخيين للنادي في المباريات الرسمية."
+    },
+    {
+      "id": "bundesliga",
+      "title": "VfB Stuttgart slump to Lille defeat in UEFA Champions League",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/vfb-stuttgart-losc-lille-metropole-match-report-highlights-matchday-6-40354",
+      "publisher": "Bundesliga",
+      "kind": "official",
+      "publishedOn": "2026-12-10",
+      "checkedAt": "2026-12-10T13:00:00+02:00",
+      "noteAr": "تقرير الماتش بالتفاصيل: هدف أودا وصناعة دياون، وفرص شتوتجارت."
+    },
+    {
+      "id": "uefa",
+      "title": "Champions League round-up: Real Madrid win thriller",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-round-up-real-madrid-win-thriller-at-ar/",
+      "publisher": "UEFA",
+      "kind": "official",
+      "publishedOn": "2026-12-09",
+      "checkedAt": "2026-12-10T13:00:00+02:00",
+      "noteAr": "ملخص ليلة الأربعاء ونتيجة شتوتجارت 0-1 ليل وهدف أودا في الدقيقة 3."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-10T13:00:00+02:00",
+    "scopeAr": "قائمة الفريق الأول للرجال كما تعرضها صفحة النادي الرسمية؛ الأرقام والمراكز زي ما هي عليها.",
+    "sourceIds": [
+      "squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Berke Özer",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Orlando Gill",
+        "number": 12,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Tiago Santos",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Loun Srdanovic",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Romain Perraud",
+        "number": 15,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Calvin Verdonk",
+        "number": 24,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Alexsandro",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nathan Ngoy",
+        "number": 3,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Tanguy Nianzou",
+        "number": 23,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Isaac Cossier",
+        "number": 26,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Maxima Goffi",
+        "number": 38,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Benjamin André",
+        "number": 21,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ngal'ayel Mukau",
+        "number": 17,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nabil Bentaleb",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Maurits Kjærgaard",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Olivier Giroud",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Hamza Igamane",
+        "number": 29,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Başar Önal",
+        "number": 19,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Félix Correia",
+        "number": 27,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Osame Sahraoui",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ayase Ueda",
+        "number": 18,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Gaëtan Perrin",
+        "number": 28,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Dilane Bakwa",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Soriba Diaoune",
+        "number": 35,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Hákon Haraldsson",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ethan Mbappé",
+        "number": 8,
+        "positionAr": "مهاجم"
+      }
+    ]
+  }
+}

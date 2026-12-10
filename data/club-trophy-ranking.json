@@ -2077,6 +2077,41 @@
         }
       ],
       "noteAr": "3 ألقاب كبيرة حسب ترانسفرماركت؛ ألقاب الدرجات الأدنى مش محسوبة."
+    },
+    {
+      "id": "lille",
+      "total": 12,
+      "items": [
+        {
+          "labelAr": "الدوري الفرنسي",
+          "count": 4,
+          "urls": [
+            "https://losc.fr/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس فرنسا",
+          "count": 6,
+          "urls": [
+            "https://www.transfermarkt.com/losc-lille/erfolge/verein/1082"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الفرنسي",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/losc-lille/erfolge/verein/1082"
+          ]
+        },
+        {
+          "labelAr": "كأس إنترتوتو",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/losc-lille/erfolge/verein/1082"
+          ]
+        }
+      ],
+      "noteAr": "12 لقب كبير حسب الموقع الرسمي وترانسفرماركت؛ ألقاب الدرجات الأدنى مش محسوبة."
     }
   ]
 }
