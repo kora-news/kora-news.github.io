@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
   "targetCount": 964,
-  "profileCount": 914,
+  "profileCount": 938,
   "players": [
     {
       "clubId": "ac-milan",
@@ -8436,9 +8436,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "achraf-hakimi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8447,9 +8447,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lucas-beraldo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8458,9 +8458,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "marquinhos",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8469,9 +8469,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "illia-zabarnyi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8480,9 +8480,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "khvicha-kvaratskhelia",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8491,9 +8491,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "fabian-ruiz",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8502,9 +8502,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ferran-torres",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8513,9 +8513,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ousmane-dembele",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8524,9 +8524,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "maghnes-akliouche",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8535,9 +8535,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lucas-digne",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8546,9 +8546,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "desire-doue",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8557,9 +8557,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alessandro-longoni",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8568,9 +8568,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "vitinha",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8579,9 +8579,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lucas-hernandez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8590,9 +8590,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mika-godts",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8601,9 +8601,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "senny-mayulu",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8612,9 +8612,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nuno-mendes",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8623,9 +8623,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "dro-fernandez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8634,9 +8634,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lucas-chevalier",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8645,9 +8645,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "warren-zaire-emery",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8656,9 +8656,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "matvey-safonov",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8667,9 +8667,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "quentin-ndjantou",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8678,9 +8678,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "willian-pacho",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psg",
@@ -8689,9 +8689,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
       "rosterCheckedAt": "2026-12-10T10:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "joao-neves",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "psv",

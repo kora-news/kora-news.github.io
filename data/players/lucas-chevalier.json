@@ -1,0 +1,82 @@
+{
+  "id": "lucas-chevalier",
+  "nameAr": "لوكاس شوفالييه",
+  "nameEn": "Lucas Chevalier",
+  "squadName": "Lucas Chevalier",
+  "clubId": "psg",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-10T10:14:52+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـباريس سان جيرمان وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "باريس سان جيرمان: قائمة الفريق الأول 2026/27",
+      "url": "https://www.psg.fr/football-masculin/effectif/season/2026-27"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Lucas Chevalier",
+      "url": "https://en.wikipedia.org/wiki/Lucas_Chevalier"
+    }
+  ],
+  "nationalityAr": "فرنسي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "فرنسي، حارس مرمى. انضم إلى باريس سان جيرمان في 2025 قادمًا من فالنسيان.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2018 إلى 2022",
+      "clubAr": "ليل ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2025",
+      "clubAr": "ليل",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2021",
+      "clubAr": "فالنسيان ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "فالنسيان",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "باريس سان جيرمان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T10:14:52+02:00"
+  },
+  "birthDate": "2001-11-06"
+}

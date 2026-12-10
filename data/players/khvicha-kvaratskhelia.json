@@ -1,0 +1,100 @@
+{
+  "id": "khvicha-kvaratskhelia",
+  "nameAr": "خفيتشا كفاراتسخيليا",
+  "nameEn": "Khvicha Kvaratskhelia",
+  "squadName": "Khvicha Kvaratskhelia",
+  "clubId": "psg",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T10:14:52+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـباريس سان جيرمان وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "باريس سان جيرمان: قائمة الفريق الأول 2026/27",
+      "url": "https://www.psg.fr/football-masculin/effectif/season/2026-27"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Khvicha Kvaratskhelia",
+      "url": "https://en.wikipedia.org/wiki/Khvicha_Kvaratskhelia"
+    }
+  ],
+  "nationalityAr": "جورجي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "جورجي، مهاجم. انضم إلى باريس سان جيرمان في 2025 قادمًا من نابولي.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2017 إلى 2018",
+      "clubAr": "دينامو تبليسي",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2019",
+      "clubAr": "روستافي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2019",
+      "clubAr": "لوكوموتيف موسكو",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2019 إلى 2022",
+      "clubAr": "روبين كازان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2022",
+      "clubAr": "دينامو باتومي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2025",
+      "clubAr": "نابولي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "باريس سان جيرمان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T10:14:52+02:00"
+  },
+  "birthDate": "2001-02-12"
+}

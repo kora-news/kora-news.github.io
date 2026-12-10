@@ -1,0 +1,46 @@
+{
+  "id": "warren-zaire-emery",
+  "nameAr": "وارن زائير-إيمري",
+  "nameEn": "Warren Zaïre-Emery",
+  "squadName": "Warren Zaïre-Emery",
+  "clubId": "psg",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-10T10:14:52+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـباريس سان جيرمان وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "باريس سان جيرمان: قائمة الفريق الأول 2026/27",
+      "url": "https://www.psg.fr/football-masculin/effectif/season/2026-27"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Warren Zaïre-Emery",
+      "url": "https://en.wikipedia.org/wiki/Warren_Za%C3%AFre-Emery"
+    }
+  ],
+  "nationalityAr": "فرنسي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "فرنسي، لاعب وسط. خرّجته أكاديمية باريس سان جيرمان وهو ضمن الفريق الأول.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2022 حتى الآن",
+      "clubAr": "باريس سان جيرمان",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T10:14:52+02:00"
+  },
+  "birthDate": "2006-03-08"
+}

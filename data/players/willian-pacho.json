@@ -1,0 +1,73 @@
+{
+  "id": "willian-pacho",
+  "nameAr": "ويليان باتشو",
+  "nameEn": "Willian Pacho",
+  "squadName": "Willian Pacho",
+  "clubId": "psg",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T10:14:52+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـباريس سان جيرمان وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "باريس سان جيرمان: قائمة الفريق الأول 2026/27",
+      "url": "https://www.psg.fr/football-masculin/effectif/season/2026-27"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Willian Pacho",
+      "url": "https://en.wikipedia.org/wiki/Willian_Pacho"
+    }
+  ],
+  "nationalityAr": "إكوادوري",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "إكوادوري، مدافع. انضم إلى باريس سان جيرمان في 2024 قادمًا من أينتراخت فرانكفورت.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2019 إلى 2022",
+      "clubAr": "إنديبندينتي ديل فالي",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "رويال أنتويرب",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "أينتراخت فرانكفورت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "باريس سان جيرمان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T10:14:52+02:00"
+  },
+  "birthDate": "2001-10-16"
+}
