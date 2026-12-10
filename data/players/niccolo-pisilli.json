@@ -1,0 +1,46 @@
+{
+  "id": "niccolo-pisilli",
+  "nameAr": "نيكولو بيسيلي",
+  "nameEn": "Niccolò Pisilli",
+  "squadName": "Niccolò Pisilli",
+  "clubId": "roma",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-10T10:19:24+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـروما وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "روما: قائمة الفريق الأول 2026/27",
+      "url": "https://www.asroma.com/en/men/players-and-staff"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Niccolò Pisilli",
+      "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Pisilli"
+    }
+  ],
+  "nationalityAr": "إيطالي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "إيطالي، لاعب وسط. خرّجته أكاديمية روما وهو ضمن الفريق الأول.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2023 حتى الآن",
+      "clubAr": "روما",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T10:19:24+02:00"
+  },
+  "birthDate": "2004-09-23"
+}

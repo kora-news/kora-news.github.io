@@ -1,0 +1,73 @@
+{
+  "id": "paulo-dybala",
+  "nameAr": "باولو ديبالا",
+  "nameEn": "Paulo Dybala",
+  "squadName": "Paulo Dybala",
+  "clubId": "roma",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T10:19:24+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـروما وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "روما: قائمة الفريق الأول 2026/27",
+      "url": "https://www.asroma.com/en/men/players-and-staff"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Paulo Dybala",
+      "url": "https://en.wikipedia.org/wiki/Paulo_Dybala"
+    }
+  ],
+  "nationalityAr": "أرجنتيني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "أرجنتيني، مهاجم. انضم إلى روما في 2022 قادمًا من يوفنتوس.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2011 إلى 2012",
+      "clubAr": "إنسيتوتو",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2012 إلى 2015",
+      "clubAr": "باليرمو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 إلى 2022",
+      "clubAr": "يوفنتوس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 حتى الآن",
+      "clubAr": "روما",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T10:19:24+02:00"
+  },
+  "birthDate": "1993-11-15"
+}

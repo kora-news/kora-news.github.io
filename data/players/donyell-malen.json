@@ -1,0 +1,91 @@
+{
+  "id": "donyell-malen",
+  "nameAr": "دونيل مالين",
+  "nameEn": "Donyell Malen",
+  "squadName": "Donyell Malen",
+  "clubId": "roma",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T10:19:24+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـروما وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "روما: قائمة الفريق الأول 2026/27",
+      "url": "https://www.asroma.com/en/men/players-and-staff"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Donyell Malen",
+      "url": "https://en.wikipedia.org/wiki/Donyell_Malen"
+    }
+  ],
+  "nationalityAr": "هولندي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "هولندي، مهاجم. وصل إلى روما معارًا في 2026 من أستون فيلا ثم انتقل نهائيًا.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2017 إلى 2018",
+      "clubAr": "آيندهوفن (الاحتياطي)",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2021",
+      "clubAr": "آيندهوفن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2025",
+      "clubAr": "دورتموند",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 إلى 2026",
+      "clubAr": "أستون فيلا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2026",
+      "clubAr": "روما",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "روما",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T10:19:24+02:00"
+  },
+  "birthDate": "1999-01-19"
+}

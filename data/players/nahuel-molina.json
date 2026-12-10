@@ -1,0 +1,91 @@
+{
+  "id": "nahuel-molina",
+  "nameAr": "ناهويل مولينا",
+  "nameEn": "Nahuel Molina",
+  "squadName": "Nahuel Molina",
+  "clubId": "roma",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T10:19:24+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـروما وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "روما: قائمة الفريق الأول 2026/27",
+      "url": "https://www.asroma.com/en/men/players-and-staff"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Nahuel Molina",
+      "url": "https://en.wikipedia.org/wiki/Nahuel_Molina"
+    }
+  ],
+  "nationalityAr": "أرجنتيني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "أرجنتيني، مدافع. انضم إلى روما في 2026 قادمًا من أتلتيكو مدريد.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2016 إلى 2020",
+      "clubAr": "بوكا جونيورز",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2018",
+      "clubAr": "دفينسا إي خوستيسيا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2019",
+      "clubAr": "روساريو سنترال",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2020 إلى 2022",
+      "clubAr": "أودينيزي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2026",
+      "clubAr": "أتلتيكو مدريد",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "روما",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T10:19:24+02:00"
+  },
+  "birthDate": "1998-04-06"
+}

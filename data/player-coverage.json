@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
   "targetCount": 964,
-  "profileCount": 938,
+  "profileCount": 963,
   "players": [
     {
       "clubId": "ac-milan",
@@ -9305,9 +9305,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "santiago-castro",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9316,9 +9316,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "donyell-malen",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9327,9 +9327,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "matias-soule",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9338,9 +9338,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "paulo-dybala",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9349,9 +9349,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "antonio-arena",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9360,9 +9360,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "bryan-cristante",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9371,9 +9371,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lorenzo-pellegrini",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9382,9 +9382,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "marten-de-roon",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9393,9 +9393,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "manu-kone",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9404,9 +9404,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "niccolo-pisilli",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9415,9 +9415,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "rodrigo-mora",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9426,9 +9426,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "devyne-rensch",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9437,9 +9437,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "konstantinos-koulierakis",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9448,9 +9448,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "evan-ndicka",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9459,9 +9459,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nahuel-molina",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9470,9 +9470,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mario-hermoso",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9481,9 +9481,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "gianluca-mancini",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9492,9 +9492,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "leonardo-balerdi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9503,9 +9503,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "wesley",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9514,9 +9514,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "emanuele-lulli",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9525,9 +9525,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "daniele-ghilardi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9536,9 +9536,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "devis-vasquez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9547,9 +9547,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "giorgio-de-marzi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9558,9 +9558,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "pierluigi-gollini",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "roma",
@@ -9569,9 +9569,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.asroma.com/en/men/players-and-staff",
       "rosterCheckedAt": "2026-12-10T10:40:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "mile-svilar",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sevilla",

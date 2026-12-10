@@ -1,0 +1,118 @@
+{
+  "id": "pierluigi-gollini",
+  "nameAr": "بييرلويجي غوليني",
+  "nameEn": "Pierluigi Gollini",
+  "squadName": "Pierluigi Gollini",
+  "clubId": "roma",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-10T10:19:24+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـروما وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "روما: قائمة الفريق الأول 2026/27",
+      "url": "https://www.asroma.com/en/men/players-and-staff"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Pierluigi Gollini",
+      "url": "https://en.wikipedia.org/wiki/Pierluigi_Gollini"
+    }
+  ],
+  "nationalityAr": "إيطالي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "إيطالي، حارس مرمى. انضم إلى روما في 2025 قادمًا من جنوى.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2014 إلى 2016",
+      "clubAr": "هيلاس فيرونا",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2016 إلى 2018",
+      "clubAr": "أستون فيلا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2017 إلى 2018",
+      "clubAr": "أتالانتا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2025",
+      "clubAr": "أتالانتا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "توتنهام",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "فيورنتينا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "نابولي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2025",
+      "clubAr": "جنوى",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 حتى الآن",
+      "clubAr": "روما",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T10:19:24+02:00"
+  },
+  "birthDate": "1995-03-18"
+}
