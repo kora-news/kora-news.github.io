@@ -2007,6 +2007,55 @@
         }
       ],
       "noteAr": "الأعداد من جدول ألقاب النادي الرسمي؛ مش داخل فيها دوري الدرجة التانية 1951/52."
+    },
+    {
+      "id": "marseille",
+      "total": 29,
+      "items": [
+        {
+          "labelAr": "دوري أبطال أوروبا",
+          "count": 1,
+          "urls": [
+            "https://www.om.fr/en/history-trophies"
+          ]
+        },
+        {
+          "labelAr": "الدوري الفرنسي (الدرجة الأولى)",
+          "count": 11,
+          "urls": [
+            "https://www.om.fr/en/history-trophies"
+          ]
+        },
+        {
+          "labelAr": "كأس فرنسا",
+          "count": 10,
+          "urls": [
+            "https://www.om.fr/en/history-trophies"
+          ]
+        },
+        {
+          "labelAr": "كأس الرابطة الفرنسية",
+          "count": 3,
+          "urls": [
+            "https://www.om.fr/en/history-trophies"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الفرنسي (تروفي دي شامبيون)",
+          "count": 3,
+          "urls": [
+            "https://www.om.fr/en/history-trophies"
+          ]
+        },
+        {
+          "labelAr": "كأس إنترتوتو",
+          "count": 1,
+          "urls": [
+            "https://www.om.fr/en/history-trophies"
+          ]
+        }
+      ],
+      "noteAr": "الأعداد من قائمة ألقاب النادي الرسمية؛ لقب الدوري 11 عند النادي و9 عند ترانسفرماركت."
     }
   ]
 }

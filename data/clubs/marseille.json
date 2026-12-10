@@ -1,0 +1,458 @@
+{
+  "id": "marseille",
+  "nameAr": "مارسيليا",
+  "nameEn": "Olympique de Marseille",
+  "leagueAr": "فرنسا",
+  "checkedAt": "2026-12-10T11:15:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "عدد ألقاب الدوري: النادي بيعد 11 وترانسفرماركت بيعد 9؛ الصفحة بتعرض رقم النادي وبتذكر الخلاف.",
+    "ترانسفرماركت بيعد كمان لقب دوري الدرجة التانية (1) والنادي مش مدرجه في صفحة ألقابه، فمش محسوب هنا.",
+    "صفحة النادي الرسمية بتعرض الرقم 42 للاعبين (بيزهاف وكاميسوكو)، فسيبنا الرقم لبيزهاف وحطيناه فاضي لكاميسوكو لحد ما يتأكد من مصدر تاني.",
+    "الأكثر تتويجا بين لاعبي النادي غير موثق بمصدر يحسمه.",
+    "قائمة الهدافين من ترانسفرماركت، وتشمل مباريات رسمية بس؛ مفيش تاريخ تحديث معلن على الصفحة."
+  ],
+  "history": {
+    "textAr": "مارسيليا اتأسس سنة 1899 على إيد رينيه دوفور دو مونتميراي، حسب الموقع الرسمي. النادي بيعد في قائمته الرسمية 11 لقب دوري فرنسي (أولها 1929 وآخرها 2010)، و10 كؤوس فرنسا، و3 كؤوس رابطة، و3 كؤوس سوبر، وكأس إنترتوتو 2005. أكبر لقب في تاريخه هو دوري أبطال أوروبا سنة 1993. آخر بطولة كسبها كانت كأس الرابطة سنة 2012. ترانسفرماركت بيعد ألقاب الدوري 9 بدل 11، والفرق في طريقة عد الألقاب القديمة، والرقمين مذكورين هنا.",
+    "sourceIds": [
+      "honors",
+      "wiki"
+    ]
+  },
+  "honors": {
+    "scopeAr": "ألقاب الفريق الأول للرجال كما يعرضها الموقع الرسمي للنادي بمواسمها.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "دوري أبطال أوروبا",
+        "count": 1,
+        "seasons": [
+          "1992/1993"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الفرنسي (الدرجة الأولى)",
+        "count": 11,
+        "seasons": [
+          "1929",
+          "1937",
+          "1948",
+          "1971",
+          "1972",
+          "1989",
+          "1990",
+          "1991",
+          "1992",
+          "1993",
+          "2010"
+        ],
+        "noteAr": "النادي بيعد 11 لقب في قائمته الرسمية؛ ترانسفرماركت بيعد 9، والفرق في طريقة عد الألقاب القديمة.",
+        "sourceIds": [
+          "honors",
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس فرنسا",
+        "count": 10,
+        "seasons": [
+          "1924",
+          "1926",
+          "1927",
+          "1935",
+          "1938",
+          "1943",
+          "1969",
+          "1972",
+          "1976",
+          "1989"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس الرابطة الفرنسية",
+        "count": 3,
+        "seasons": [
+          "2010",
+          "2011",
+          "2012"
+        ],
+        "noteAr": "بطولة متوقفة.",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الفرنسي (تروفي دي شامبيون)",
+        "count": 3,
+        "seasons": [
+          "1971",
+          "2010",
+          "2011"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors"
+        ]
+      },
+      {
+        "competitionAr": "كأس إنترتوتو",
+        "count": 1,
+        "seasons": [
+          "2005"
+        ],
+        "noteAr": "بطولة يويفا متوقفة.",
+        "sourceIds": [
+          "honors"
+        ]
+      }
+    ],
+    "noteAr": "مجموع الصفوف 29 لقب حسب قائمة النادي."
+  },
+  "topScorers": {
+    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في المباريات الرسمية بحسب المرجع.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "جونار أندرسون",
+        "nameEn": "Gunnar Andersson",
+        "goals": 194,
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "يوسيب سكوبلار",
+        "nameEn": "Josip Skoblar",
+        "goals": 185,
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "جان بيير بابان",
+        "nameEn": "Jean-Pierre Papin",
+        "goals": 182,
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "مامادو نيانج",
+        "nameEn": "Mamadou Niang",
+        "goals": 100,
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "جوزيف ييجبا مايا",
+        "nameEn": "Joseph Yegba Maya",
+        "goals": 88,
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "فلوريان توفان",
+        "nameEn": "Florian Thauvin",
+        "goals": 86,
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "ديميتري باييت",
+        "nameEn": "Dimitri Payet",
+        "goals": 78,
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "أندريه بيير جينياك",
+        "nameEn": "André-Pierre Gignac",
+        "goals": 77,
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "مارك باسكال",
+        "nameEn": "Marc Pascal",
+        "goals": 72,
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "توني كاسكارينو",
+        "nameEn": "Tony Cascarino",
+        "goals": 70,
+        "sourceIds": [
+          "tm"
+        ]
+      }
+    ],
+    "noteAr": "الأرقام من جدول ترانسفرماركت للهدافين التاريخيين؛ أول رقم (194) متأكد كمان من ويكيبيديا الفرنسية."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-12-06",
+    "competitionAr": "الدوري الفرنسي (الجولة 13)",
+    "homeTeamAr": "مارسيليا",
+    "awayTeamAr": "نيس",
+    "homeScore": 1,
+    "awayScore": 0,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "بيير إميل هويبييرج سجل هدف الفوز في الدقيقة 90+4 بتسديدة من 25 متر في المقص الأيمن. نيس كان سجل عن طريق واهي في الدقيقة 57 بس الهدف اتلغى بداعي التسلل. نتيجة مسجلة وقت الفحص وليست تحديثا حيا.",
+    "sourceIds": [
+      "nice",
+      "franceinfo"
+    ],
+    "checkedAt": "2026-12-10T11:15:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "كأس الرابطة الفرنسية",
+    "season": "2011/2012",
+    "wonOn": null,
+    "noteAr": "آخر لقب في قائمة النادي الرسمية (2012)، ومفيش تاريخ محدد للنهائي في المصدر اللي قريته.",
+    "sourceIds": [
+      "honors"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-10",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "squad",
+      "title": "OM.FR: Équipe première",
+      "url": "https://www.om.fr/fr/equipe/hommes",
+      "publisher": "Olympique de Marseille",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T11:15:00+02:00",
+      "noteAr": "صفحة الفريق الرسمية؛ الأسماء والأرقام والمراكز كما تعرضها."
+    },
+    {
+      "id": "honors",
+      "title": "OM.FR: History and honours",
+      "url": "https://www.om.fr/en/history-trophies",
+      "publisher": "Olympique de Marseille",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T11:15:00+02:00",
+      "noteAr": "قائمة ألقاب النادي بمواسمها كما يعرضها الموقع الرسمي."
+    },
+    {
+      "id": "tm",
+      "title": "Olympique Marseille: Record goal scorers",
+      "url": "https://www.transfermarkt.com/olympique-marseille/topTorschuetzen/verein/244",
+      "publisher": "Transfermarkt",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T11:15:00+02:00",
+      "noteAr": "جدول الهدافين التاريخيين، ومعه عدد ألقاب الدوري اللي بيعدها الموقع (9)."
+    },
+    {
+      "id": "wiki",
+      "title": "Olympique de Marseille — Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Olympique_de_Marseille",
+      "publisher": "Wikipédia (FR)",
+      "kind": "reference",
+      "publishedOn": "2026-12-01",
+      "checkedAt": "2026-12-10T11:15:00+02:00",
+      "noteAr": "التأسيس 1899 ومعلومة الهداف التاريخي (194 هدف)."
+    },
+    {
+      "id": "nice",
+      "title": "Défaite cruelle à Marseille (1-0)",
+      "url": "https://www.ogcnice.com/fr/resume/131222/defaite-cruelle-a-marseille-1-0.html",
+      "publisher": "OGC Nice",
+      "kind": "official",
+      "publishedOn": "2026-12-06",
+      "checkedAt": "2026-12-10T11:15:00+02:00",
+      "noteAr": "تقرير الماتش من موقع نيس: هدف الفوز وهدف واهي الملغي."
+    },
+    {
+      "id": "franceinfo",
+      "title": "Ligue 1 : l'OM grimpe à la deuxième place en battant Nice dans le temps additionnel",
+      "url": "https://www.franceinfo.fr/sports/foot/om/ligue-1-l-om-grimpe-a-la-deuxieme-place-en-battant-nice-dans-le-temps-additionnel_8317527.html",
+      "publisher": "franceinfo",
+      "kind": "media",
+      "publishedOn": "2026-12-06",
+      "checkedAt": "2026-12-10T11:15:00+02:00",
+      "noteAr": "تأكيد النتيجة والترتيب بعد الجولة."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-10T11:15:00+02:00",
+    "scopeAr": "قائمة الفريق الأول للرجال كما تعرضها صفحة النادي الرسمية؛ الأرقام والمراكز زي ما هي عليها.",
+    "sourceIds": [
+      "squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Jeffrey de Lange",
+        "number": 1,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Jelle Van Neck",
+        "number": 40,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Ibrahim Gomis",
+        "number": 41,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Théo Vermot",
+        "number": 92,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Conrad Jaden Egan-Riley",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Derek Cornelius",
+        "number": 13,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Bamo Meïté",
+        "number": 18,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Nayef Aguerd",
+        "number": 21,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Timothy Weah",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Ulisses Garcia",
+        "number": 25,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Emerson Palmieri",
+        "number": 33,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Kelyann Bezahaf",
+        "number": 42,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Alexi Koum",
+        "number": 46,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Tochukwu Nnadi",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Angel Gomes",
+        "number": 7,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Himad Abdelli",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Geoffrey Kondogbia",
+        "number": 19,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Pierre-Emile Højbjerg",
+        "number": 23,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nouhoum Kamissoko",
+        "number": null,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Amine Harit",
+        "number": 77,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Amine Gouiri",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Neal Maupay",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Igor Paixão",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Faris Moumbagna",
+        "number": 29,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Tadjidine Mmadi",
+        "number": 43,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Keyliane Abdallah",
+        "number": 48,
+        "positionAr": "مهاجم"
+      }
+    ]
+  }
+}
