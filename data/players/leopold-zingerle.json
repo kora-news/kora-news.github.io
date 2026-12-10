@@ -1,0 +1,100 @@
+{
+  "id": "leopold-zingerle",
+  "nameAr": "ليوبولد تسينغيرله",
+  "nameEn": "Leopold Zingerle",
+  "squadName": "Leopold Zingerle",
+  "clubId": "leipzig",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-10T11:17:55+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلايبزيغ وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "لايبزيغ: قائمة الفريق الأول 2026/27",
+      "url": "https://rbleipzig.com/en/teams/mens"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Leopold Zingerle",
+      "url": "https://en.wikipedia.org/wiki/Leopold_Zingerle"
+    }
+  ],
+  "nationalityAr": "ألماني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "ألماني، حارس مرمى. انضم إلى لايبزيغ في 2023 قادمًا من بادربورن.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2012 إلى 2015",
+      "clubAr": "بايرن ميونخ ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2014 إلى 2015",
+      "clubAr": "بايرن ميونخ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 إلى 2016",
+      "clubAr": "غرويتر فورت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 إلى 2016",
+      "clubAr": "غرويتر فورت ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2016 إلى 2017",
+      "clubAr": "ماغديبورغ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2017 إلى 2023",
+      "clubAr": "بادربورن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 حتى الآن",
+      "clubAr": "لايبزيغ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:17:55+02:00"
+  },
+  "birthDate": "1994-04-10"
+}

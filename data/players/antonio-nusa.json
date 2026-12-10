@@ -1,0 +1,73 @@
+{
+  "id": "antonio-nusa",
+  "nameAr": "أنطونيو نوسا",
+  "nameEn": "Antonio Nusa",
+  "squadName": "Antonio Nusa",
+  "clubId": "leipzig",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T11:17:55+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلايبزيغ وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "لايبزيغ: قائمة الفريق الأول 2026/27",
+      "url": "https://rbleipzig.com/en/teams/mens"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Antonio Nusa",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Nusa"
+    }
+  ],
+  "nationalityAr": "نرويجي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "نرويجي، مهاجم. انضم إلى لايبزيغ في 2024 قادمًا من كلوب إن إكس تي.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2020 إلى 2021",
+      "clubAr": "ستابيك",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2024",
+      "clubAr": "كلوب بروج",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 إلى 2023",
+      "clubAr": "كلوب إن إكس تي",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "لايبزيغ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:17:55+02:00"
+  },
+  "birthDate": "2005-04-17"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "david-raum",
+  "nameAr": "ديفيد راوم",
+  "nameEn": "David Raum",
+  "squadName": "David Raum",
+  "clubId": "leipzig",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T11:17:55+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلايبزيغ وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "لايبزيغ: قائمة الفريق الأول 2026/27",
+      "url": "https://rbleipzig.com/en/teams/mens"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: David Raum",
+      "url": "https://en.wikipedia.org/wiki/David_Raum"
+    }
+  ],
+  "nationalityAr": "ألماني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "ألماني، مدافع. انضم إلى لايبزيغ في 2022 قادمًا من هوفنهايم.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2016 إلى 2019",
+      "clubAr": "غرويتر فورت ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2016 إلى 2021",
+      "clubAr": "غرويتر فورت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "هوفنهايم",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2022 حتى الآن",
+      "clubAr": "لايبزيغ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:17:55+02:00"
+  },
+  "birthDate": "1998-04-22"
+}

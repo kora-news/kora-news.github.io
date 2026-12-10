@@ -1,0 +1,73 @@
+{
+  "id": "lukas-klostermann",
+  "nameAr": "لوكاس كلوسترمان",
+  "nameEn": "Lukas Klostermann",
+  "squadName": "Lukas Klostermann",
+  "clubId": "leipzig",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T11:17:55+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلايبزيغ وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "لايبزيغ: قائمة الفريق الأول 2026/27",
+      "url": "https://rbleipzig.com/en/teams/mens"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Lukas Klostermann",
+      "url": "https://en.wikipedia.org/wiki/Lukas_Klostermann"
+    }
+  ],
+  "nationalityAr": "ألماني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "ألماني، مدافع. انضم إلى لايبزيغ في 2014 قادمًا من بوخوم.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "في 2014",
+      "clubAr": "بوخوم ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2014",
+      "clubAr": "بوخوم",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2014",
+      "clubAr": "لايبزيغ ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2014 حتى الآن",
+      "clubAr": "لايبزيغ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:17:55+02:00"
+  },
+  "birthDate": "1996-06-03"
+}

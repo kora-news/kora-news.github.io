@@ -1,0 +1,64 @@
+{
+  "id": "willi-orban",
+  "nameAr": "فيلي أوربان",
+  "nameEn": "Willi Orbán",
+  "squadName": "Willi Orbán",
+  "clubId": "leipzig",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T11:17:55+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلايبزيغ وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "لايبزيغ: قائمة الفريق الأول 2026/27",
+      "url": "https://rbleipzig.com/en/teams/mens"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Willi Orbán",
+      "url": "https://en.wikipedia.org/wiki/Willi_Orb%C3%A1n"
+    }
+  ],
+  "nationalityAr": "هنغاري",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "هنغاري، مدافع. انضم إلى لايبزيغ في 2015 قادمًا من كايزرسلاوترن.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2011 إلى 2013",
+      "clubAr": "كايزرسلاوترن ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2011 إلى 2015",
+      "clubAr": "كايزرسلاوترن",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 حتى الآن",
+      "clubAr": "لايبزيغ",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:17:55+02:00"
+  },
+  "birthDate": "1992-11-03"
+}

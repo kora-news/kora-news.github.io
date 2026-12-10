@@ -358,7 +358,9 @@
       {
         "nameEn": "Brajan Gruda",
         "number": null,
-        "positionAr": "لاعب وسط"
+        "positionAr": "لاعب وسط",
+        "profileClubId": "leipzig",
+        "loanNoteAr": "معار إلى لايبزيغ"
       }
     ]
   },

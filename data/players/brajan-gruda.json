@@ -3,92 +3,19 @@
   "nameAr": "برايان غرودا",
   "nameEn": "Brajan Gruda",
   "squadName": "Brajan Gruda",
-  "clubId": "brighton",
-  "birthDate": "2004-05-31",
-  "nationalityAr": "ألماني",
+  "clubId": "leipzig",
   "positionAr": "لاعب وسط",
-  "checkedAt": "2026-11-29T11:30:23+02:00",
-  "sourceIds": [
-    "squad",
-    "wiki"
-  ],
-  "statusAr": "ضمن قائمة الفريق الأول الحالية لـبرايتون وفق قائمة الدوري الإنجليزي الممتاز.",
-  "summaryAr": "لاعب وسط ألماني، من مواليد 2004. بدأ مسيرته في شباير. مرّ بعدها بماينتس 05 وبرايتون أند هوف ألبيون. يلعب لدى برايتون منذ 2024.",
-  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
-  "career": [
-    {
-      "whenAr": "2010–2015",
-      "clubAr": "شباير",
-      "typeAr": "ناشئون",
-      "textAr": "تدرج في صفوف الناشئين مع شباير.",
-      "sourceIds": [
-        "wiki"
-      ]
-    },
-    {
-      "whenAr": "2015–2018",
-      "clubAr": "كارلسروه",
-      "typeAr": "ناشئون",
-      "textAr": "تدرج في صفوف الناشئين مع كارلسروه.",
-      "sourceIds": [
-        "wiki"
-      ]
-    },
-    {
-      "whenAr": "2018–2023",
-      "clubAr": "ماينتس 05",
-      "typeAr": "ناشئون",
-      "textAr": "تدرج في صفوف الناشئين مع ماينتس 05.",
-      "sourceIds": [
-        "wiki"
-      ]
-    },
-    {
-      "whenAr": "2023–2024",
-      "clubAr": "ماينتس 05",
-      "typeAr": "فريق أول",
-      "textAr": "محطة في مسيرة اللاعب مع ماينتس 05.",
-      "sourceIds": [
-        "wiki"
-      ]
-    },
-    {
-      "whenAr": "منذ 2024",
-      "clubAr": "برايتون أند هوف ألبيون",
-      "typeAr": "فريق أول",
-      "textAr": "محطة في مسيرة اللاعب مع برايتون أند هوف ألبيون.",
-      "sourceIds": [
-        "wiki"
-      ]
-    },
-    {
-      "whenAr": "2026",
-      "clubAr": "آر بي لايبزيغ",
-      "typeAr": "إعارة",
-      "textAr": "قضى فترة إعارة مع آر بي لايبزيغ.",
-      "sourceIds": [
-        "wiki"
-      ]
-    },
-    {
-      "whenAr": "منذ 2026",
-      "clubAr": "آر بي لايبزيغ",
-      "typeAr": "إعارة",
-      "textAr": "قضى فترة إعارة مع آر بي لايبزيغ.",
-      "sourceIds": [
-        "wiki"
-      ]
-    }
-  ],
+  "checkedAt": "2026-12-10T11:17:55+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلايبزيغ وفق قائمة النادي الرسمية، وهو معار من برايتون.",
   "sources": [
     {
       "id": "squad",
-      "title": "الفريق الأول في سجل الدوري الإنجليزي الممتاز 2026/27",
-      "url": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview"
+      "title": "لايبزيغ: قائمة الفريق الأول 2026/27",
+      "url": "https://rbleipzig.com/en/teams/mens"
     },
     {
       "id": "wiki",
-      "title": "ويكيبيديا: سيرة اللاعب وتسلسل الأندية",
+      "title": "ويكيبيديا الإنجليزية: Brajan Gruda",
       "url": "https://en.wikipedia.org/wiki/Brajan_Gruda"
     },
     {
@@ -97,6 +24,57 @@
       "url": "https://www.premierleague.com/stats"
     }
   ],
+  "nationalityAr": "ألماني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "ألماني، لاعب وسط. وصل إلى لايبزيغ معارًا في 2026، وكانت محطته السابقة برايتون.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
+  "career": [
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "ماينز",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "برايتون",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2026",
+      "clubAr": "لايبزيغ",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "لايبزيغ",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:17:55+02:00"
+  },
+  "birthDate": "2004-05-31",
   "stats": [
     {
       "competitionAr": "الدوري الإنجليزي الممتاز",
@@ -112,10 +90,5 @@
       ],
       "noteAr": "أرقام الدوري الإنجليزي الممتاز فقط، موسم 2026/27، حتى مباراة نوتنغهام فورست في 5 ديسمبر 2026. لا تشمل الكؤوس أو أوروبا أو المنتخب."
     }
-  ],
-  "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-11-29T11:30:23+02:00"
-  }
+  ]
 }

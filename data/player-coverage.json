@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
   "targetCount": 1019,
-  "profileCount": 989,
+  "profileCount": 1017,
   "players": [
     {
       "clubId": "ac-milan",
@@ -3321,9 +3321,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "brajan-gruda",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "profileId": null,
+      "profileStatus": "research-pending",
+      "photoStatus": "research-pending"
     },
     {
       "clubId": "chelsea",
@@ -6566,9 +6566,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "orjan-nyland",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6577,9 +6577,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "leopold-zingerle",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6588,9 +6588,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "maarten-vandevoordt",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6599,9 +6599,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "abdoul-kone",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6610,9 +6610,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "maxime-esteve",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6621,9 +6621,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "willi-orban",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6632,9 +6632,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "lukas-klostermann",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6643,9 +6643,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ridle-baku",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6654,9 +6654,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "david-raum",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6665,9 +6665,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "castello-jr-lukeba",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6676,9 +6676,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "max-finkgrafe",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6687,9 +6687,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "benjamin-henrichs",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6698,9 +6698,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ezechiel-banzuzi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6709,9 +6709,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "assan-ouedraogo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6720,9 +6720,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "brajan-gruda",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6731,9 +6731,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nicolas-seiwald",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6742,9 +6742,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "christoph-baumgartner",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6753,9 +6753,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "rocco-reitz",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6764,9 +6764,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "neil-el-aynaoui",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6775,9 +6775,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "andrija-maksimovic",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6786,9 +6786,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "benno-kaltefleiter",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6797,9 +6797,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "viggo-gebel",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6808,9 +6808,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "antonio-nusa",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6819,9 +6819,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "marc-guiu",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6830,9 +6830,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "johan-bakayoko",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6841,9 +6841,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tidiam-gomis",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6852,9 +6852,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "christopher-nkunku",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6863,9 +6863,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "romulo-cardoso",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leipzig",
@@ -6874,9 +6874,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://rbleipzig.com/en/teams/mens",
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "samba-konate",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "liverpool",

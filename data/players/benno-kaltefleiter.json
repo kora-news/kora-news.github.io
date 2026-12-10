@@ -1,0 +1,39 @@
+{
+  "id": "benno-kaltefleiter",
+  "nameAr": "بينو كالتيفلايتر",
+  "nameEn": "Benno Kaltefleiter",
+  "squadName": "Benno Kaltefleiter",
+  "clubId": "leipzig",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-10T11:17:55+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـلايبزيغ وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "لايبزيغ: قائمة الفريق الأول 2026/27",
+      "url": "https://rbleipzig.com/en/teams/mens"
+    }
+  ],
+  "nationalityAr": "ألماني",
+  "sourceIds": [
+    "squad"
+  ],
+  "summaryAr": "ألماني، لاعب وسط. ضمن قائمة لايبزيغ الرسمية لموسم 2026/27، ولا يتوفر سجل مسيرة موثق، فلا نضيف محطات غير مؤكدة.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا لأن المصدر لا يحدد المسابقات ولا تاريخ التغطية.",
+  "career": [
+    {
+      "whenAr": "2026/27",
+      "clubAr": "لايبزيغ",
+      "typeAr": "قائمة الفريق الأول",
+      "textAr": "ضمن قائمة النادي الرسمية للموسم.",
+      "sourceIds": [
+        "squad"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:17:55+02:00"
+  }
+}
