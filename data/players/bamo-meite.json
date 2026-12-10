@@ -1,0 +1,109 @@
+{
+  "id": "bamo-meite",
+  "nameAr": "بامو مييتي",
+  "nameEn": "Bamo Meïté",
+  "squadName": "Bamo Meïté",
+  "clubId": "marseille",
+  "positionAr": "مدافع",
+  "checkedAt": "2026-12-10T11:12:15+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـمارسيليا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "مارسيليا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.om.fr/fr/equipe/hommes"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Bamo Meïté",
+      "url": "https://en.wikipedia.org/wiki/Bamo_Me%C3%AFt%C3%A9"
+    }
+  ],
+  "nationalityAr": "إيفواري",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "إيفواري، مدافع. وصل إلى مارسيليا معارًا في 2023 من لوريان ثم انتقل نهائيًا.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2019 إلى 2020",
+      "clubAr": "لافال ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2020 إلى 2021",
+      "clubAr": "لافال",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "لوريان ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "لوريان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "مارسيليا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "مارسيليا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "في 2025",
+      "clubAr": "مونبلييه",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 إلى 2026",
+      "clubAr": "لوريان",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:12:15+02:00"
+  },
+  "birthDate": "2001-12-03"
+}

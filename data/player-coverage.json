@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
   "targetCount": 990,
-  "profileCount": 963,
+  "profileCount": 989,
   "players": [
     {
       "clubId": "ac-milan",
@@ -7523,9 +7523,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jeffrey-de-lange",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7534,9 +7534,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "jelle-van-neck",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7545,9 +7545,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ibrahim-gomis",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7556,9 +7556,9 @@
       "positionAr": "حارس مرمى",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "theo-vermot",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7567,9 +7567,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "conrad-jaden-egan-riley",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7578,9 +7578,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "derek-cornelius",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7589,9 +7589,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "bamo-meite",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7600,9 +7600,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nayef-aguerd",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7611,9 +7611,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "timothy-weah",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7622,9 +7622,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "ulisses-garcia",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7633,9 +7633,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "emerson-palmieri",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7644,9 +7644,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "kelyann-bezahaf",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7655,9 +7655,9 @@
       "positionAr": "مدافع",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "alexi-koum",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7666,9 +7666,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tochukwu-nnadi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7677,9 +7677,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "angel-gomes",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7688,9 +7688,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "himad-abdelli",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7699,9 +7699,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "geoffrey-kondogbia",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7710,9 +7710,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "pierre-emile-hojbjerg",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7721,9 +7721,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "nouhoum-kamissoko",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7732,9 +7732,9 @@
       "positionAr": "لاعب وسط",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "amine-harit",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7743,9 +7743,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "amine-gouiri",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7754,9 +7754,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "neal-maupay",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7765,9 +7765,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "igor-paixao",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7776,9 +7776,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "faris-moumbagna",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7787,9 +7787,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "tadjidine-mmadi",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "marseille",
@@ -7798,9 +7798,9 @@
       "positionAr": "مهاجم",
       "squadSource": "https://www.om.fr/fr/equipe/hommes",
       "rosterCheckedAt": "2026-12-10T11:15:00+02:00",
-      "profileId": null,
-      "profileStatus": "research-pending",
-      "photoStatus": "research-pending"
+      "profileId": "keyliane-abdallah",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "napoli",

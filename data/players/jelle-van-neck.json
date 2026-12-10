@@ -1,0 +1,46 @@
+{
+  "id": "jelle-van-neck",
+  "nameAr": "ييل فان نيك",
+  "nameEn": "Jelle Van Neck",
+  "squadName": "Jelle Van Neck",
+  "clubId": "marseille",
+  "positionAr": "حارس مرمى",
+  "checkedAt": "2026-12-10T11:12:15+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـمارسيليا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "مارسيليا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.om.fr/fr/equipe/hommes"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Jelle Van Neck",
+      "url": "https://en.wikipedia.org/wiki/Jelle_Van_Neck"
+    }
+  ],
+  "nationalityAr": "بلجيكي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "بلجيكي، حارس مرمى. خرّجته أكاديمية مارسيليا وهو ضمن الفريق الأول.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2022 حتى الآن",
+      "clubAr": "مارسيليا ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:12:15+02:00"
+  },
+  "birthDate": "2004-03-07"
+}

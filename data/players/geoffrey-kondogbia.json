@@ -1,0 +1,118 @@
+{
+  "id": "geoffrey-kondogbia",
+  "nameAr": "جيفري كوندوغبيا",
+  "nameEn": "Geoffrey Kondogbia",
+  "squadName": "Geoffrey Kondogbia",
+  "clubId": "marseille",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-10T11:12:15+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـمارسيليا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "مارسيليا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.om.fr/fr/equipe/hommes"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Geoffrey Kondogbia",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Kondogbia"
+    }
+  ],
+  "nationalityAr": "إفريقي وسطي",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "إفريقي وسطي، لاعب وسط. انضم إلى مارسيليا في 2023 قادمًا من أتلتيكو مدريد.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2010 إلى 2011",
+      "clubAr": "لانس ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2010 إلى 2012",
+      "clubAr": "لانس",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2012 إلى 2013",
+      "clubAr": "إشبيلية",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2013 إلى 2015",
+      "clubAr": "موناكو",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2015 إلى 2018",
+      "clubAr": "إنتر ميلان",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2017 إلى 2018",
+      "clubAr": "فالنسيا",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2018 إلى 2020",
+      "clubAr": "فالنسيا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2020 إلى 2023",
+      "clubAr": "أتلتيكو مدريد",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 حتى الآن",
+      "clubAr": "مارسيليا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:12:15+02:00"
+  },
+  "birthDate": "1993-02-15"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "tochukwu-nnadi",
+  "nameAr": "توتشوكو نادي",
+  "nameEn": "Tochukwu Nnadi",
+  "squadName": "Tochukwu Nnadi",
+  "clubId": "marseille",
+  "positionAr": "لاعب وسط",
+  "checkedAt": "2026-12-10T11:12:15+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـمارسيليا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "مارسيليا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.om.fr/fr/equipe/hommes"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Tochukwu Nnadi",
+      "url": "https://en.wikipedia.org/wiki/Tochukwu_Nnadi"
+    }
+  ],
+  "nationalityAr": "نيجيري",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "نيجيري، لاعب وسط. انضم إلى مارسيليا في 2026 قادمًا من زولتي فاريغيم.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "بوتيف بلوفديف ب",
+      "typeAr": "فريق احتياطي",
+      "textAr": "لعب مع فريق الاحتياط.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2024",
+      "clubAr": "بوتيف بلوفديف",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 إلى 2026",
+      "clubAr": "زولتي فاريغيم",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2026 حتى الآن",
+      "clubAr": "مارسيليا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:12:15+02:00"
+  },
+  "birthDate": "2003-06-30"
+}

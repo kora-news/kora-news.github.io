@@ -1,0 +1,91 @@
+{
+  "id": "faris-moumbagna",
+  "nameAr": "فارس مومباغنا",
+  "nameEn": "Faris Moumbagna",
+  "squadName": "Faris Moumbagna",
+  "clubId": "marseille",
+  "positionAr": "مهاجم",
+  "checkedAt": "2026-12-10T11:12:15+02:00",
+  "statusAr": "ضمن الفريق الأول الحالي لـمارسيليا وفق قائمة النادي الرسمية.",
+  "sources": [
+    {
+      "id": "squad",
+      "title": "مارسيليا: قائمة الفريق الأول 2026/27",
+      "url": "https://www.om.fr/fr/equipe/hommes"
+    },
+    {
+      "id": "wiki",
+      "title": "ويكيبيديا الإنجليزية: Faris Moumbagna",
+      "url": "https://en.wikipedia.org/wiki/Faris_Moumbagna"
+    }
+  ],
+  "nationalityAr": "كاميروني",
+  "sourceIds": [
+    "squad",
+    "wiki"
+  ],
+  "summaryAr": "كاميروني، مهاجم. انضم إلى مارسيليا في 2024 قادمًا من بودو غليمت.",
+  "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا. لا نعرض إحصاءات الموسم هنا: لا يتوفر مصدر يحدد المسابقات وتاريخ تغطية الأرقام، ولا نخمن.",
+  "career": [
+    {
+      "whenAr": "من 2018 إلى 2019",
+      "clubAr": "بيثليهم ستيل",
+      "typeAr": "بداية المسيرة",
+      "textAr": "أول محطة موثقة في مسيرته.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2020 إلى 2023",
+      "clubAr": "كريستيانسوند",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2021 إلى 2022",
+      "clubAr": "سوندرياسكه",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2023 إلى 2024",
+      "clubAr": "بودو غليمت",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2024 حتى الآن",
+      "clubAr": "مارسيليا",
+      "typeAr": "انتقال دائم",
+      "textAr": "لعب له في هذه الفترة.",
+      "sourceIds": [
+        "wiki"
+      ]
+    },
+    {
+      "whenAr": "من 2025 إلى 2026",
+      "clubAr": "كريمونيزي",
+      "typeAr": "إعارة",
+      "textAr": "انتقل معارًا.",
+      "sourceIds": [
+        "wiki"
+      ]
+    }
+  ],
+  "photo": {
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-10T11:12:15+02:00"
+  },
+  "birthDate": "2000-07-01"
+}
