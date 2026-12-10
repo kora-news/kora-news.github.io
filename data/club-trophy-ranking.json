@@ -2112,6 +2112,41 @@
         }
       ],
       "noteAr": "12 لقب كبير حسب الموقع الرسمي وترانسفرماركت؛ ألقاب الدرجات الأدنى مش محسوبة."
+    },
+    {
+      "id": "stuttgart",
+      "total": 13,
+      "items": [
+        {
+          "labelAr": "الدوري الألماني",
+          "count": 5,
+          "urls": [
+            "https://www.transfermarkt.com/vfb-stuttgart/erfolge/verein/79"
+          ]
+        },
+        {
+          "labelAr": "كأس ألمانيا",
+          "count": 4,
+          "urls": [
+            "https://www.transfermarkt.com/vfb-stuttgart/erfolge/verein/79"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الألماني",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/vfb-stuttgart/erfolge/verein/79"
+          ]
+        },
+        {
+          "labelAr": "كأس إنترتوتو",
+          "count": 3,
+          "urls": [
+            "https://www.transfermarkt.com/vfb-stuttgart/erfolge/verein/79"
+          ]
+        }
+      ],
+      "noteAr": "13 لقب كبير حسب ترانسفرماركت؛ ألقاب الدرجات الأدنى والإقليمية مش محسوبة."
     }
   ]
 }
