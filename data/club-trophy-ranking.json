@@ -1874,6 +1874,83 @@
         }
       ],
       "noteAr": "الأعداد من صفحة الألقاب الرسمية؛ تستثني كأس أندلسيا الإقليمية."
+    },
+    {
+      "id": "psg",
+      "total": 61,
+      "items": [
+        {
+          "labelAr": "دوري أبطال أوروبا",
+          "count": 2,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس الكؤوس الأوروبية",
+          "count": 1,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الأوروبي",
+          "count": 2,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس الإنتركونتيننتال (فيفا)",
+          "count": 1,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        },
+        {
+          "labelAr": "الدوري الفرنسي (الدرجة الأولى)",
+          "count": 14,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس فرنسا",
+          "count": 16,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس الرابطة الفرنسية",
+          "count": 9,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الفرنسي (تروفي دي شامبيون)",
+          "count": 14,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        },
+        {
+          "labelAr": "دوري الدرجة الثانية الفرنسي",
+          "count": 1,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        },
+        {
+          "labelAr": "كأس إنترتوتو",
+          "count": 1,
+          "urls": [
+            "https://www.psg.fr/football-masculin/palmares"
+          ]
+        }
+      ],
+      "noteAr": "الأعداد من صفحة ألقاب النادي الرسمية، واللي بتعد 61 بطولة."
     }
   ]
 }

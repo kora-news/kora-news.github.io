@@ -1,0 +1,528 @@
+{
+  "id": "psg",
+  "nameAr": "باريس سان جيرمان",
+  "nameEn": "Paris Saint-Germain",
+  "leagueAr": "فرنسا",
+  "checkedAt": "2026-12-10T10:15:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "قائمة الهدافين التاريخيين من ويكيبيديا بتاريخ 18 يوليو 2024، ولم تُحدَّث بعدها.",
+    "الأكثر تتويجا بين لاعبي النادي غير موثق بمصدر يحسمه.",
+    "أرقام القمصان والمراكز زي ما هي على صفحة النادي الرسمية بالفرنسية، ولم تُقارن بصفحة تانية."
+  ],
+  "history": {
+    "textAr": "تأسس باريس سان جيرمان سنة 1970، وأول لقب في تاريخه كان بطولة «ناسيونال» (الدرجة التانية الفرنسية المعروفة دلوقتي بدوري الدرجة التانية) في 12 يونيو 1971، حسب صفحة ألقاب النادي اللي بتعد 61 بطولة رسمية للفريق الأول. النادي كسب كأس الكؤوس الأوروبية سنة 1996، ودوري أبطال أوروبا مرتين على التوالي 2025 و2026، وكأس السوبر الأوروبي 2025 و2026، وكأس الإنتركونتيننتال 2025. في موسم 2024/2025 عمل الثلاثية القارية (الدوري والكأس ودوري الأبطال) كأول نادي فرنسي يعملها، وبقى أول نادي فرنسي يكسب كأس السوبر الأوروبي وكأس الإنتركونتيننتال، وأول لقب عالمي للأندية في تاريخ الكرة الفرنسية (ويكيبيديا).",
+    "sourceIds": [
+      "honors",
+      "wiki"
+    ]
+  },
+  "honors": {
+    "scopeAr": "ألقاب الفريق الأول للرجال الوطنية والقارية والدولية كما تعدها صفحة ألقاب النادي الرسمية، بما فيها الدرجة التانية وكأس إنترتوتو.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "دوري أبطال أوروبا",
+        "count": 2,
+        "seasons": [
+          "2024/2025",
+          "2025/2026"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      },
+      {
+        "competitionAr": "كأس الكؤوس الأوروبية",
+        "count": 1,
+        "seasons": [
+          "1995/1996"
+        ],
+        "noteAr": "بطولة يويفا متوقفة.",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الأوروبي",
+        "count": 2,
+        "seasons": [
+          "2025",
+          "2026"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      },
+      {
+        "competitionAr": "كأس الإنتركونتيننتال (فيفا)",
+        "count": 1,
+        "seasons": [
+          "2025"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      },
+      {
+        "competitionAr": "الدوري الفرنسي (الدرجة الأولى)",
+        "count": 14,
+        "seasons": [
+          "1985/1986",
+          "1993/1994",
+          "2012/2013",
+          "2013/2014",
+          "2014/2015",
+          "2015/2016",
+          "2017/2018",
+          "2018/2019",
+          "2019/2020",
+          "2021/2022",
+          "2022/2023",
+          "2023/2024",
+          "2024/2025",
+          "2025/2026"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      },
+      {
+        "competitionAr": "كأس فرنسا",
+        "count": 16,
+        "seasons": [
+          "1981/1982",
+          "1982/1983",
+          "1992/1993",
+          "1994/1995",
+          "1997/1998",
+          "2003/2004",
+          "2005/2006",
+          "2009/2010",
+          "2014/2015",
+          "2015/2016",
+          "2016/2017",
+          "2017/2018",
+          "2019/2020",
+          "2020/2021",
+          "2023/2024",
+          "2024/2025"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      },
+      {
+        "competitionAr": "كأس الرابطة الفرنسية",
+        "count": 9,
+        "seasons": [
+          "1994/1995",
+          "1997/1998",
+          "2007/2008",
+          "2013/2014",
+          "2014/2015",
+          "2015/2016",
+          "2016/2017",
+          "2017/2018",
+          "2019/2020"
+        ],
+        "noteAr": "بطولة متوقفة.",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الفرنسي (تروفي دي شامبيون)",
+        "count": 14,
+        "seasons": [
+          "1995",
+          "1998",
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      },
+      {
+        "competitionAr": "دوري الدرجة الثانية الفرنسي",
+        "count": 1,
+        "seasons": [
+          "1970/1971"
+        ],
+        "noteAr": "الدرجة التانية، والنادي بيعدها في ألقابه الرسمية.",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      },
+      {
+        "competitionAr": "كأس إنترتوتو",
+        "count": 1,
+        "seasons": [
+          "2001"
+        ],
+        "noteAr": "بطولة يويفا متوقفة.",
+        "sourceIds": [
+          "honors",
+          "wiki"
+        ]
+      }
+    ],
+    "noteAr": "مجموع الصفوف 61 بطولة، وده نفس الرقم اللي بيعلنه النادي."
+  },
+  "topScorers": {
+    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في المباريات الرسمية بحسب المرجع.",
+    "asOf": "2024-07-18",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "كيليان مبابي",
+        "nameEn": "Kylian Mbappé",
+        "goals": 256,
+        "sourceIds": [
+          "wiki"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "إدينسون كافاني",
+        "nameEn": "Edinson Cavani",
+        "goals": 200,
+        "sourceIds": [
+          "wiki"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "زلاتان إبراهيموفيتش",
+        "nameEn": "Zlatan Ibrahimović",
+        "goals": 156,
+        "sourceIds": [
+          "wiki"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "نيمار",
+        "nameEn": "Neymar",
+        "goals": 118,
+        "sourceIds": [
+          "wiki"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "باوليتا",
+        "nameEn": "Pauleta",
+        "goals": 109,
+        "sourceIds": [
+          "wiki"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "دومينيك روشتو",
+        "nameEn": "Dominique Rocheteau",
+        "goals": 100,
+        "sourceIds": [
+          "wiki"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "مصطفى دحلب",
+        "nameEn": "Mustapha Dahleb",
+        "goals": 98,
+        "sourceIds": [
+          "wiki"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "فرانسوا إمبيليه",
+        "nameEn": "François M'Pelé",
+        "goals": 95,
+        "sourceIds": [
+          "wiki"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "أنخيل دي ماريا",
+        "nameEn": "Ángel Di María",
+        "goals": 92,
+        "sourceIds": [
+          "wiki"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "سافيت سوشيتش",
+        "nameEn": "Safet Sušić",
+        "goals": 85,
+        "sourceIds": [
+          "wiki"
+        ]
+      }
+    ],
+    "noteAr": "الأرقام حتى 18 يوليو 2024؛ لم تُحدث بعدها."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-12-08",
+    "competitionAr": "دوري أبطال أوروبا",
+    "homeTeamAr": "أستون فيلا",
+    "awayTeamAr": "باريس سان جيرمان",
+    "homeScore": 1,
+    "awayScore": 1,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "ليون جورتسكا سجل لأستون فيلا في الشوط الأول، وويليان باتشو عادل لباريس برأسية من عرضية فيتينيا في الدقيقة 88. نتيجة مسجلة وقت الفحص، وليست تحديثا حيا.",
+    "sourceIds": [
+      "villa",
+      "guardian"
+    ],
+    "checkedAt": "2026-12-10T10:15:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "كأس السوبر الأوروبي",
+    "season": "2026",
+    "wonOn": "2026-08-12",
+    "noteAr": "كسبها على أستون فيلا 2-1 في سالزبورج، ودي تاني كأس سوبر أوروبي على التوالي. وقبلها في نفس السنة كسب دوري أبطال أوروبا للمرة التانية على التوالي.",
+    "sourceIds": [
+      "supercup",
+      "honors"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-10",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "squad",
+      "title": "باريس سان جيرمان: قائمة الفريق الأول 2026/27",
+      "url": "https://www.psg.fr/football-masculin/effectif/season/2026-27",
+      "publisher": "Paris Saint-Germain",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T10:15:00+02:00",
+      "noteAr": "صفحة القائمة الرسمية بالنادي؛ الأرقام والمراكز والأسماء كما تعرضها."
+    },
+    {
+      "id": "honors",
+      "title": "باريس سان جيرمان: سجل الألقاب (بالماريه)",
+      "url": "https://www.psg.fr/football-masculin/palmares",
+      "publisher": "Paris Saint-Germain",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T10:15:00+02:00",
+      "noteAr": "صفحة الألقاب الرسمية؛ النادي يعد فيها 61 بطولة للفريق الأول."
+    },
+    {
+      "id": "wiki",
+      "title": "List of Paris Saint-Germain FC records and statistics",
+      "url": "https://en.wikipedia.org/wiki/List_of_Paris_Saint-Germain_FC_records_and_statistics",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "publishedOn": "2026-12-01",
+      "checkedAt": "2026-12-10T10:15:00+02:00",
+      "noteAr": "مرجع للهدافين التاريخيين وجدول الألقاب؛ جداول الهدافين مؤرخة 18 يوليو 2024."
+    },
+    {
+      "id": "villa",
+      "title": "Aston Villa 1-1 Paris Saint-Germain",
+      "url": "https://www.avfc.co.uk/news/2026/december/08/report-aston-villa-paris-saint-germain/",
+      "publisher": "Aston Villa",
+      "kind": "official",
+      "publishedOn": "2026-12-08",
+      "checkedAt": "2026-12-10T10:15:00+02:00",
+      "noteAr": "تقرير الماتش من موقع أستون فيلا: الهدفين وتوقيت التعادل."
+    },
+    {
+      "id": "guardian",
+      "title": "Willian Pacho rescues European champions PSG to force Aston Villa draw",
+      "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report",
+      "publisher": "The Guardian",
+      "kind": "media",
+      "publishedOn": "2026-12-08",
+      "checkedAt": "2026-12-10T10:15:00+02:00",
+      "noteAr": "تأكيد النتيجة من مصدر تانٍ."
+    },
+    {
+      "id": "supercup",
+      "title": "Paris Saint-Germain win the 2026 UEFA Super Cup",
+      "url": "https://www.psg.fr/en/content/paris-saint-germain-win-the-2026-uefa-super-cup",
+      "publisher": "Paris Saint-Germain",
+      "kind": "official",
+      "publishedOn": "2026-08-12",
+      "checkedAt": "2026-12-10T10:15:00+02:00",
+      "noteAr": "بيان النادي عن كأس السوبر الأوروبي 2026 في 12 أغسطس 2026 بسالزبورج."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-10T10:15:00+02:00",
+    "scopeAr": "قائمة الفريق الأول للرجال لموسم 2026/27 كما تعرضها صفحة النادي الرسمية؛ الأرقام والمراكز زي ما هي عليها.",
+    "sourceIds": [
+      "squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Achraf Hakimi",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Lucas Beraldo",
+        "number": 4,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Marquinhos",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Illia Zabarnyi",
+        "number": 6,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Khvicha Kvaratskhelia",
+        "number": 7,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Fabián Ruiz",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Ferran Torres",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Ousmane Dembélé",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Maghnes Akliouche",
+        "number": 11,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Lucas Digne",
+        "number": 12,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Désiré Doué",
+        "number": 14,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Alessandro Longoni",
+        "number": 16,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Vitinha",
+        "number": 17,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Lucas Hernández",
+        "number": 21,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Mika Godts",
+        "number": 22,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Senny Mayulu",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nuno Mendes",
+        "number": 25,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Dro Fernández",
+        "number": 27,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Lucas Chevalier",
+        "number": 30,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Warren Zaïre-Emery",
+        "number": 33,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Matvey Safonov",
+        "number": 39,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Quentin Ndjantou",
+        "number": 47,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Willian Pacho",
+        "number": 51,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "João Neves",
+        "number": 87,
+        "positionAr": "لاعب وسط"
+      }
+    ]
+  }
+}
