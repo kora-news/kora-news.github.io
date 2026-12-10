@@ -1,0 +1,424 @@
+{
+  "id": "nice",
+  "nameAr": "نيس",
+  "nameEn": "OGC Nice",
+  "leagueAr": "فرنسا",
+  "checkedAt": "2026-12-10T17:18:00+02:00",
+  "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
+  "unresolved": [
+    "لقب دوري الدرجة التانية (4 مرات) مذكور للمعلومة ومش محسوب في رقم الألقاب الكبيرة (8).",
+    "سنة تأسيس النادي مش مثبتة في المصادر اللي قريتها، فمش مكتوبة في الصفحة.",
+    "الأكثر تتويجا بين لاعبي النادي غير موثق بمصدر يحسمه.",
+    "قائمة الهدافين من ترانسفرماركت وبتشمل المباريات الرسمية بس؛ مفيش تاريخ تحديث معلن على الصفحة."
+  ],
+  "history": {
+    "textAr": "نيس كسب الدوري الفرنسي 4 مرات، كلها في الخمسينيات: 1951 و1952 و1956 و1959، وكأس فرنسا 3 مرات آخرها سنة 1997، وكأس السوبر الفرنسي موسم 1969/1970. في الدوري الفرنسي الموسم ده، خسر 0-1 من مارسيليا في الجولة 13 بهدف بيير إميل هويبييرج في الدقيقة 90+4، وهدف إيلي واهي العاشر الموسم ده اتلغى بداعي التسلل في الدقيقة 57.",
+    "sourceIds": [
+      "tm",
+      "ogcn"
+    ]
+  },
+  "honors": {
+    "scopeAr": "ألقاب الفريق الأول للرجال بمواسمها حسب جدول ألقاب ترانسفرماركت.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "competitionAr": "الدوري الفرنسي (الدرجة الأولى)",
+        "count": 4,
+        "seasons": [
+          "1950/1951",
+          "1951/1952",
+          "1955/1956",
+          "1958/1959"
+        ],
+        "noteAr": "كلها في الخمسينيات.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس فرنسا",
+        "count": 3,
+        "seasons": [
+          "1951/1952",
+          "1953/1954",
+          "1996/1997"
+        ],
+        "noteAr": "آخر لقب كبير للنادي.",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "كأس السوبر الفرنسي (تروفي دي شامبيون)",
+        "count": 1,
+        "seasons": [
+          "1969/1970"
+        ],
+        "noteAr": "",
+        "sourceIds": [
+          "tm"
+        ]
+      },
+      {
+        "competitionAr": "دوري الدرجة التانية",
+        "count": 4,
+        "seasons": [
+          "1947/1948",
+          "1964/1965",
+          "1969/1970",
+          "1993/1994"
+        ],
+        "noteAr": "لقب في درجة أدنى، ومش محسوب في رقم الألقاب الكبيرة.",
+        "sourceIds": [
+          "tm"
+        ]
+      }
+    ],
+    "noteAr": "8 ألقاب كبيرة (4 دوري + 3 كأس فرنسا + كأس سوبر)؛ لقب دوري الدرجة التانية مذكور للمعلومة بس."
+  },
+  "topScorers": {
+    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في المباريات الرسمية بحسب المرجع.",
+    "asOf": "2026-12-10",
+    "complete": true,
+    "items": [
+      {
+        "rank": 1,
+        "nameAr": "فيكتور نيرنبرغ",
+        "nameEn": "Victor Nurenberg",
+        "goals": 111,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 2,
+        "nameAr": "نيناد بيكوفيتش",
+        "nameEn": "Nenad Bjeković",
+        "goals": 108,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 3,
+        "nameAr": "شارلي لوبيه",
+        "nameEn": "Charly Loubet",
+        "goals": 86,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 4,
+        "nameAr": "هيكتور دي بورغوان",
+        "nameEn": "Héctor De Bourgoing",
+        "goals": 74,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 5,
+        "nameAr": "جاك فوا",
+        "nameEn": "Jacques Foix",
+        "goals": 74,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 6,
+        "nameAr": "جوزيف أويلاكي",
+        "nameEn": "Joseph Ujlaki",
+        "goals": 71,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 7,
+        "nameAr": "جان كورتوه",
+        "nameEn": "Jean Courteaux",
+        "goals": 57,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 8,
+        "nameAr": "عمر بارو",
+        "nameEn": "Omar Barrou",
+        "goals": 57,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 9,
+        "nameAr": "دانيال سانشيز",
+        "nameEn": "Daniel Sanchez",
+        "goals": 53,
+        "sourceIds": [
+          "scorers"
+        ]
+      },
+      {
+        "rank": 10,
+        "nameAr": "جاست فونتين",
+        "nameEn": "Just Fontaine",
+        "goals": 51,
+        "sourceIds": [
+          "scorers"
+        ]
+      }
+    ],
+    "noteAr": "الأرقام من جدول ترانسفرماركت للهدافين التاريخيين للنادي."
+  },
+  "latestResult": {
+    "status": "verified",
+    "playedOn": "2026-12-06",
+    "competitionAr": "الدوري الفرنسي (الجولة 13)",
+    "homeTeamAr": "مارسيليا",
+    "awayTeamAr": "نيس",
+    "homeScore": 1,
+    "awayScore": 0,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "بيير إميل هويبييرج سجل هدف الفوز في الدقيقة 90+4 بتسديدة من 25 متر في المقص الأيمن، والحارس يفهان ديوф توقف عن اللعب ظنا منه إن فيه خطأ على هشام بوداوي، والحكم والفار ما حسبوهاش. هدف إيلي واهي العاشر الموسم ده اتلغى بداعي التسلل الدقيق في الدقيقة 57 بعد ركنية من غوتييه هاين. نتيجة مسجلة وقت الفحص وليست تحديثا حيا.",
+    "sourceIds": [
+      "ogcn",
+      "franceinfo"
+    ],
+    "checkedAt": "2026-12-10T17:18:00+02:00"
+  },
+  "latestTrophy": {
+    "status": "verified",
+    "competitionAr": "كأس فرنسا",
+    "season": "1996/1997",
+    "wonOn": null,
+    "noteAr": "آخر لقب في جدول ألقاب النادي؛ مفيش تاريخ نهائي محدد في المصدر اللي قريته.",
+    "sourceIds": [
+      "tm"
+    ]
+  },
+  "mostDecorated": {
+    "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
+    "asOf": "2026-12-10",
+    "status": "unresolved",
+    "items": [],
+    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+  },
+  "crest": {
+    "status": "rights-review",
+    "noteAr": "الشعار علامة تخص النادي ولم يُحسم ترخيص نشره بعد، فتظهر الصفحة بلا شعار."
+  },
+  "sources": [
+    {
+      "id": "squad",
+      "title": "OGC Nice: Effectif 2026-2027",
+      "url": "https://www.ogcnice.com/fr/f/equipes/2026-2027/equipe-pro",
+      "publisher": "OGC Nice",
+      "kind": "official",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T17:18:00+02:00",
+      "noteAr": "صفحة القائمة الرسمية على موقع النادي؛ الأسماء والأرقام والمراكز زي ما بتعرضها."
+    },
+    {
+      "id": "tm",
+      "title": "OGC Nice: Club achievements",
+      "url": "https://www.transfermarkt.com/ogc-nice/erfolge/verein/417",
+      "publisher": "Transfermarkt",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T17:18:00+02:00",
+      "noteAr": "ألقاب النادي بمواسمها."
+    },
+    {
+      "id": "scorers",
+      "title": "OGC Nice: Record goal scorers",
+      "url": "https://www.transfermarkt.com/ogc-nice/topTorschuetzen/verein/417",
+      "publisher": "Transfermarkt",
+      "kind": "reference",
+      "publishedOn": null,
+      "checkedAt": "2026-12-10T17:18:00+02:00",
+      "noteAr": "جدول الهدافين التاريخيين للنادي في المباريات الرسمية."
+    },
+    {
+      "id": "ogcn",
+      "title": "Défaite cruelle à Marseille (1-0)",
+      "url": "https://www.ogcnice.com/fr/resume/131222/defaite-cruelle-a-marseille-1-0.html",
+      "publisher": "OGC Nice",
+      "kind": "official",
+      "publishedOn": "2026-12-06",
+      "checkedAt": "2026-12-10T17:18:00+02:00",
+      "noteAr": "تقرير الماتش الرسمي من موقع نيس: هدف هويبييرج وهدف واهي الملغي."
+    },
+    {
+      "id": "franceinfo",
+      "title": "Ligue 1 : l'OM grimpe à la deuxième place en battant Nice dans le temps additionnel",
+      "url": "https://www.franceinfo.fr/sports/foot/om/ligue-1-l-om-grimpe-a-la-deuxieme-place-en-battant-nice-dans-le-temps-additionnel_8317527.html",
+      "publisher": "franceinfo",
+      "kind": "media",
+      "publishedOn": "2026-12-06",
+      "checkedAt": "2026-12-10T17:18:00+02:00",
+      "noteAr": "تأكيد النتيجة والدقيقة وتفاصيل الهدف والترتيب."
+    }
+  ],
+  "squad": {
+    "status": "verified",
+    "checkedAt": "2026-12-10T17:18:00+02:00",
+    "scopeAr": "قائمة الفريق الأول للرجال كما تعرضها صفحة النادي الرسمية؛ الأرقام والمراكز زي ما هي عليها.",
+    "sourceIds": [
+      "squad"
+    ],
+    "items": [
+      {
+        "nameEn": "Yéhvann Diouf",
+        "number": 23,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Martin Ponsot",
+        "number": 60,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Teddy Boulhendi",
+        "number": 77,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Ali Abdi",
+        "number": 2,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Mohamed Abdelmonem",
+        "number": 5,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Niels Nkounkou",
+        "number": 27,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Antoine Mendy",
+        "number": 33,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Alidu Seidu",
+        "number": 36,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Youssouf Ndayishimiye",
+        "number": 55,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Moïse Bombito",
+        "number": 64,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Hamza Koutoune",
+        "number": 84,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jonathan Clauss",
+        "number": 92,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Hicham Boudaoui",
+        "number": 6,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Gauthier Hein",
+        "number": 7,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Morgan Sanson",
+        "number": 8,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Laurent Abergel",
+        "number": 19,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Issiaga Camara",
+        "number": 22,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Axel Witsel",
+        "number": 28,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nassim Laarej",
+        "number": 34,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Junior Mandza",
+        "number": 35,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Djibril Coulibaly",
+        "number": 39,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Everton",
+        "number": 87,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Salis Abdul Samed",
+        "number": 99,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Mohammed Amoura",
+        "number": 9,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Sofiane Diop",
+        "number": 10,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Elye Wahi",
+        "number": 11,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Isak Jansson",
+        "number": 21,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Nathan Ngoumou",
+        "number": 29,
+        "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Zoumana Diallo",
+        "number": 44,
+        "positionAr": "مهاجم"
+      }
+    ]
+  }
+}

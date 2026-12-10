@@ -2196,6 +2196,34 @@
         }
       ],
       "noteAr": "8 ألقاب كبيرة حسب ترانسفرماركت، منهم 3 كؤوس شارل دراغو (بطولة كأس فرنسية متوقفة)؛ لقب دوري الدرجة التانية مش محسوب."
+    },
+    {
+      "id": "nice",
+      "total": 8,
+      "items": [
+        {
+          "labelAr": "الدوري الفرنسي",
+          "count": 4,
+          "urls": [
+            "https://www.transfermarkt.com/ogc-nice/erfolge/verein/417"
+          ]
+        },
+        {
+          "labelAr": "كأس فرنسا",
+          "count": 3,
+          "urls": [
+            "https://www.transfermarkt.com/ogc-nice/erfolge/verein/417"
+          ]
+        },
+        {
+          "labelAr": "كأس السوبر الفرنسي",
+          "count": 1,
+          "urls": [
+            "https://www.transfermarkt.com/ogc-nice/erfolge/verein/417"
+          ]
+        }
+      ],
+      "noteAr": "8 ألقاب كبيرة حسب ترانسفرماركت؛ لقب دوري الدرجة التانية مش محسوب."
     }
   ]
 }
