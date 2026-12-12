@@ -235,21 +235,41 @@ for (const f of fs.readdirSync(path.join(ROOT, 'assets', 'img'))) {
 fs.copyFileSync(path.join(ROOT, 'assets', 'style.css'), path.join(DIST, 'assets', 'style.css'));
 for (const file of ['clubs.css','clubs.js']) fs.copyFileSync(path.join(ROOT,'assets',file), path.join(DIST,'assets',file));
 
-// home
-const [first, ...rest] = posts;
-const home = head(SITE_NAME + ' | أخبار الكرة العالمية', SITE_DESC, '', '') + websiteJsonLd() + header('', 'home') + `
+// home (paginated: newest PER_PAGE on page 1, older pages under /page/N.html)
+const PER_PAGE = 36;
+const homePages = [];
+for (let i = 0; i < posts.length; i += PER_PAGE) homePages.push(posts.slice(i, i + PER_PAGE));
+const totalHomePages = homePages.length;
+const paginationPages = homePages.slice(1).map((_, i) => 'page/' + (i + 2) + '.html');
+const homeHref = (n, rel) => n === 1 ? rel + 'index.html' : rel + 'page/' + n + '.html';
+const pagerHTML = (pageNo, rel) => `<nav class="pager" aria-label="صفحات الأخبار">${pageNo > 1 ? `<a class="pager-prev" href="${homeHref(pageNo - 1, rel)}" rel="prev">الصفحة السابقة</a>` : ''}${Array.from({ length: totalHomePages }, (_, i) => i + 1).map(n => n === pageNo ? `<span class="pager-current" aria-current="page">${n}</span>` : `<a href="${homeHref(n, rel)}">${n}</a>`).join('')}${pageNo < totalHomePages ? `<a class="pager-next" href="${homeHref(pageNo + 1, rel)}" rel="next">الصفحة التالية</a>` : ''}</nav>`;
+const homeCategories = [...new Set(posts.map(p => p.category || 'أخبار'))];
+function renderHome(items, pageNo, rel, canon) {
+  const [first, ...rest] = items;
+  const title = pageNo === 1 ? SITE_NAME + ' | أخبار الكرة العالمية' : SITE_NAME + ' | أرشيف الأخبار - صفحة ' + pageNo;
+  const desc = pageNo === 1 ? SITE_DESC : 'أرشيف أخبار كورة نيوز، صفحة ' + pageNo + ' من ' + totalHomePages + ': أخبار الكرة العالمية بنتائجها ومصادرها.';
+  const archiveHint = totalHomePages > 1 ? `<p class="search-hint">البحث بيفلتر الأخبار المعروضة في الصفحة دي. الأخبار الأقدم في <a href="${homeHref(2, rel)}">صفحات الأرشيف</a>.</p>` : '';
+  return head(title, desc, rel, canon) + websiteJsonLd() + header(rel, 'home') + `
 <main class="container">
-  <section class="news-search" aria-label="البحث في الأخبار"><h1>أخبار كورة نيوز</h1><label for="news-query">ابحث عن خبر أو نادٍ أو لاعب</label><input id="news-query" type="search" placeholder="مثال: ريال مدريد، كورتوا، انتقالات" autocomplete="off"><label for="news-category">نوع الأخبار</label><select id="news-category"><option value="">كل الأخبار</option>${[...new Set(posts.map(p=>p.category||'أخبار'))].map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select><p id="news-count" role="status" aria-live="polite">${posts.length} خبرًا</p><p id="news-empty" hidden>لا توجد أخبار مطابقة. جرّب اسمًا آخر أو اختر كل الأخبار.</p><noscript>البحث يحتاج JavaScript؛ كل الأخبار متاحة أدناه.</noscript></section>
+  <section class="news-search" aria-label="البحث في الأخبار"><h1>أخبار كورة نيوز</h1><label for="news-query">ابحث عن خبر أو نادٍ أو لاعب</label><input id="news-query" type="search" placeholder="مثال: ريال مدريد، كورتوا، انتقالات" autocomplete="off"><label for="news-category">نوع الأخبار</label><select id="news-category"><option value="">كل الأخبار</option>${homeCategories.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select><p id="news-count" role="status" aria-live="polite">${items.length} خبرًا</p><p id="news-empty" hidden>لا توجد أخبار مطابقة. جرّب اسمًا آخر أو اختر كل الأخبار.</p>${archiveHint}<noscript>البحث يحتاج JavaScript؛ الأخبار المعروضة كلها متاحة أدناه وفي صفحات الأرشيف.</noscript></section>
   <section class="hero">
-    <span class="hero-kicker">آخر الأخبار</span>
-    ${card(first, '', true)}
+    <span class="hero-kicker">${pageNo === 1 ? 'آخر الأخبار' : 'أرشيف الأخبار'}</span>
+    ${card(first, rel, true)}
   </section>
   <section class="grid">
-    ${rest.map(p => card(p, '', false)).join('\n    ')}
+    ${rest.map(p => card(p, rel, false)).join('\n    ')}
   </section>
+  ${pagerHTML(pageNo, rel)}
 </main>
-` + '<script src="assets/news-search.js" defer></script>' + footer('');
-fs.writeFileSync(path.join(DIST, 'index.html'), home);
+` + '<script src="' + rel + 'assets/news-search.js" defer></script>' + footer(rel);
+}
+fs.mkdirSync(path.join(DIST, 'page'), { recursive: true });
+homePages.forEach((items, i) => {
+  const n = i + 1;
+  const rel = n === 1 ? '' : '../';
+  const canon = n === 1 ? '' : 'page/' + n + '.html';
+  fs.writeFileSync(path.join(DIST, n === 1 ? 'index.html' : path.join('page', n + '.html')), renderHome(items, n, rel, canon));
+});
 fs.copyFileSync(path.join(ROOT,'assets/news-search.js'),path.join(DIST,'assets/news-search.js'));
 fs.cpSync(path.join(ROOT,'assets/video'),path.join(DIST,'assets/video'),{recursive:true});
 if (fs.existsSync(path.join(ROOT,'agency'))) fs.cpSync(path.join(ROOT,'agency'),path.join(DIST,'agency'),{recursive:true});
@@ -401,7 +421,7 @@ const day = d => new Date(d).toISOString().slice(0, 10);
 const smFiles = [];
 const addSm = (name, body, lastmod) => { fs.writeFileSync(path.join(DIST, name), smWrap(body)); smFiles.push([name, lastmod]); };
 const postsLast = posts.map(p => day(p.date)).sort().pop();
-addSm('sitemap-pages.xml', ['', 'about.html', 'contact.html', 'privacy.html', ...clubPages, ...fixturePages].map(u => smUrl(u)).join('\n'));
+addSm('sitemap-pages.xml', ['', 'about.html', 'contact.html', 'privacy.html', ...paginationPages, ...clubPages, ...fixturePages].map(u => smUrl(u)).join('\n'));
 addSm('sitemap-posts.xml', posts.map(p => smUrl('posts/' + p.slug + '.html', day(p.date))).join('\n'), postsLast);
 for (let i = 0; i * 500 < playerPages.length; i++) addSm('sitemap-players-' + (i + 1) + '.xml', playerPages.slice(i * 500, i * 500 + 500).map(u => smUrl(u)).join('\n'));
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
