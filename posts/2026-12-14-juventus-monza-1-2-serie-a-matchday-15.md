@@ -19,6 +19,9 @@ social_image: juventus-monza-1-2-serie-a-matchday-15-wide.png
 - يوفنتوس كان متقدم فى الشوط الأول، لكنه ماستحملش الضغط فى الشوط التانى واهدر فرص (كوريرى ديلا سيرا).
 - جول وصفوا دخول جاتى بالمؤثر السلبى على الماتش، وإن توريه عادل فى الدقائق الأخيرة (جول).
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122316284294859_122330028140020302)
+
 ## المصادر
 - [ANSA: يوفنتوس-مونزا 1-2](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-juventus-monza-1-2_b4090189-9010-47a2-a45a-c25d081db051.html)
 - [لا ريبوبليكا: يوفنتوس-مونزا 1-2 مباشر](https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/)

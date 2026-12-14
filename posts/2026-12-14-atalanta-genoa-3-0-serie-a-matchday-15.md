@@ -21,6 +21,9 @@ social_image: atalanta-genoa-3-0-serie-a-matchday-15-wide.png
 
 **المدربين:** ماوريتسيو سارى لأتالانتا ودانييلى دى روسى لجنوى (كوريرى ديلو سبورت).
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122316284294859_122330018306020302)
+
 ## المصادر
 - [ANSA: أتالانتا-جنوى 3-0](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-atalanta-genoa-3-0_4fa437d1-b85d-41d1-90dc-2b469b8b22ee.html)
 - [موقع أتالانتا الرسمى: إلماس وكريستوفيتش وسكاماكا فى الفوز على جنوى](https://en.atalanta.it/news/atalanta-put-genoa-to-the-sword-elmas-krstovic-and-scamacca-on-target)

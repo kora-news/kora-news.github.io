@@ -26,6 +26,9 @@ social_image: hull-city-tottenham-2-0-premier-league-wide.png
 - ماكبرنى حس بشد فى العضلة الرباعية وقال إنه هيعمل أشعة الصبح (تصريحاته لسكاى سبورت).
 - كروكس قال عن الهدف الأول إنه رايح للجنة التحكيم بعد ما اتحسب أوتوجول على الحارس (تصريحاته لسكاى سبورت).
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122316284294859_122330029490020302)
+
 ## المصادر
 - [BBC: هال سيتى 2-0 توتنهام - الملخص والتفاعل المباشر](https://www.bbc.com/sport/football/live/cwlyl7n7j2yet)
 - [Standard: هال 2-0 توتنهام](https://www.standard.co.uk/sport/football/hull-tottenham-result-premier-league-mcburnie-ohara-b1309027.html)
