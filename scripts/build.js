@@ -14,6 +14,7 @@ const POSTS_DIR = path.join(ROOT, 'posts');
 const DIST = path.join(ROOT, 'dist');
 const SITE_NAME = 'كورة نيوز';
 const SITE_NAME_LATIN = 'KORA NEWS';
+const SITE_TAGLINE = 'أخبار الكورة العالمية - أول بأول';
 const FB_PAGE = 'https://www.facebook.com/61550609084848/';
 const SITE_DESC = 'كورة نيوز - أخبار الكرة العالمية أول بأول';
 const BASE_URL = (process.env.SITE_URL || 'https://kora-news.github.io').replace(/\/$/, '');
@@ -63,7 +64,7 @@ function mdToHtml(md) {
 }
 
 // ---------- shared chrome ----------
-const LOGO_SVG = `<svg class="logo-ball" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#fff"/><path d="M24 12l7.4 5.4-2.8 8.7h-9.2l-2.8-8.7z" fill="#1a0b2e"/><path d="M24 2a22 22 0 0 1 19 11l-7.4 5.4-4.2-6.4-7.4 5.4-7.4-5.4-4.2 6.4L5 13A22 22 0 0 1 24 2z" fill="#1a0b2e" opacity=".85"/><path d="M4.6 17.2l6.8 4.9-2.6 8.1-6.6-4.8a22 22 0 0 1 2.4-8.2zm38.8 0a22 22 0 0 1 2.4 8.2l-6.6 4.8-2.6-8.1zM15 39.6l3.4-4.6h11.2l3.4 4.6a22 22 0 0 1-18 0z" fill="#1a0b2e" opacity=".85"/></svg>`;
+const LOGO_SVG = `<svg class="logo-ball" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="kg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e6b4"/><stop offset="1" stop-color="#ba8a30"/></linearGradient><clipPath id="kc"><circle cx="24" cy="24" r="22"/></clipPath></defs><circle cx="24" cy="24" r="22" fill="url(#kg)"/><g clip-path="url(#kc)"><path d="M24.0 15.9 L31.7 21.5 L28.8 30.6 L19.2 30.6 L16.3 21.5 Z" fill="#0a0908"/><path d="M30.8 9.0 L26.1 15.5 L18.5 13.0 L18.5 5.0 L26.1 2.6 Z" fill="#0a0908"/><path d="M40.3 25.9 L32.7 23.4 L32.7 15.4 L40.3 12.9 L45.0 19.4 Z" fill="#0a0908"/><path d="M27.3 40.1 L27.3 32.1 L34.9 29.6 L39.6 36.1 L34.9 42.6 Z" fill="#0a0908"/><path d="M9.7 32.1 L17.3 29.6 L22.0 36.1 L17.3 42.6 L9.7 40.1 Z" fill="#0a0908"/><path d="M11.9 12.9 L16.6 19.4 L11.9 25.9 L4.3 23.4 L4.3 15.4 Z" fill="#0a0908"/></g></svg>`;
 
 function imageDimensions(filename) {
   const b = fs.readFileSync(path.join(ROOT, 'assets', 'img', filename));
@@ -120,7 +121,7 @@ ${canon !== undefined && BASE_URL ? `<link rel="canonical" href="${BASE_URL}/${c
 <link rel="icon" type="image/svg+xml" href="${rel}assets/img/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${rel}assets/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7FD4GLYDSV"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7FD4GLYDSV');</script>
@@ -133,8 +134,8 @@ function header(rel, active) {
   return `<header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="${BASE_URL}/">
-      <span class="logo-mark">${LOGO_SVG}</span>
-      <span class="brand-text"><strong>${SITE_NAME}</strong><small>${SITE_NAME_LATIN}</small></span>
+      <img class="brand-logo" src="${rel}assets/img/kora-news-wordmark.png" alt="${SITE_NAME_LATIN} - ${SITE_NAME}" width="271" height="30">
+      <span class="brand-text"><small>${SITE_TAGLINE}</small></span>
     </a>
     <nav class="main-nav">
       <a href="${BASE_URL}/"${active === 'home' ? ' class="active"' : ''}>الرئيسية</a>
@@ -360,7 +361,7 @@ const privacy = head('سياسة الخصوصية | Privacy Policy | ' + SITE_NA
         <li>لا توجد حسابات أو تسجيل دخول أو نماذج اشتراك أو تعليقات على الموقع.</li>
         <li>نستخدم Google Analytics 4 عشان نعرف عدد الزوار والصفحات اللي بتتقرأ والزائر جاي منين. الأداة بتحفظ ملفات تعريف ارتباط (كوكيز) على جهازك وتبعت بيانات استخدام مجهولة الهوية لجوجل. مفيش إعلانات ولا بيع بيانات ولا ربط البيانات بأي حساب أو اسم.</li>
         <li>الموقع مستضاف على GitHub Pages، وقد تسجل الاستضافة بيانات تقنية قياسية مثل عنوان الشبكة (IP) ونوع المتصفح ووقت الزيارة. هذه السجلات عند الجهة المستضيفة وليست لدينا، وتخضع لسياسة GitHub.</li>
-        <li>تُحمّل صفحاتنا خط Cairo من Google Fonts، فقد يستقبل هذا المزود عنوان الشبكة لزائر الموقع لتحميل الخط.</li>
+        <li>تُحمّل صفحاتنا خط Tajawal من Google Fonts، فقد يستقبل هذا المزود عنوان الشبكة لزائر الموقع لتحميل الخط.</li>
       </ul>
       <h2>الروابط الخارجية</h2>
       <p>تحتوي المقالات على روابط لمصادر خارجية وصفحتنا على فيسبوك. هذه المواقع لها سياسات خصوصية مستقلة لا نتحكم فيها.</p>
@@ -379,7 +380,7 @@ const privacy = head('سياسة الخصوصية | Privacy Policy | ' + SITE_NA
         <li>The site has no accounts, sign-in, subscription forms or comments.</li>
         <li>We use Google Analytics 4 to see how many people visit, which pages they read and where they come from. It sets its own cookies on your device and sends anonymous usage data to Google. We run no advertising, we sell no data, and we do not link this data to any account or name.</li>
         <li>The site is hosted on GitHub Pages. The host may record standard technical logs such as IP address, browser type and visit time. Those logs are kept by the host, not by us, and fall under GitHub's policy.</li>
-        <li>Our pages load the Cairo font from Google Fonts, so that provider may receive a visitor's IP address to serve the font.</li>
+        <li>Our pages load the Tajawal font from Google Fonts, so that provider may receive a visitor's IP address to serve the font.</li>
       </ul>
       <h2>External links</h2>
       <p>Articles link to outside sources and to our Facebook page. Those sites have their own privacy policies that we do not control.</p>

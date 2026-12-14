@@ -1,32 +1,32 @@
-/* Club reference pages. Shares the Kora News palette and Cairo type. */
+/* Club reference pages. Shares the Kora News palette and Tajawal type. */
 .club-directory,.club-page{padding-block:38px 70px;max-width:1100px}
 .club-directory-head{max-width:760px;margin-block-end:30px}
 .club-directory-head h1,.club-profile-head h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:900;line-height:1.4;margin-block:12px}
 .club-directory-head>p{font-size:1.15rem;color:var(--muted)}
 .club-scope{font-size:.86rem!important;color:var(--muted);margin-block-start:10px}
-.club-controls{padding:24px;background:rgba(13,6,28,.65);border:1px solid var(--card-border);border-radius:18px}
+.club-controls{padding:24px;background:rgba(16,13,9,.72);border:1px solid var(--card-border);border-radius:18px}
 .club-controls label{display:block;font-weight:800;margin-block-end:10px}
-#club-search{display:block;width:100%;max-width:650px;min-height:50px;background:rgba(255,255,255,.065);border:1px solid rgba(255,255,255,.24);border-radius:10px;padding:11px 16px;color:var(--text);font:inherit;outline-offset:4px}
+#club-search{display:block;width:100%;max-width:650px;min-height:50px;background:rgba(232,200,122,.06);border:1px solid rgba(232,200,122,.28);border-radius:10px;padding:11px 16px;color:var(--text);font:inherit;outline-offset:4px}
 #club-search::placeholder{color:var(--muted);opacity:1}
 .club-filters{display:flex;gap:8px;flex-wrap:wrap;margin-block-start:18px}
 .club-filters button{font:inherit;min-height:44px;padding:7px 18px;background:transparent;border:1px solid var(--card-border);border-radius:9px;color:var(--muted);cursor:pointer}
-.club-filters button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:white;font-weight:800}
+.club-filters button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:var(--ink);font-weight:800}
 .club-filters button:hover{border-color:var(--gold);color:var(--text)}
 .club-directory-count{color:var(--muted);margin-block:24px 14px;font-size:.9rem}
 .club-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .club-tile{border:1px solid var(--card-border);background:var(--card);border-radius:18px;overflow:hidden;position:relative;min-width:0;transition:border-color .2s,transform .2s}
 .club-tile>a,.club-tile>div{display:flex;flex-direction:column;padding:23px;min-height:230px;height:100%;position:relative}
-.club-tile a:hover{background:rgba(255,255,255,.03)}
-.club-tile:hover{border-color:rgba(245,197,24,.6);transform:translateY(-3px)}
+.club-tile a:hover{background:rgba(232,200,122,.05)}
+.club-tile:hover{border-color:rgba(232,200,122,.6);transform:translateY(-3px)}
 .club-tile-country{font-size:.76rem;color:var(--gold);font-weight:700}
-.club-tile-number{position:absolute;inset-inline-end:20px;top:7px;color:rgba(255,255,255,.07);font-weight:900;font-size:4rem;line-height:1.4;pointer-events:none}
+.club-tile-number{position:absolute;inset-inline-end:20px;top:7px;color:rgba(232,200,122,.12);font-weight:800;font-size:4rem;line-height:1.4;pointer-events:none}
 .club-tile h2{font-size:1.4rem;line-height:1.6;margin-block:19px 2px;position:relative}
 .club-tile p{font-size:.83rem;color:var(--muted);text-align:start;align-self:flex-start}
 .club-tile-bottom{font-size:.8rem;color:var(--muted);border-top:1px solid var(--card-border);margin-block-start:22px;padding-block-start:13px;display:flex;justify-content:space-between;gap:12px}
 .club-tile.pending{opacity:.6}
 .club-tile[hidden],#club-no-results[hidden]{display:none}
 #club-no-results{padding:35px 10px;color:var(--muted);text-align:center}
-.club-method{margin-block-start:38px;padding:25px;border-inline-start:3px solid var(--gold);background:rgba(255,255,255,.025);border-radius:10px}
+.club-method{margin-block-start:38px;padding:25px;border-inline-start:3px solid var(--gold);background:rgba(232,200,122,.04);border-radius:10px}
 .club-method h2{font-size:1.1rem;margin-block-end:10px}
 .club-method p{color:var(--muted);font-size:.9rem;margin-block:8px}
 .club-back{display:inline-block;min-height:44px;color:var(--gold);font-weight:700;font-size:.9rem}

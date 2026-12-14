@@ -21,12 +21,12 @@ function matches(){
  if(!validDate(date)){$('match-status').textContent='اختر تاريخًا صحيحًا أولًا.';return;}
  const id=$('match-league').value,c=competitions.find(c=>c.id===id);
  const url=new URL('https://www.rotascore.com/ar/embed/matches');
- url.search=new URLSearchParams({leagues:c?c.id:competitions.map(c=>c.id).join(','),date,tz:'Africa/Cairo',theme:'dark',host:'dark',bg:'#160d28',controls:'0'}).toString();
+ url.search=new URLSearchParams({leagues:c?c.id:competitions.map(c=>c.id).join(','),date,tz:'Africa/Cairo',theme:'dark',host:'dark',bg:'#0a0908',controls:'0'}).toString();
  $('match-fallback').href=url.href;
  $('selected-day').textContent='التاريخ المطلوب من أدوات الصفحة: '+new Intl.DateTimeFormat('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Africa/Cairo'}).format(new Date(date+'T12:00:00Z'))+' · توقيت القاهرة';
  mount('match',url.href,'مباريات '+(c?c.name:'البطولات المتاحة')+' بتاريخ '+date+' بتوقيت القاهرة من Rotascore');
 }
-function table(){const c=competitions.find(c=>c.id===$('table-league').value)||competitions[0];const url=new URL(`https://www.rotascore.com/ar/embed/standings/${c.id}`);url.search=new URLSearchParams({theme:'dark',host:'dark',bg:'#160d28',tz:'Africa/Cairo',controls:'0'}).toString();$('table-fallback').href=url.href;mount('table',url.href,'جدول ترتيب '+c.name+' من Rotascore');}
+function table(){const c=competitions.find(c=>c.id===$('table-league').value)||competitions[0];const url=new URL(`https://www.rotascore.com/ar/embed/standings/${c.id}`);url.search=new URLSearchParams({theme:'dark',host:'dark',bg:'#0a0908',tz:'Africa/Cairo',controls:'0'}).toString();$('table-fallback').href=url.href;mount('table',url.href,'جدول ترتيب '+c.name+' من Rotascore');}
 $('match-date').value=cairoToday();
 $('match-form').addEventListener('submit',e=>{e.preventDefault();matches();});
 $('today').addEventListener('click',()=>{$('match-date').value=cairoToday();matches();});
