@@ -24,6 +24,9 @@ social_image: regragui-rennes-coach-wide.png
 
 **ملاحظة:** دى أول تجربة تدريب ليه فى نادى أوروبى (franceinfo). وعلى مستوى الإدارة، أرنو بوي ساب النادى، وأوليفييه كلوارك هيرجع رئيس منتدب بس بعد ما يخلص ارتباطه بتولوز فى مارس 2027 (franceinfo وبيان النادى).
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122316284294859_122330068520020302)
+
 ## المصادر
 - [موقع رين الرسمى: وليد الركراكى مدير فنى لرين](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)
 - [بيان رين الرسمى: إعادة تنظيم النادى](https://www.staderennais.com/actualites/club/reorganisation-du-stade-rennais-fc)
