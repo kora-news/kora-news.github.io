@@ -20,6 +20,9 @@ social_image: spalletti-juventus-monza-reaction-wide.png
 
 **ملاحظة:** التصريحات من مقابلة سكاي سبورت بعد الماتش ومكالمة ANSA. المصادر ما حددتش دقيقة الحادثة، وقالت إنها كانت فى نص الشوط التانى.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122316284294859_122330083058020302)
+
 ## المصادر
 - [ANSA: سباليتي - صعب تفسير الخسارة وعدم الطرد](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/juve-spalletti-difficile-spiegare-la-sconfitta-e-la-mancata-espulsione_a05d5041-8e93-4b16-873c-ea882ceb5209.html)
 - [ANSA: يوفنتوس-مونزا 1-2](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-juventus-monza-1-2_9ca52bd4-cb5c-421c-8149-b3cf0bdcd550.html)
