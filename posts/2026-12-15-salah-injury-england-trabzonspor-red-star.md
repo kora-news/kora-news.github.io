@@ -22,6 +22,9 @@ social_image: salah-injury-england-trabzonspor-wide.png
 
 **ملاحظة مهمة:** مفيش بيان طبى رسمى من النادى بالتشخيص النهائى أو مدة الغياب، وكل اللى فوق تقارير صحفية ومصادر من جوه النادى، فالتعامل معاها على إنها تقارير مش تأكيد رسمى.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122316284294859_122330078540020302)
+
 ## المصادر
 - [صباح: صلاح مسافر إنجلترا للعلاج](https://www.sabah.com.tr/spor/trabzonspor/salah-tedavi-icin-ingiltere-yolcusu-7722317)
 - [Fotomac: صلاح رايح إنجلترا](https://www.fotomac.com.tr/trabzonspor/2026/12/15/salah-tedavi-icin-ingiltereye-gidiyor)
