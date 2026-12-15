@@ -30,4 +30,4 @@ social_image: krosche-milan-ceo-of-football-wide.png
 - [جازيتا: سوق الشتاء فى إيطاليا يفتح 28 ديسمبر ويقفل 1 فبراير](https://www.gazzetta.it/Calciomercato/25-09-2026/serie-a-data-sessione-invernale-mercato-28-dicembre.shtml)
 
 ## الصورة
-كارت من تصميم كورة نيوز، بدون صورة خارجية.
+كارت من تصميم كورة نيوز، وفيه صورة ماركوس كروشه من ويكيميديا كومنز: المؤلف Fuguito، ترخيص CC BY-SA 3.0، [صفحة الملف](https://commons.wikimedia.org/wiki/File:Markus-Kroesche-2015-08.jpg).

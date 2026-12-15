@@ -32,4 +32,4 @@ social_image: van-bronckhorst-feyenoord-exit-wide.png
 - [AP: فان برونكهورست يسيب فينورد بعد 11 ماتش من غير فوز](https://apnews.com/article/feyenoord-coach-van-bronckhorst-5cfd0fea2396b6ccb5d006937cf843a4)
 
 ## الصورة
-كارت من تصميم كورة نيوز، بدون صورة خارجية.
+كارت من تصميم كورة نيوز، وفيه صورة جوفانى فان برونكهورست من ويكيميديا كومنز: المؤلف Wouter Engler، ترخيص CC BY-SA 4.0، [صفحة الملف](https://commons.wikimedia.org/wiki/File:Feyenoord-coach_Giovanni_van_Bronckhorst-close-up.jpg).
