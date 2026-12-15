@@ -1,11 +1,11 @@
 ---
-title: كأس ملك إسبانيا: بيتيس بثلاثية فى زامورا ويوروبا يطيح بمالاجا
+title: كأس الملك: بيتيس في دور الـ16 ويوروبا يطيح بمالاجا
 slug: copa-del-rey-round-of-32-betis-zamora-europa-malaga
 date: 2026-12-15T22:40:00+02:00
 category: كأس إسبانيا
 excerpt: بيتيس عبر زامورا 3-0 بهدف فيدالجو وروالب ولوسادا، ويوروبا من الدرجة التالتة أطاح بمالاجا 1-0 برأسية خالد نور الدين، ومالاجا أعلن تعيين باكو لوبيز مدرب جديد.
-image: copa-del-rey-round-32.png
-social_image: copa-del-rey-round-32-wide.png
+image: copa-del-rey-round-32-trophy.png
+social_image: copa-del-rey-round-32-trophy-wide.png
 ---
 
 كأس ملك إسبانيا، دور الـ32: بيتيس عدى زامورا بثلاثية نظيفة، ويوروبا عمل المفاجأة وأطاح بمالاجا بهدف فى الدقايق الأخيرة، فى ماتشين لعبوا النهاردة الثلاثاء 15 ديسمبر 2026.
@@ -28,4 +28,4 @@ social_image: copa-del-rey-round-32-wide.png
 - [موقع مالاجا: باكو لوبيز مدرب جديد](https://www.malagacf.com/noticias/paco-lopez-nuevo-entrenador-del-malaga-cf)
 
 ## الصورة
-كارت من تصميم كورة نيوز، وفيه صورة ألفارو فيدالجو من ويكيميديا كومنز: المؤلف Real Madrid C.F، ترخيص CC BY 3.0، [صفحة الملف](https://commons.wikimedia.org/wiki/File:Alvaro_Fidalgo.png).
+كارت من تصميم كورة نيوز، وفيه صورة لكأس ملك إسبانيا (نسخة موسم 2001/02) من ويكيميديا كومنز: المؤلف Magno2002، ترخيص CC0 1.0 (ملكية عامة)، [صفحة الملف](https://commons.wikimedia.org/wiki/File:Copadelrey0102.jpg).
