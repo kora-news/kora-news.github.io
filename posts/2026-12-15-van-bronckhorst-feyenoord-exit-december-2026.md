@@ -22,6 +22,9 @@ social_image: van-bronckhorst-feyenoord-exit-wide.png
 
 **تفاصيل:** بعد الخسارة، المدرب انتقد كابتن الفريق لوتشيانو فالنتى علناً لأنه ماسلمش على الجهاز الفنى وقت التبديل، وقال إنه «شايف ده عيب» ومحاسبه عليه (NOS)، وجمهور فينورد استقبل باص اللاعيبة بعد الماتش (NOS).
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122316284294859_122330114336020302)
+
 ## المصادر
 - [موقع فينورد الرسمى: جوفانى فان برونكهورست يسيب فينورد](https://www.feyenoord.com/en/news/giovanni-van-bronckhorst-leaves-feyenoord-151226)
 - [NOS: فان برونكهورست يستقيل فوراً من تدريب فينورد](https://nos.nl/artikel/2643964-van-bronckhorst-stapt-per-direct-op-als-trainer-van-feyenoord)

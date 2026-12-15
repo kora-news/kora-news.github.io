@@ -18,6 +18,9 @@ social_image: krosche-milan-ceo-of-football-wide.png
 
 **أول ملفاته:** سوق الانتقالات الشتوى فى إيطاليا بيفتح يوم 28 ديسمبر 2026، بعد ما الاتحاد الإيطالى وافق على تقديم الموعد (بيان رسمى للاتحاد الإيطالى)، ويقفل يوم 1 فبراير (جازيتا). وجازيتا كتبت إنه بيقسم وقته الفترة اللى فاتت بين كازا ميلان وميلانيللو، وبيعمل اجتماعات مع أقسام النادى قبل ما يبدأ يتحرك.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122316284294859_122330113652020302)
+
 ## المصادر
 - [موقع ميلان: بيان الجمعية العمومية وتعيين كروشه فى مجلس الإدارة](https://www.acmilan.com/it/news/articoli/club/2026-12-15/nota-del-club-assemblea-degli-azionisti-di-ac-milan)
 - [موقع ميلان: البيان الرسمى لتعيين كروشه CEO of Football](https://www.acmilan.com/it/news/articoli/media/2026-12-01/comunicato-ufficiale-ac-milan-markus-krosche-nuovo-ceo-of-football)
