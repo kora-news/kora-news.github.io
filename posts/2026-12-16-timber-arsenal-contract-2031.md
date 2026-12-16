@@ -18,6 +18,9 @@ social_image: timber-arsenal-contract-2031-wide.png
 
 **حاجة من حكايته:** فى أول ماتش أساسى ليه فى البريميرليج اتصاب فى الرباط الصليبى وغاب لحد آخر جولة فى الموسم، ونزل بديل قدام إيفرتون. هو نفسه حكى الحكاية دى فى حوار النادى مع مغنى الراب Kojey Radical فى المعرض الوطنى بلندن، واللى اتعمل بمناسبة التجديد (موقع أرسنال).
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330232428020302)
+
 ## المصادر
 - [موقع أرسنال: تيمبر وقّع تمديد عقد (حوار المعرض الوطنى، 16 ديسمبر)](https://www.arsenal.com/news/five-talking-points-from-timbers-national-gallery-chat-agueu3x1hgLp)
 - [ESPN: تيمبر يوقع 5 سنين لحد 2031 و111 ماتش](https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta)
