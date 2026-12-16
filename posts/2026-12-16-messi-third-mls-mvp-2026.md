@@ -26,6 +26,9 @@ social_image: messi-third-mls-mvp-wide.png
 
 **كلامه:** قال فى رسالة مسجلة إنه كان نفسه يكسب كأس الدورى زى السنة اللى فاتت، وإنه دايمًا بيقول إن جوائز الفريق أهم من الجوايز الفردية، بس ماكانش عايز يفوّت فرصة يشكر كل اللى صوّتوا له (ESPN وواشنطن بوست عن أسوشيتد برس).
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330225972020302)
+
 ## المصادر
 - [الدوري الأمريكي: ميسي أحسن لاعب لموسم 2026](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp)
 - [إنتر ميامي: ميسي أحسن لاعب فى الدوري الأمريكي 2026](https://www.intermiamicf.com/news/leo-messi-named-2026-landon-donovan-mls-most-valuable-player)

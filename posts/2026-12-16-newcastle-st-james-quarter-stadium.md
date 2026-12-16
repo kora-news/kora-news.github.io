@@ -31,4 +31,4 @@ social_image: newcastle-st-james-quarter-stadium-wide.png
 - [الجارديان: نيوكاسل يعلن خطته للانتقال لملعب جديد](https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park)
 
 ## الصورة
-كارت من تصميم كورة نيوز، وفيه صورة رسمية ليسر الرميان، رئيس مجلس إدارة نيوكاسل، من صندوق الاستثمارات العامة بترخيص CC BY-SA 4.0 من ويكيميديا كومنز.
+كارت من تصميم كورة نيوز، وفيه صورة جوية لسانت جيمس بارك للمصور Arne Müseler بترخيص CC BY-SA 3.0 de من ويكيميديا كومنز. الملعب المقترح لسه من غير تصميم منشور، فالصورة للملعب الحالى.
