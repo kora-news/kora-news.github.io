@@ -16,6 +16,9 @@ social_image: ronaldo-991-al-nassr-al-fayha-4-2-wide.png
 
 **قبل الثنائية بأربع أيام.** رونالدو كان سجّل هدفه رقم 989 يوم السبت 12 ديسمبر في فوز النصر على الشباب 2-1. يعني الهدفين 990 و991 جم في نفس الماتش، قدام الفيحاء.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330263172020302)
+
 ## المصادر
 - [رابطة الدوري السعودي: النصر يحسم مواجهة الفيحاء 4-2](https://www.spl.com.sa/ar/news/%D8%A8%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%AD%D8%B3%D9%85-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1)
 - [Goal: رأسية رونالدو ومراجعة الفار](https://www.goal.com/br/not%C3%ADcias/rei-do-cabeceio-ronaldo-esta-a-9-gols-do-historico-milesimo-gol/blta0806eccbfec06d7)
