@@ -24,6 +24,9 @@ social_image: salah-out-red-star-squad-wide.png
 
 **رجع للقائمة:** فرانكلينو دجو، بعد ما خلّص برنامج العلاج بتاعه (هبر ترك وآقسام).
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330220968020302)
+
 ## المصادر
 - [بيان النادى عبر وكالة الأناضول: بشير يشرح حالة صلاح وفابينيو](https://www.yenicaggazetesi.com/trabzonspordan-resmi-aciklama-salah-ve-fabinho-kizilyildiz-deplasmaninda-forma-giyemeyecek-1098671h.htm)
 - [هبر ترك: قايمة 21 لاعب وصلاح وفابينيو بره](https://www.haberturk.com/spor/kizilyildiz-maci-oncesi-trabzonspor-un-kamp-kadrosu-aciklandi-salah-ve-fabinho-kadroya-yok-3935397)
