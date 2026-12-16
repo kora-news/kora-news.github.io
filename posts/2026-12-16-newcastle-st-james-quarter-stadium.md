@@ -24,6 +24,9 @@ social_image: newcastle-st-james-quarter-stadium-wide.png
 
 **كلام الرئيس:** ياسر الرميان، رئيس مجلس إدارة نيوكاسل، قال إن أحسن الملاعب فى العالم بقت «محركات نمو» للأندية والمدن والمجتمعات، وإن الملعب الجديد المفروض يبقى واحد من أحسن الأمثلة على ده (بيان النادى وESPN).
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330241920020302)
+
 ## المصادر
 - [نيوكاسل يونايتد: النادى يعلن طموحه لملعب عالمى جديد](https://www.newcastleunited.com/en/news/newcastle-united-sets-out-bold-ambition-for-a-new-world-class-stadium)
 - [ESPN: نيوكاسل يخطط لملعب جديد ويهدم سانت جيمس بارك](https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium)
