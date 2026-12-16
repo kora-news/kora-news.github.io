@@ -418,6 +418,28 @@
       "publishedOn": null,
       "checkedAt": "2026-11-29T11:12:00+02:00",
       "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    },
+    {
+      "id": "fulham-slade",
+      "title": "فولهام: سليد ينتقل إلى يوفيل تاون على سبيل الإعارة",
+      "url": "https://www.fulhamfc.com/news/2026/december/03/slade-joins-yeovil-on-loan/",
+      "publisher": "Fulham FC",
+      "kind": "official",
+      "publishedOn": "2026-12-03",
+      "checkedAt": "2026-12-16T13:58:00+02:00",
+      "noteAr": "إعلان النادي الرسمي."
+    }
+  ],
+  "loans": [
+    {
+      "nameEn": "Bradley Slade",
+      "nameAr": "برادلي سليد",
+      "clubAr": "يوفيل تاون",
+      "noteAr": "إعارة قصيرة إلى يوفيل تاون",
+      "sourceIds": [
+        "fulham-slade",
+        "current-squad"
+      ]
     }
   ]
 }

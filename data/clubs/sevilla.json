@@ -367,5 +367,31 @@
         "positionAr": "حارس مرمى"
       }
     ]
-  }
+  },
+  "outOfSquad": [
+    {
+      "nameEn": "Iker Muñoz",
+      "nameAr": "إيكر مونيوث",
+      "reasonAr": "من كانترا/الفريق الثاني، لم يُثبت له مركز في الفريق الأول.",
+      "sourceIds": [
+        "current-squad"
+      ]
+    },
+    {
+      "nameEn": "Manuel Ángel Castillo",
+      "nameAr": "مانويل أنخيل كاستيو",
+      "reasonAr": "من الفريق الثاني (إشبيلية أتلتيكو).",
+      "sourceIds": [
+        "current-squad"
+      ]
+    },
+    {
+      "nameEn": "Ibrahima Sow",
+      "nameAr": "إبراهيما سوو",
+      "reasonAr": "من كانترا النادي، ولم يُثبت مركز في الفريق الأول.",
+      "sourceIds": [
+        "current-squad"
+      ]
+    }
+  ]
 }

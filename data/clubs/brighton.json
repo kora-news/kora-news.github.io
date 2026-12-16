@@ -429,5 +429,26 @@
       "checkedAt": "2026-11-29T11:12:00+02:00",
       "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
     }
+  ],
+  "loans": [
+    {
+      "nameEn": "Brajan Gruda",
+      "nameAr": "برايان جرودا",
+      "clubAr": "لايبزيغ",
+      "noteAr": "معار إلى لايبزيغ",
+      "sourceIds": [
+        "current-squad"
+      ]
+    }
+  ],
+  "outOfSquad": [
+    {
+      "nameEn": "George Munday",
+      "nameAr": "جورج موندي",
+      "reasonAr": "لاعب تحت 21، لم يلعب للفريق الأول.",
+      "sourceIds": [
+        "current-squad"
+      ]
+    }
   ]
 }

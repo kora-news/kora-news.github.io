@@ -526,6 +526,36 @@
       "publishedOn": "2026-07-01",
       "checkedAt": "2026-12-09T18:35:00+02:00",
       "noteAr": "إعارة موسم 2026/27 من نيوكاسل إلى إشبيلية."
+    },
+    {
+      "id": "nufc-cordero",
+      "title": "نيوكاسل: صفحة اللاعب أنطونيو كورديرو (على سبيل الإعارة)",
+      "url": "https://www.newcastleunited.com/en/teams/mens-team/antonio-cordero",
+      "publisher": "Newcastle United",
+      "kind": "official",
+      "checkedAt": "2026-12-16T13:58:00+02:00",
+      "noteAr": "صفحة النادي الرسمية تصفه بأنه على سبيل الإعارة."
+    }
+  ],
+  "loans": [
+    {
+      "nameEn": "Odysseas Vlachodimos",
+      "nameAr": "أوديسياس فلاخوديموس",
+      "clubAr": "إشبيلية",
+      "noteAr": "معار إلى إشبيلية",
+      "sourceIds": [
+        "current-squad"
+      ]
+    },
+    {
+      "nameEn": "Antoñito Cordero",
+      "nameAr": "أنتونيتو كورديرو",
+      "clubAr": "قادس",
+      "noteAr": "معار إلى قادس",
+      "sourceIds": [
+        "nufc-cordero",
+        "current-squad"
+      ]
     }
   ]
 }
