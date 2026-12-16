@@ -1,7 +1,7 @@
 {
   "scope": "Current club first-team directory players; staged profile and current-shirt photo coverage",
-  "targetCount": 1133,
-  "profileCount": 1130,
+  "targetCount": 1120,
+  "profileCount": 1120,
   "players": [
     {
       "clubId": "ac-milan",
@@ -3557,18 +3557,6 @@
     },
     {
       "clubId": "brighton",
-      "nameEn": "George Munday",
-      "number": 46,
-      "positionAr": "مهاجم",
-      "loanClubId": null,
-      "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "george-munday",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "brighton",
       "nameEn": "Nehemiah Oriola",
       "number": 49,
       "positionAr": "لاعب وسط",
@@ -3614,18 +3602,6 @@
       "profileId": "steven-hall",
       "profileStatus": "published",
       "photoStatus": "current-shirt-rights-unconfirmed"
-    },
-    {
-      "clubId": "brighton",
-      "nameEn": "Brajan Gruda",
-      "number": null,
-      "positionAr": "لاعب وسط",
-      "loanClubId": "leipzig",
-      "squadSource": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "brajan-gruda",
-      "profileStatus": "published-at-loan-club",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "chelsea",
@@ -5009,18 +4985,6 @@
     },
     {
       "clubId": "everton",
-      "nameEn": "Martin Sherif",
-      "number": 67,
-      "positionAr": "مهاجم",
-      "loanClubId": null,
-      "squadSource": "https://www.premierleague.com/clubs/7/Everton/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "martin-sherif",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "everton",
       "nameEn": "Malik Olayiwola",
       "number": 76,
       "positionAr": "لاعب وسط",
@@ -5388,18 +5352,6 @@
       "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "dino-kaiser",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "fulham",
-      "nameEn": "Bradley Slade",
-      "number": 40,
-      "positionAr": "مدافع",
-      "loanClubId": null,
-      "squadSource": "https://www.premierleague.com/clubs/34/Fulham/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "bradley-slade",
       "profileStatus": "published",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
@@ -6446,18 +6398,6 @@
       "profileId": "jack-clarke",
       "profileStatus": "published",
       "photoStatus": "current-shirt-rights-unconfirmed"
-    },
-    {
-      "clubId": "ipswich-town",
-      "nameEn": "Dan Neil",
-      "number": null,
-      "positionAr": "لاعب وسط",
-      "loanClubId": null,
-      "squadSource": "https://www.premierleague.com/clubs/8/Ipswich-Town/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "dan-neil",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "juventus",
@@ -8065,18 +8005,6 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "basar-onal",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "lille",
-      "nameEn": "Félix Correia",
-      "number": 27,
-      "positionAr": "مهاجم",
-      "loanClubId": "sevilla",
-      "squadSource": "https://losc.fr/effectif/lille/76",
-      "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
-      "profileId": "felix-correia",
-      "profileStatus": "published-at-loan-club",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
@@ -10204,30 +10132,6 @@
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
-      "clubId": "newcastle-united",
-      "nameEn": "Antoñito Cordero",
-      "number": null,
-      "positionAr": "مهاجم",
-      "loanClubId": null,
-      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "antonito-cordero",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "newcastle-united",
-      "nameEn": "Odysseas Vlachodimos",
-      "number": null,
-      "positionAr": "حارس مرمى",
-      "loanClubId": "sevilla",
-      "squadSource": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "odysseas-vlachodimos",
-      "profileStatus": "published-at-loan-club",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
       "clubId": "nice",
       "nameEn": "Yéhvann Diouf",
       "number": 23,
@@ -12125,30 +12029,6 @@
     },
     {
       "clubId": "sevilla",
-      "nameEn": "Fran González",
-      "number": 13,
-      "positionAr": "حارس مرمى",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "fran-gonzalez",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
-      "nameEn": "Rafael Romero",
-      "number": 33,
-      "positionAr": "حارس مرمى",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "rafael-romero",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
       "nameEn": "Juan Iglesias",
       "number": 2,
       "positionAr": "مدافع",
@@ -12197,66 +12077,6 @@
     },
     {
       "clubId": "sevilla",
-      "nameEn": "Arouna Sangante",
-      "number": 12,
-      "positionAr": "مدافع",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "arouna-sangante",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
-      "nameEn": "Gabriel Suazo",
-      "number": 17,
-      "positionAr": "مدافع",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "gabriel-suazo",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
-      "nameEn": "José Ángel Carmona",
-      "number": 22,
-      "positionAr": "مدافع",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "jose-angel-carmona",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
-      "nameEn": "Marcão",
-      "number": 23,
-      "positionAr": "مدافع",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "marcao",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
-      "nameEn": "Iker Muñoz",
-      "number": 34,
-      "positionAr": "مدافع",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "iker-munoz",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
       "nameEn": "Lucien Agoumé",
       "number": 6,
       "positionAr": "لاعب وسط",
@@ -12269,66 +12089,6 @@
     },
     {
       "clubId": "sevilla",
-      "nameEn": "Giorgi Kochorashvili",
-      "number": 8,
-      "positionAr": "لاعب وسط",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "giorgi-kochorashvili",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
-      "nameEn": "Manu Bueno",
-      "number": 14,
-      "positionAr": "لاعب وسط",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "manu-bueno",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
-      "nameEn": "Jon Guridi",
-      "number": 18,
-      "positionAr": "لاعب وسط",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "jon-guridi",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
-      "nameEn": "Youssouf Fofana",
-      "number": 24,
-      "positionAr": "لاعب وسط",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "youssouf-fofana",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
-      "nameEn": "Nico Guillén",
-      "number": 27,
-      "positionAr": "لاعب وسط",
-      "loanClubId": null,
-      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
-      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "nico-guillen",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sevilla",
       "nameEn": "Alfon González",
       "number": 7,
       "positionAr": "مهاجم",
@@ -12336,6 +12096,18 @@
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
       "profileId": "alfon-gonzalez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "sevilla",
+      "nameEn": "Giorgi Kochorashvili",
+      "number": 8,
+      "positionAr": "لاعب وسط",
+      "loanClubId": null,
+      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
+      "profileId": "giorgi-kochorashvili",
       "profileStatus": "published",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
@@ -12377,6 +12149,42 @@
     },
     {
       "clubId": "sevilla",
+      "nameEn": "Arouna Sangante",
+      "number": 12,
+      "positionAr": "مدافع",
+      "loanClubId": null,
+      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
+      "profileId": "arouna-sangante",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "sevilla",
+      "nameEn": "Fran González",
+      "number": 13,
+      "positionAr": "حارس مرمى",
+      "loanClubId": null,
+      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
+      "profileId": "fran-gonzalez",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "sevilla",
+      "nameEn": "Manu Bueno",
+      "number": 14,
+      "positionAr": "لاعب وسط",
+      "loanClubId": null,
+      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
+      "profileId": "manu-bueno",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "sevilla",
       "nameEn": "Isaac Romero",
       "number": 16,
       "positionAr": "مهاجم",
@@ -12384,6 +12192,30 @@
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
       "profileId": "isaac-romero",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "sevilla",
+      "nameEn": "Gabriel Suazo",
+      "number": 17,
+      "positionAr": "مدافع",
+      "loanClubId": null,
+      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
+      "profileId": "gabriel-suazo",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "sevilla",
+      "nameEn": "Jon Guridi",
+      "number": 18,
+      "positionAr": "لاعب وسط",
+      "loanClubId": null,
+      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
+      "profileId": "jon-guridi",
       "profileStatus": "published",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
@@ -12425,13 +12257,49 @@
     },
     {
       "clubId": "sevilla",
-      "nameEn": "Manuel Ángel Castillo",
-      "number": 26,
-      "positionAr": "مهاجم",
+      "nameEn": "José Ángel Carmona",
+      "number": 22,
+      "positionAr": "مدافع",
       "loanClubId": null,
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "manuel-angel-castillo",
+      "profileId": "jose-angel-carmona",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "sevilla",
+      "nameEn": "Marcão",
+      "number": 23,
+      "positionAr": "مدافع",
+      "loanClubId": null,
+      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
+      "profileId": "marcao",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "sevilla",
+      "nameEn": "Youssouf Fofana",
+      "number": 24,
+      "positionAr": "لاعب وسط",
+      "loanClubId": null,
+      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
+      "profileId": "youssouf-fofana",
+      "profileStatus": "published",
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
+    },
+    {
+      "clubId": "sevilla",
+      "nameEn": "Nico Guillén",
+      "number": 27,
+      "positionAr": "لاعب وسط",
+      "loanClubId": null,
+      "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
+      "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
+      "profileId": "nico-guillen",
       "profileStatus": "published",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
@@ -12449,13 +12317,13 @@
     },
     {
       "clubId": "sevilla",
-      "nameEn": "Ibrahima Sow",
-      "number": 37,
-      "positionAr": "مهاجم",
+      "nameEn": "Rafael Romero",
+      "number": 33,
+      "positionAr": "حارس مرمى",
       "loanClubId": null,
       "squadSource": "https://sevillafc.es/actualidad/noticias/relacion-dorsales-primer-equipo-temporada-2026-2027",
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
-      "profileId": "ibrahima-sow",
+      "profileId": "rafael-romero",
       "profileStatus": "published",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
@@ -13140,30 +13008,6 @@
       "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jack-whittaker",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sunderland",
-      "nameEn": "Aji Alese",
-      "number": 42,
-      "positionAr": "مدافع",
-      "loanClubId": null,
-      "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "aji-alese",
-      "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
-    },
-    {
-      "clubId": "sunderland",
-      "nameEn": "Abdoullah Ba",
-      "number": 46,
-      "positionAr": "لاعب وسط",
-      "loanClubId": null,
-      "squadSource": "https://www.premierleague.com/clubs/29/Sunderland/overview",
-      "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
-      "profileId": "abdoullah-ba",
       "profileStatus": "published",
       "photoStatus": "awaiting-licensed-current-shirt-photo"
     },

@@ -331,11 +331,6 @@
         "positionAr": "مدافع"
       },
       {
-        "nameEn": "George Munday",
-        "number": 46,
-        "positionAr": "مهاجم"
-      },
-      {
         "nameEn": "Nehemiah Oriola",
         "number": 49,
         "positionAr": "لاعب وسط"
@@ -354,13 +349,6 @@
         "nameEn": "Steven Hall",
         "number": 61,
         "positionAr": "حارس مرمى"
-      },
-      {
-        "nameEn": "Brajan Gruda",
-        "number": null,
-        "positionAr": "لاعب وسط",
-        "profileClubId": "leipzig",
-        "loanNoteAr": "معار إلى لايبزيغ"
       }
     ]
   },

@@ -242,16 +242,6 @@
         "positionAr": "حارس مرمى"
       },
       {
-        "nameEn": "Fran González",
-        "number": 13,
-        "positionAr": "حارس مرمى"
-      },
-      {
-        "nameEn": "Rafael Romero",
-        "number": 33,
-        "positionAr": "حارس مرمى"
-      },
-      {
         "nameEn": "Juan Iglesias",
         "number": 2,
         "positionAr": "مدافع"
@@ -272,64 +262,19 @@
         "positionAr": "مدافع"
       },
       {
-        "nameEn": "Arouna Sangante",
-        "number": 12,
-        "positionAr": "مدافع"
-      },
-      {
-        "nameEn": "Gabriel Suazo",
-        "number": 17,
-        "positionAr": "مدافع"
-      },
-      {
-        "nameEn": "José Ángel Carmona",
-        "number": 22,
-        "positionAr": "مدافع"
-      },
-      {
-        "nameEn": "Marcão",
-        "number": 23,
-        "positionAr": "مدافع"
-      },
-      {
-        "nameEn": "Iker Muñoz",
-        "number": 34,
-        "positionAr": "مدافع"
-      },
-      {
         "nameEn": "Lucien Agoumé",
         "number": 6,
-        "positionAr": "لاعب وسط"
-      },
-      {
-        "nameEn": "Giorgi Kochorashvili",
-        "number": 8,
-        "positionAr": "لاعب وسط"
-      },
-      {
-        "nameEn": "Manu Bueno",
-        "number": 14,
-        "positionAr": "لاعب وسط"
-      },
-      {
-        "nameEn": "Jon Guridi",
-        "number": 18,
-        "positionAr": "لاعب وسط"
-      },
-      {
-        "nameEn": "Youssouf Fofana",
-        "number": 24,
-        "positionAr": "لاعب وسط"
-      },
-      {
-        "nameEn": "Nico Guillén",
-        "number": 27,
         "positionAr": "لاعب وسط"
       },
       {
         "nameEn": "Alfon González",
         "number": 7,
         "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Giorgi Kochorashvili",
+        "number": 8,
+        "positionAr": "لاعب وسط"
       },
       {
         "nameEn": "Robbie Ure",
@@ -347,9 +292,34 @@
         "positionAr": "مهاجم"
       },
       {
+        "nameEn": "Arouna Sangante",
+        "number": 12,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Fran González",
+        "number": 13,
+        "positionAr": "حارس مرمى"
+      },
+      {
+        "nameEn": "Manu Bueno",
+        "number": 14,
+        "positionAr": "لاعب وسط"
+      },
+      {
         "nameEn": "Isaac Romero",
         "number": 16,
         "positionAr": "مهاجم"
+      },
+      {
+        "nameEn": "Gabriel Suazo",
+        "number": 17,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Jon Guridi",
+        "number": 18,
+        "positionAr": "لاعب وسط"
       },
       {
         "nameEn": "Lucas Stassin",
@@ -367,9 +337,24 @@
         "positionAr": "مهاجم"
       },
       {
-        "nameEn": "Manuel Ángel Castillo",
-        "number": 26,
-        "positionAr": "مهاجم"
+        "nameEn": "José Ángel Carmona",
+        "number": 22,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Marcão",
+        "number": 23,
+        "positionAr": "مدافع"
+      },
+      {
+        "nameEn": "Youssouf Fofana",
+        "number": 24,
+        "positionAr": "لاعب وسط"
+      },
+      {
+        "nameEn": "Nico Guillén",
+        "number": 27,
+        "positionAr": "لاعب وسط"
       },
       {
         "nameEn": "Miguel Sierra",
@@ -377,9 +362,9 @@
         "positionAr": "مهاجم"
       },
       {
-        "nameEn": "Ibrahima Sow",
-        "number": 37,
-        "positionAr": "مهاجم"
+        "nameEn": "Rafael Romero",
+        "number": 33,
+        "positionAr": "حارس مرمى"
       }
     ]
   }
