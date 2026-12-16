@@ -6,8 +6,7 @@
   "checkedAt": "2026-12-09T11:10:00+02:00",
   "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
   "unresolved": [
-    "الأكثر تتويجا مع النادي غير موثق.",
-    "قائمة الهدافين من مرجع غير رسمي (ويكيبيديا) حتى 31 يوليو 2025 ولا تشمل ما بعد ذلك."
+    "الأكثر تتويجا مع النادي غير موثق."
   ],
   "history": {
     "textAr": "تأسس نابولي عام 1926 ويلعب على ملعب دييجو أرماندو مارادونا، الذي كان يسمى سان باولو منذ 1959 وأعيدت تسميته بعد وفاة مارادونا عام 2020 بحسب المرجع. أعاد المنتج أوريليو دي لورينتيس تأسيس النادي عام 2004 بعد إفلاسه، وعاد إلى الدوري الإيطالي الممتاز عام 2007. يضم سجل النادي الرسمي 4 ألقاب دوري و6 كأس إيطاليا ولقب كأس الاتحاد الأوروبي 1988/89 و3 كؤوس سوبر، آخرها موسم 2025/26. يلعب بالقميص السماوي.",
@@ -84,8 +83,8 @@
     "noteAr": "الأعداد تطابق إجمالي موقع النادي الرسمي (4 و6 و1 و3)."
   },
   "topScorers": {
-    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في المباريات الرسمية بحسب المرجع.",
-    "asOf": "2025-07-31",
+    "scopeAr": "أكثر عشرة لاعبين تسجيلا مع النادي في المباريات الرسمية من قاعدة Napolipedia المحدثة في 21 أكتوبر 2026. رقم كاريكا هنا 96 وهو القيمة البديلة الموثقة (الأساسية 95)، وسالوسترو 108 (قيمة بديلة 113).",
+    "asOf": "2026-10-21",
     "complete": true,
     "items": [
       {
@@ -94,7 +93,7 @@
         "nameEn": "Dries Mertens",
         "goals": 148,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       },
       {
@@ -103,7 +102,7 @@
         "nameEn": "Lorenzo Insigne",
         "goals": 122,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       },
       {
@@ -112,7 +111,7 @@
         "nameEn": "Marek Hamšík",
         "goals": 121,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       },
       {
@@ -121,7 +120,7 @@
         "nameEn": "Diego Maradona",
         "goals": 115,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       },
       {
@@ -130,7 +129,7 @@
         "nameEn": "Attila Sallustro",
         "goals": 108,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       },
       {
@@ -139,7 +138,7 @@
         "nameEn": "Edinson Cavani",
         "goals": 104,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       },
       {
@@ -148,7 +147,7 @@
         "nameEn": "Antonio Vojak",
         "goals": 103,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       },
       {
@@ -157,7 +156,7 @@
         "nameEn": "José Altafini",
         "goals": 97,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       },
       {
@@ -166,7 +165,7 @@
         "nameEn": "Careca",
         "goals": 96,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       },
       {
@@ -175,7 +174,7 @@
         "nameEn": "Gonzalo Higuaín",
         "goals": 91,
         "sourceIds": [
-          "scorers"
+          "napolipedia-scorers"
         ]
       }
     ],
@@ -290,6 +289,16 @@
       "publishedOn": "2026-12-13",
       "checkedAt": "2026-12-16T13:50:00+02:00",
       "noteAr": "مصدر ثانٍ للنتيجة نفسها."
+    },
+    {
+      "id": "napolipedia-scorers",
+      "title": "Napolipedia: قائمة هدّافي نابولي التاريخيين",
+      "url": "https://calcio.napoli.it/statistiche/index.html",
+      "publisher": "Calcio Napoli (Napolipedia)",
+      "kind": "reference",
+      "publishedOn": "2026-10-21",
+      "checkedAt": "2026-12-16T13:55:00+02:00",
+      "noteAr": "قاعدة إحصائية محدثة في 21 أكتوبر 2026، وتذكر القيم البديلة عند وجود خلاف."
     }
   ],
   "squad": {

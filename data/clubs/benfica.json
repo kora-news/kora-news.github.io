@@ -7,8 +7,7 @@
   "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
   "unresolved": [
     "مواسم الألقاب غير معروضة في صفحة النادي، فالأعداد فقط.",
-    "قائمة الهدافين التاريخيين لم تُوثق بعد.",
-    "الأكثر تتويجا مع النادي غير موثق."
+    "قائمة الهدافين التاريخيين لم تُوثق بعد."
   ],
   "history": {
     "textAr": "يعرض موقع بنفيكا الرسمي في سجل ألقابه: 38 لقبا للدوري البرتغالي، و26 لكأس البرتغال، ولقبين في كأس أوروبا للأندية البطلة، و10 كؤوس سوبر، و8 كؤوس رابطة، و3 ألقاب في بطولة البرتغال، ولقب كأس لاتينا.",
@@ -117,10 +116,22 @@
   },
   "mostDecorated": {
     "scopeAr": "المطلوب جميع ألقاب اللاعب الرسمية مع النادي.",
-    "asOf": "2026-12-09",
-    "status": "unresolved",
-    "items": [],
-    "noteAr": "لم نعثر على سجل موثق يحسم من هو الأكثر تتويجا، ولا نخمن اسما غير مثبت."
+    "asOf": "2018-09-26",
+    "status": "verified",
+    "items": [
+      {
+        "nameAr": "لويساو",
+        "nameEn": "Luisão",
+        "titles": 20,
+        "sourceIds": [
+          "luisao-record",
+          "ligaportugal-luisao"
+        ],
+        "noteAr": "عشرون لقباً في 15 عاماً مع بنفيكا."
+      }
+    ],
+    "noteAr": "النادي ورابطة الدوري أعلنا في 2018 أن لويساو هو اللاعب الأكثر تتويجاً في تاريخ بنفيكا بعشرين لقباً، ولم نجد إعلاناً أحدث من النادي يغيّر الرقم.",
+    "checkedAt": "2026-12-16T13:55:00+02:00"
   },
   "crest": {
     "status": "rights-review",
@@ -166,6 +177,26 @@
       "publishedOn": "2026-12-14",
       "checkedAt": "2026-12-16T13:50:00+02:00",
       "noteAr": "مصدر ثانٍ رسمي للنتيجة نفسها."
+    },
+    {
+      "id": "luisao-record",
+      "title": "بنفيكا: لويساو أكثر لاعب تتويجاً في تاريخ النادي بعشرين لقباً",
+      "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2018-2019/09/26/futebol-benfica-luisao-15-anos-20-trofeus-do-camisola-4",
+      "publisher": "SL Benfica",
+      "kind": "official",
+      "publishedOn": "2018-09-26",
+      "checkedAt": "2026-12-16T13:55:00+02:00",
+      "noteAr": "إعلان النادي الرسمي."
+    },
+    {
+      "id": "ligaportugal-luisao",
+      "title": "Liga Portugal: لويساو يعتزل بعد 538 مباراة و20 لقباً مع بنفيكا",
+      "url": "https://www.ligaportugal.pt/pt/epocas/20182019/noticias/geral/luisao-despede-se-do-futebol-apos-538-jogos-e-20-titulos-pelo-sl-benfica/",
+      "publisher": "Liga Portugal",
+      "kind": "official",
+      "publishedOn": "2018-09-25",
+      "checkedAt": "2026-12-16T13:55:00+02:00",
+      "noteAr": "مصدر ثانٍ للرقم نفسه."
     }
   ],
   "squad": {
