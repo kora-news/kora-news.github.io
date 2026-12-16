@@ -8,7 +8,6 @@
   "unresolved": [
     "قائمة الهدافين التاريخيين لم تُوثق بعد.",
     "الأكثر تتويجا مع النادي غير موثق.",
-    "آخر نتيجة مكتملة لم تُوثق بعد من مصدرين.",
     "التاريخ والتأسيس: لم يُدرج منه إلا ما في قائمة الجوائز الرسمية."
   ],
   "history": {
@@ -138,8 +137,21 @@
     "noteAr": "لم نوثق قائمة الهدافين التاريخيين بعد من مصدر موثوق، فلا نعرض أرقاما غير مؤكدة."
   },
   "latestResult": {
-    "status": "unresolved",
-    "noteAr": "لم تُوثق آخر نتيجة بعد من مصدرين، فلا نعرض رقما غير مؤكد."
+    "status": "verified",
+    "playedOn": "2026-12-13",
+    "competitionAr": "الدوري الهولندي",
+    "homeTeamAr": "بي إس في أيندهوفن",
+    "awayTeamAr": "تيلستار",
+    "homeScore": 4,
+    "awayScore": 1,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "الجولة 16 على ملعب فيليبس. سجل تيل وبيبي في الشوط الأول.",
+    "sourceIds": [
+      "psv-result",
+      "vi-result"
+    ],
+    "checkedAt": "2026-12-16T13:50:00+02:00"
   },
   "latestTrophy": {
     "status": "verified",
@@ -170,7 +182,7 @@
       "publisher": "PSV",
       "kind": "official",
       "publishedOn": null,
-      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "checkedAt": "2026-12-16T13:45:00+02:00",
       "noteAr": "الأسماء والأرقام والمراكز كما تعرضها صفحة الفريق الرسمية."
     },
     {
@@ -182,11 +194,31 @@
       "publishedOn": null,
       "checkedAt": "2026-12-09T11:30:00+02:00",
       "noteAr": "جدول الجوائز بمواسمها، والأعداد محسوبة من صفوفه."
+    },
+    {
+      "id": "psv-result",
+      "title": "PSV: فوز 4-1 على تيلستار",
+      "url": "https://www.psv.nl/media/artikel/liveblog-psv-kent-zorgeloze-middag-en-boekt-ruime-4-1-zege-op-telstar",
+      "publisher": "PSV",
+      "kind": "official",
+      "publishedOn": "2026-12-13",
+      "checkedAt": "2026-12-16T13:50:00+02:00",
+      "noteAr": "تقرير النادي الرسمي."
+    },
+    {
+      "id": "vi-result",
+      "title": "Voetbal International: بي إس في وتيلستار 4-1",
+      "url": "https://www.vi.nl/wedstrijden/2026-12-13/psv-vs-sc-telstar",
+      "publisher": "Voetbal International",
+      "kind": "media",
+      "publishedOn": "2026-12-13",
+      "checkedAt": "2026-12-16T13:50:00+02:00",
+      "noteAr": "مصدر ثانٍ للنتيجة نفسها."
     }
   ],
   "squad": {
     "status": "verified",
-    "checkedAt": "2026-12-09T11:30:00+02:00",
+    "checkedAt": "2026-12-16T13:45:00+02:00",
     "scopeAr": "الفريق الأول للرجال كما تعرضه صفحة الفريق الرسمية عند المراجعة. المراكز كما يصنفها النادي.",
     "sourceIds": [
       "current-squad"

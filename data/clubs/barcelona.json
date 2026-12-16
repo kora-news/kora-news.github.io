@@ -543,7 +543,7 @@
       "id": "current-squad",
       "title": "دليل الفريق الأول الحالي على موقع النادي",
       "url": "https://www.fcbarcelona.com/en/football/first-team/squad",
-      "checkedAt": "2026-11-23T13:39:00+02:00"
+      "checkedAt": "2026-12-16T13:45:00+02:00"
     },
     {
       "id": "club-crest",
@@ -559,7 +559,7 @@
   ],
   "squad": {
     "status": "verified",
-    "checkedAt": "2026-11-23T13:39:00+02:00",
+    "checkedAt": "2026-12-16T13:45:00+02:00",
     "scopeAr": "قائمة الفريق الأول للرجال وفق دليل النادي عند المراجعة، وليست قائمة تسجيل لكل مسابقة أو تشكيلًا لمباراة. المراكز كما يصنفها النادي.",
     "sourceIds": [
       "current-squad"

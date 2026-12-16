@@ -7,7 +7,6 @@
   "scopeAr": "الفريق الأول للرجال؛ لا تشمل البيانات فرق السيدات أو الشباب أو المباريات الودية",
   "unresolved": [
     "الأكثر تتويجا مع النادي غير موثق.",
-    "آخر نتيجة مكتملة لم تُوثق بعد من مصدرين.",
     "قائمة الهدافين من مرجع غير رسمي (ويكيبيديا) حتى 31 يوليو 2025 ولا تشمل ما بعد ذلك."
   ],
   "history": {
@@ -183,8 +182,21 @@
     "noteAr": "الأرقام حتى 31 يوليو 2025؛ لم تُحدث بعدها."
   },
   "latestResult": {
-    "status": "unresolved",
-    "noteAr": "لم تُوثق آخر نتيجة بعد من مصدرين، فلا نعرض رقما غير مؤكد."
+    "status": "verified",
+    "playedOn": "2026-12-13",
+    "competitionAr": "الدوري الإيطالي",
+    "homeTeamAr": "نابولي",
+    "awayTeamAr": "ميلان",
+    "homeScore": 1,
+    "awayScore": 1,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "الجولة 15 على ملعب دييجو أرماندو مارادونا. سجل بوليسيتش لميلان في الدقيقة 46 وماكتوميناي لنابولي في الدقيقة 52.",
+    "sourceIds": [
+      "seriea-result",
+      "milan-report"
+    ],
+    "checkedAt": "2026-12-16T13:50:00+02:00"
   },
   "latestTrophy": {
     "status": "verified",
@@ -258,6 +270,26 @@
       "publishedOn": null,
       "checkedAt": "2026-12-09T11:10:00+02:00",
       "noteAr": "جدول الهدافين حتى 31 يوليو 2025، مباريات رسمية فقط."
+    },
+    {
+      "id": "seriea-result",
+      "title": "الدوري الإيطالي: تقرير مباراة نابولي وميلان 1-1",
+      "url": "https://www.legaseriea.it/serie-a/news/napoli-milan-2026-2027-1-1-cronaca-risultato-gol",
+      "publisher": "Lega Serie A",
+      "kind": "official",
+      "publishedOn": "2026-12-13",
+      "checkedAt": "2026-12-16T13:50:00+02:00",
+      "noteAr": "النتيجة والهدّافون من تقرير رابطة الدوري."
+    },
+    {
+      "id": "milan-report",
+      "title": "ميلان: تقرير التعادل 1-1 في نابولي",
+      "url": "https://www.acmilan.com/it/news/articoli/serie_a/2026-12-13/pareggio-esterno-contro-il-napoli-1-1-al-maradona",
+      "publisher": "AC Milan",
+      "kind": "official",
+      "publishedOn": "2026-12-13",
+      "checkedAt": "2026-12-16T13:50:00+02:00",
+      "noteAr": "مصدر ثانٍ للنتيجة نفسها."
     }
   ],
   "squad": {

@@ -8,8 +8,7 @@
   "unresolved": [
     "مواسم الألقاب غير معروضة في صفحة النادي، فالأعداد فقط.",
     "قائمة الهدافين التاريخيين لم تُوثق بعد.",
-    "الأكثر تتويجا مع النادي غير موثق.",
-    "آخر نتيجة مكتملة لم تُوثق بعد من مصدرين."
+    "الأكثر تتويجا مع النادي غير موثق."
   ],
   "history": {
     "textAr": "يعرض موقع بنفيكا الرسمي في سجل ألقابه: 38 لقبا للدوري البرتغالي، و26 لكأس البرتغال، ولقبين في كأس أوروبا للأندية البطلة، و10 كؤوس سوبر، و8 كؤوس رابطة، و3 ألقاب في بطولة البرتغال، ولقب كأس لاتينا.",
@@ -96,8 +95,21 @@
     "noteAr": "لم نوثق قائمة الهدافين التاريخيين بعد من مصدر موثوق، فلا نعرض أرقاما غير مؤكدة."
   },
   "latestResult": {
-    "status": "unresolved",
-    "noteAr": "لم تُوثق آخر نتيجة بعد من مصدرين، فلا نعرض رقما غير مؤكد."
+    "status": "verified",
+    "playedOn": "2026-12-14",
+    "competitionAr": "الدوري البرتغالي",
+    "homeTeamAr": "بنفيكا",
+    "awayTeamAr": "سبورتينج براجا",
+    "homeScore": 3,
+    "awayScore": 2,
+    "penaltyHomeScore": null,
+    "penaltyAwayScore": null,
+    "noteAr": "الجولة 14 على ملعب النور. سجل شيلديروب وإيكيفيري وبالينيا في الدقيقة 90+5، وبراجا عن طريق باو فيكتور وريكاردو هورتا.",
+    "sourceIds": [
+      "benfica-result",
+      "fpf-result"
+    ],
+    "checkedAt": "2026-12-16T13:50:00+02:00"
   },
   "latestTrophy": {
     "status": "unresolved",
@@ -122,7 +134,7 @@
       "publisher": "SL Benfica",
       "kind": "official",
       "publishedOn": null,
-      "checkedAt": "2026-12-09T11:30:00+02:00",
+      "checkedAt": "2026-12-16T13:45:00+02:00",
       "noteAr": "الأرقام والمراكز كما يعرضها الموقع؛ الأسماء بالصيغة المعروضة (غالبا اسم العائلة فقط)."
     },
     {
@@ -134,11 +146,31 @@
       "publishedOn": null,
       "checkedAt": "2026-12-09T11:30:00+02:00",
       "noteAr": "الأعداد كما تعرضها الصفحة، دون المواسم. بطولة لشبونة (10) وتاتشا دي أونرا (18) إقليميتان ولا تحسبان هنا."
+    },
+    {
+      "id": "benfica-result",
+      "title": "بنفيكا: مركز مباريات، بنفيكا وبراجا 3-2",
+      "url": "https://www.slbenfica.pt/pt-pt/futebol/match-center/benfica-braga-14-dezembro-2026",
+      "publisher": "SL Benfica",
+      "kind": "official",
+      "publishedOn": "2026-12-14",
+      "checkedAt": "2026-12-16T13:50:00+02:00",
+      "noteAr": "النتيجة والهدّافون من مركز المباريات الرسمي."
+    },
+    {
+      "id": "fpf-result",
+      "title": "الاتحاد البرتغالي: بنفيكا وبراجا 3-2",
+      "url": "https://resultados.fpf.pt/Match/GetMatchInformation?matchId=2576584",
+      "publisher": "Federação Portuguesa de Futebol",
+      "kind": "official",
+      "publishedOn": "2026-12-14",
+      "checkedAt": "2026-12-16T13:50:00+02:00",
+      "noteAr": "مصدر ثانٍ رسمي للنتيجة نفسها."
     }
   ],
   "squad": {
     "status": "verified",
-    "checkedAt": "2026-12-09T11:30:00+02:00",
+    "checkedAt": "2026-12-16T13:45:00+02:00",
     "scopeAr": "الفريق الأول للرجال كما يعرضه موقع النادي عند المراجعة. المراكز كما يصنفها النادي.",
     "sourceIds": [
       "current-squad"
