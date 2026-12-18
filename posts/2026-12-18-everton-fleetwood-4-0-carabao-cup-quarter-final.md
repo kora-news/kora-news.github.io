@@ -23,6 +23,9 @@ social_image: everton-fleetwood-4-0-carabao-cup-quarter-final-wide.png
 ## نصف النهائي
 سيلتقي إيفرتون مع مانشستر سيتي على مدى مباراتين، وتقام مباراة الذهاب على ملعب هيل ديكنسون في الأسبوع الذي يبدأ 11 يناير.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330411762020302)
+
 ## المصادر
 - [إيفرتون: تقرير الفوز على فليتوود](https://www.evertonfc.com/news/2026/december/17/report-fleetwood-everton/)
 - [رابطة الأندية الإنجليزية: باري يقود إيفرتون إلى نصف النهائي](https://www.efl.com/news/2026/december/17/barry-on-target-again-as-everton-reach-carabao-cup-semi-finals/)

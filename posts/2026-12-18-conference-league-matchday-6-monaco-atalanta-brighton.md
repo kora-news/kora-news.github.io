@@ -33,6 +33,9 @@ social_image: conference-league-matchday-6-monaco-atalanta-brighton-wide.png
 ## النظام
 تأهلت الفرق الثمانية الأولى مباشرة إلى دور الـ16، وتلعب الفرق من المركز التاسع إلى الرابع والعشرين الملحق، بينما ودعت بقية الفرق البطولة.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330425976020302)
+
 ## المصادر
 - [أتالانتا: رباعية في ميلبي والتأهل](https://www.atalanta.it/news/poker-al-mjallby-atalanta-agli-ottavi-di-uefa-conference-league)
 - [النجم الأحمر: 2-1 على طرابزون](https://www.crvenazvezdafk.com/sr-latn/vesti/crvena-zvezda---trabzonspor-2-1-0-1)

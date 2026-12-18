@@ -29,6 +29,9 @@ social_image: real-madrid-real-avila-3-1-copa-round-of-32-wide.png
 
 وتُجرى قرعة دور الـ16 يوم الجمعة 18 ديسمبر في الساعة الواحدة بعد الظهر.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330411762020302)
+
 ## المصادر
 - [ريال مدريد: تقرير المباراة](https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/cronicas/cronica-avila-real-madrid-dieciseisavos-de-final-copa-del-rey-17-12-2026)
 - [آس: ريال مدريد يتأهل بتشكيل بديل](https://as.com/futbol/copa_del_rey/el-madrid-no-bromea-en-avila-f202612-n/)
