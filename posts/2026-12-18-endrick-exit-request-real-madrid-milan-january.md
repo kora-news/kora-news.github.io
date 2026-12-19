@@ -31,10 +31,27 @@ social_image: endrick-exit-request-real-madrid-milan-january-wide.png
 ## محيط اللاعب
 يقول محيط إندريك إنه كانت هناك عروض إعارة وبيع في الصيف الماضي، وإن Real Madrid لم يستمع لأي عرض في أغسطس، وإن اللاعب أُقنع بالمشروع قبل أن تقل دقائقه في هذا الموسم.
 
+## تحديث: مورينيو يغلق الباب نهائيًا
+قال مورينيو في مؤتمر صحفي صباح السبت 19 ديسمبر، عشية مواجهة Deportivo في Riazor، إنه لم يتحدث مع إندريك ولن يتحدث: «لم أتحدث ولن أتحدث. وإن كان الباب مغلقًا من قبل، فهو الآن أكثر إغلاقًا».
+
+ورفض المدرب البرتغالي وصف ما يجري بأنه قضية: «نتحدث عن قضية ليست قضية»، وقال إن اللاعب قد يكون أقل سعادة أو أكثر، لكنه لا يستطيع التأثير على الفريق: «عندي ثقة كبيرة في المجموعة، وثقة في احترافية إندريك، الذي أثبت لي في أفيلا أن احترافيته واحترامه لزملائه فوق حزنه».
+
+وفي آخر إجابة في المؤتمر وجه كلامه إلى نادٍ لم يسمه، في إشارة واضحة إلى Milan: «يضايقني أن يتحدث في الأمر من ليس من المفترض أن يتحدث. تخيلوا أنني أريد لاعبًا من نادٍ آخر، سيكون مزعجًا لهذا النادي أن أتحدث كل يوم وأرسل رسائل. هذا ليس أخلاقيًا وليس من عمل نادٍ له تاريخ كبير».
+
+وعن صورة عشاء النادي التي ظهر فيها محتضنًا إندريك: «الصورة جيدة جدًا. أقسم أنها لم تكن مرتبة، خرجت طبيعية، وكنت أمر على الطاولات للسلام على الناس».
+
+ومباراة Riazor هي آخر مباراة لريال مدريد في 2026، بحسب الموقع الرسمي للنادي.
+
 ## على فيسبوك
-[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330451560020302)
+[شوف البوست الأول على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330451560020302)
+
+[وشوف بوست رد مورينيو على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330592320020302)
 
 ## المصادر
+- [ماركا: مورينيو يهاجم ميلان وينفي وجود قضية إندريك](https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-acusa-milan-niega-haya-caso-endrick.html)
+- [الموقع الرسمي لريال مدريد: مؤتمر مورينيو قبل الديبور](https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/mourinho-19-12-2026)
+- [كادينا سير: مورينيو يرد على طلب إندريك](https://cadenaser.com/nacional/2026/12/19/mourinho-responde-a-la-peticion-de-endrick-de-salir-del-real-madrid-si-la-puerta-estaba-cerrada-ahora-esta-mas-cerrada-todavia-cadena-ser/)
+- [سبورت: المؤتمر الصحفي كاملًا](https://www.sport.es/es/noticias/real-madrid/mourinho-rueda-prensa-real-madrid-deportivo-137662114)
 - [كادينا سير: تصريح إندريك بعد مباراة أفيلا](https://cadenaser.com/nacional/2026/12/17/endrick-pide-salir-del-real-madrid-yo-quiero-salir-tener-minutos-y-jugar-cadena-ser/)
 - [كادينا سير: النادي يقول إنه اللاعب رقم 16 أو 17](https://cadenaser.com/nacional/2026/12/17/el-real-madrid-sostiene-que-endrick-es-el-jugador-16-o-17-de-la-plantilla-y-que-si-se-va-se-iria-un-suplente-cadena-ser/)
 - [آس: ميلان كان مستعدًا لدفع 80 مليون](https://as.com/futbol/primera/el-milan-ofrece-80m-por-endrick-f202612-n/)
