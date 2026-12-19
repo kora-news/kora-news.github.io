@@ -30,6 +30,9 @@ social_image: premier-league-round-16-newcastle-city-leeds-wide.png
 
 وحصل Coventry على أول نقطة له خارج ملعبه في الدوري هذا الموسم، وارتفع إلى المركز 14 بفارق أربع نقاط عن منطقة الهبوط، بينما بقي Bournemouth في المركز العاشر واستمرت سلسلة مبارياته بلا فوز إلى خمس.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330646050020302)
+
 ## المصادر
 - [Brentford: تقرير مباراة Brentford 1-4 Newcastle](https://www.brentfordfc.com/en/news/match-reports-brentford-1-newcastle-united-4-premier-league-19-12-2026)
 - [Manchester City: تقرير مباراة City 2-1 Hull](https://www.mancity.com/news/mens/manchester-city-v-hull-city-match-report-19-december-63933288)
