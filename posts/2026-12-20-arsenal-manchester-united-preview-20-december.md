@@ -29,6 +29,9 @@ social_image: arsenal-manchester-united-preview-20-december-wide.png
 
 أما أرتيتا فقال عن United إنه يستحق أكثر مما حصل عليه: «لو قيّمت ما رأيته في مبارياتهم الأخيرة والنتائج التي حصلوا عليها، كان يجب أن يحصلوا على أكثر بكثير. هناك الكثير لدعم ذلك، وهم غير محظوظين في لحظات معينة».
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330734280020302)
+
 ## المصادر
 - [Arsenal: معاينة مباراة Arsenal وManchester United](https://www.arsenal.com/news/preview-arsenal-v-manchester-united-ag0cd6c4vAeK)
 - [BBC Sport: مؤتمر بوتشيتينو قبل المباراة](https://www.bbc.co.uk/sport/football/articles/cm9300z4ggwgo)
