@@ -30,6 +30,9 @@ social_image: milan-gila-knee-injury-surgery-out-months-wide.png
 
 ويستعد Milan لسوق يناير في ظل غياب خيلا، في وقت ذكرت فيه Corriere della Sera أن النادي يفكر في التعاقد مع مدافع، وأن اسم إيناسيو مطروح.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330766530020302)
+
 ## المصادر
 - [ANSA: بيان Milan عن إصابة خيلا](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/milan-per-gila-lussazione-rotula-e-completa-rottura-del-tendine-rotuleo_8e8ceecb-8e18-452d-8d8a-3ab4e432c6f6.html)
 - [Sky Sport Italia: خيلا يُجرى له عملية ويغيب 9-10 أشهر](https://sport.sky.it/calcio/serie-a/2026/12/20/infortunio-gila-milan-news)
