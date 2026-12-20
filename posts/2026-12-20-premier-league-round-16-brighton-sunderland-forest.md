@@ -31,6 +31,9 @@ social_image: premier-league-round-16-brighton-sunderland-forest-wide.png
 
 وفي الشوط الثاني قلّص موكييلي الفارق برأسية من عرضية تراي هيوم في الدقيقة 75، قبل أن يخطف كيفن دانسو التعادل برأسية أخرى من عرضية هيوم في الدقيقة الرابعة من الوقت بدل الضائع، ليفشل Palace في الحفاظ على تقدمه بهدفين للمرة الثانية.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330777138020302)
+
 ## المصادر
 - [Sky Sports: تقرير Brighton 4-0 Ipswich](https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597)
 - [Sky Sports: تقرير Sunderland 2-2 Crystal Palace](https://www.skysports.com/football/news/13623825/sunderland-2-2-crystal-palace-kevin-danso-scores-last-gasp-equaliser-as-eagles-fail-to-hold-on-to-another-lead)
