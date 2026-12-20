@@ -28,6 +28,9 @@ social_image: barcelona-3-0-real-sociedad-raphinha-brace-wide.png
 ## الصدارة
 الفوز رفع Barcelona إلى 11 نقطة من Real Madrid في صدارة الدوري الإسباني، في آخر مباراة للفريق في 2026 قبل عطلة الشتاء، وأمام 54,857 متفرجًا على ملعب سبوتيفاي كامب نو.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330705966020302)
+
 ## المصادر
 - [FC Barcelona: تقرير مباراة Barcelona 3-0 Real Sociedad](https://www.fcbarcelona.com/en/football/first-team/news/4626254/fc-barcelona-3-0-real-sociedad-winning-end-to-2026)
 - [BBC Sport: ثنائية رافينيا وBarcelona بعشرة لاعبين يفوز على Real Sociedad](https://www.bbc.com/sport/football)
