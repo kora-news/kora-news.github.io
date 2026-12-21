@@ -41,4 +41,4 @@ social_image: barcelona-bartomeu-tax-investigation-summons-february-wide.png
 - [ABC: Un juzgado imputa al Barça, Bartomeu y al hermano de Messi por delito fiscal](https://www.abc.es/deportes/juzgado-imputa-barca-bartomeu-delito-fiscal-tras-20261221165048-nt.html)
 
 ## الصورة
-الكارت من تصميم كورة نيوز، وفيه [صورة لجوسيب ماريا بارتوميو](https://commons.wikimedia.org/wiki/File:Josep_Maria_Bartomeu_2015_(cropped).jpg) من 2015، وهي صورة أرشيفية وليست من جلسة أو مناسبة تتعلق بهذا التحقيق. ترخيص الصورة: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)، المصدر: pscbarcelona.
+الكارت من تصميم كورة نيوز، وفيه [صورة لجوسيب ماريا بارتوميو](https://commons.wikimedia.org/wiki/File:Prashant_Agarwal_%26_(Josep_Maria_Bartomeu)_(cropped).jpg) من 2015، وهي نفس الصورة المستخدمة في تعريفه على ويكيبيديا، وهي صورة أرشيفية وليست من جلسة أو مناسبة تتعلق بهذا التحقيق. ترخيص الصورة: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)، المصدر: Annaprash.
