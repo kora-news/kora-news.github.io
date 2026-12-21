@@ -16,7 +16,7 @@ social_image: atalanta-2-2-napoli-mctominay-wide.png
 
 وأنقذ Benoit Badiashile فرصة Nikola Krstović بتدخل في اللحظة الأخيرة، قبل أن يعود Atalanta إلى المباراة من ركلة جزاء في الدقيقة 40، احتسبها الحكم بعد تدخل متأخر من Rafa Marín على Mario Pašalić، وسدّد Franck Kessié الكرة على يسار Vanja Milinković-Savić.
 
-وفي الوقت بدل الضائع للشوط الأول أعاد Napoli التقدم، حين حوّل Giovanni Di Lorenzo عرضية Noa Lang برأسه إلى Scott McTominay، الذي أرسلها برأسه في الشباك مع خروج خاطئ للحارس Marco Sportiello. ألغى الحكم الهدف بداعي التسلل، لكن مراجعة طويلة للفيديو أكدت أن Di Lorenzo كان في مستوى المدافع، فاحتُسب الهدف في الدقيقة 45+1.
+وفي الوقت بدل الضائع للشوط الأول أعاد Napoli التقدم، حين حوّل Giovanni Di Lorenzo عرضية Noa Lang برأسه إلى Scott McTominay، الذي أرسلها برأسه في الشباك مع خروج خاطئ للحارس Marco Sportiello. ألغى الحكم الهدف بداعي التسلل، لكن مراجعة طويلة للفيديو أكدت أن Di Lorenzo كان في مستوى المدافع، فاحتُسب الهدف في الدقيقة 46.
 
 وخرج Di Lorenzo مع بداية الشوط الثاني بسبب إصابة عضلية.
 
@@ -35,6 +35,9 @@ social_image: atalanta-2-2-napoli-mctominay-wide.png
 التعادل لا يبدو كافيًا لتخفيف الضغط على مدرب Napoli Massimiliano Allegri، الذي تعرّض لانتقادات بعد خسارة على أرضه أمام Lecce وخروج من كأس إيطاليا بركلات الترجيح أمام Fiorentina، في حين كان Atalanta بقيادة Maurizio Sarri قد فاز في مبارياته الثلاث الأخيرة في كل المسابقات، بينها 4-0 على Mjällby التي أوصلته إلى دور الـ16 من دوري المؤتمر الأوروبي.
 
 يُذكر أن آخر تعادل في الدوري الإيطالي بين الفريقين كان 2-2 في نابولي في أكتوبر 2019.
+
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330842748020302)
 
 ## المصادر
 - [Football Italia: تقرير Atalanta 2-2 Napoli](https://football-italia.net/serie-a-atalanta-2-2-napoli/)

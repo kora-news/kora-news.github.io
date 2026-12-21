@@ -28,6 +28,9 @@ social_image: genoa-0-2-udinese-zarraga-gueye-wide.png
 
 أما Genoa، الذي يقوده Daniele De Rossi، فكان في منتصف الجدول المريح رغم تعثره، وعاد مدافعه Leo Ostigard إلى مقاعد البدلاء لأول مرة بعد خروجه من المستشفى، لكنه لم يشارك، وكان موسم Lorenzo Colombo قد انتهى بالإصابة.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330842748020302)
+
 ## المصادر
 - [ANSA: ملخص Genoa 0-2 Udinese](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-genoa-udinese-0-2-diretta-e-foto_ee8fcf89-e337-4c2a-896b-da8943442550.html)
 - [Football Italia: تقرير Genoa 0-2 Udinese](https://football-italia.net/serie-a-genoa-0-2-udinese-super-subs-give-gift/)

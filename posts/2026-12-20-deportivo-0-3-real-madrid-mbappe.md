@@ -24,6 +24,9 @@ social_image: deportivo-0-3-real-madrid-mbappe-wide.png
 
 وبقي Vinícius Júnior على مقاعد البدلاء حتى الدقائق الأخيرة، وسط صافرات من جمهور Riazor، وردّ عليها بالإشارة إلى لوحة النتائج، بينما لم يشارك Endrick. وكان هذا الرابع هذا الموسم الذي يفتتح فيه Madrid التسجيل من ركلة جزاء في الدوري.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330842940020302)
+
 ## المصادر
 - [Cadena SER: ملخص وأهداف Deportivo 0-3 Real Madrid](https://cadenaser.com/nacional/2026/12/20/deportivo-de-a-coruna-0-3-real-madrid-resumen-resultado-y-goles-del-partido-de-la-jornada-17-de-laliga-ea-sports-cadena-ser/)
 - [Sport: تقرير مباراة Deportivo وReal Madrid](https://www.sport.es/es/noticias/real-madrid/cronica-deportivo-real-madrid-jornada-17-137694882)

@@ -26,6 +26,9 @@ social_image: lens-2-0-reipertswiller-coupe-de-france-wide.png
 
 ويقود Lens المدرب Didier Digard، وقد أشرك Hazard وKadile وAntonio بدلاء في الشوط الثاني.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330843156020302)
+
 ## المصادر
 - [Lensois.com: تقرير Reipertswiller 0-2 Lens](https://www.lensois.com/reipertswiller-rc-lens-0-2-les-sang-et-or-font-le-job-et-retrouveront-laj-auxerre-en-16e-de-finale/)
 - [Foot Mercato: Lens يؤمن تأهله أمام Reipertswiller](https://www.footmercato.net/a3773314107956876871-coupe-de-france-lens-assure-lessentiel-face-a-reipertswiller)
