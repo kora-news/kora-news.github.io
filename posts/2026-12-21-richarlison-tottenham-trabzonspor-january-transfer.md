@@ -43,4 +43,4 @@ social_image: richarlison-tottenham-trabzonspor-january-transfer-wide.png
 - [The Independent: De Zerbi provides update on Richarlison](https://www.independent.co.uk/sport/football/roberto-de-zerbi-tottenham-richarlison-latest-b3105626.html)
 
 ## الصورة
-الكارت من تصميم كورة نيوز، وفيه [صورة لريتشارليسون](https://commons.wikimedia.org/wiki/File:Richarlison_%C3%A9_homenageado_na_ALES_(10.July.2019)_08_(cropped).jpg) من تكريم له في الجمعية التشريعية في Espírito Santo في يوليو 2019، وليست من مباراة أو من فترة وجوده في Tottenham. ترخيص الصورة: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)، المصدر: Assembleia Legislativa do Espírito Santo.
+الكارت من تصميم كورة نيوز، وفيه [صورة لريتشارليسون بقميص البرازيل](https://commons.wikimedia.org/wiki/File:Richarlison_Copa_do_Mundo_2022.jpg) من كأس العالم 2022، وهي صورة أرشيفية وليست من فترة وجوده في Tottenham. ترخيص الصورة: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)، المصور Hossein Zohrevand.
