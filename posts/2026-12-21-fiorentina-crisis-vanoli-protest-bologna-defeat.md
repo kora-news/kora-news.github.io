@@ -44,6 +44,9 @@ social_image: fiorentina-crisis-vanoli-protest-bologna-defeat-wide.png
 
 وفاز Monza على Venezia 2-1 في مباراة لُعبت تحت المطر الغزير، بعدما تقدم Venezia عبر Akor Adams في الدقيقة 21، وتعادل Ebeneezer Akinsanmiro في الدقيقة 28، وسجّل Gustavo Varela هدف الفوز في الدقيقة 63، وهو هدفه الثالث عشر في الدوري هذا الموسم. الفوز هو الثالث على التوالي لـ Monza والرابع في آخر خمس مباريات، ورفعه إلى ثماني نقاط فوق منطقة الهبوط.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330872052020302)
+
 ## المصادر
 - [Football Italia: Fiorentina 1-3 Bologna — Viola collapse after red card](https://football-italia.net/serie-a-fiorentina-1-3-bologna-viola-collapse/)
 - [Football Italia: Paratici — Fiorentina not afraid, certainly continue with Vanoli](https://football-italia.net/paratici-fiorentina-not-afraid-continue-vanoli/)
