@@ -42,4 +42,4 @@ Lazio يدخل فترة التوقف في صدارة الدوري الإيطال
 - [Inter.it: Inter-Lazio, la diretta della finale](https://www.inter.it/it/notizie/inter-lazio-supercoppa-italiana-2026-27)
 
 ## الصورة
-الكارت من تصميم كورة نيوز، وفيه [صورة لـ Gennaro Gattuso](https://commons.wikimedia.org/wiki/File:Lausanne_vs_Sion_27_february_2013_-_Gennaro_Gattuso.jpg) من مباراة في فبراير 2013، أي صورة أرشيفية قديمة وليست من نهائي الليلة ولا بقميص Lazio. ترخيص الصورة: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)، المصور Ludovic Péron.
+الكارت من تصميم كورة نيوز، وفيه [صورة لملعب سان سيرو](https://commons.wikimedia.org/wiki/File:San_Siro_Stadium_10.jpg) من المدرجات، وهي صورة للملعب وليست من مباراة الليلة. ترخيص الصورة: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)، المصور Zakarie Faibis.
