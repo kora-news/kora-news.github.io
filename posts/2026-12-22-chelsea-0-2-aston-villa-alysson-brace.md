@@ -28,6 +28,9 @@ social_image: chelsea-0-2-aston-villa-alysson-brace-wide.png
 
 أما Chelsea فيقضي الكريسماس في المركز العاشر، وقد استقبل 29 هدفًا في 16 مباراة، وهي أرقام تضع المدرب Xabi Alonso تحت الضغط بعد أن وصف Neville دفاع الفريق في هذه المباراة بالبراءة والسذاجة.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122330966726020302)
+
 ## المصادر
 - [Sky Sports: Chelsea 0-2 Aston Villa — match report and highlights](https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598)
 - [The Guardian: Alysson's double punishes Chelsea before red-card chaos engulfs Aston Villa](https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report)
