@@ -1,14 +1,14 @@
 ---
-title: Lens يتجاوز Reipertswiller بهدفين ويصطدم مع Auxerre في دور الـ16
+title: Lens يتجاوز Reipertswiller بهدفين ويصطدم مع Auxerre في دور الـ32
 slug: lens-2-0-reipertswiller-coupe-de-france
 date: 2026-12-20T23:30:00+02:00
 category: كأس فرنسا
-excerpt: هدفان في النصف ساعة الأولى من Michaël Cuisance وFlorian Sotoca منحا Lens الفوز 2-0 على Reipertswiller في دور الـ64 من كأس فرنسا، ليواجه AJ Auxerre في دور الـ16.
+excerpt: هدفان في النصف ساعة الأولى من Michaël Cuisance وFlorian Sotoca منحا Lens الفوز 2-0 على Reipertswiller في دور الـ64 من كأس فرنسا، ليواجه AJ Auxerre في دور الـ32.
 image: lens-2-0-reipertswiller-coupe-de-france.png
 social_image: lens-2-0-reipertswiller-coupe-de-france-wide.png
 ---
 
-تجاوز Lens منافسه Reipertswiller، أحد أندية الدرجة الإقليمية الأولى، بهدفين دون رد مساء الأحد على ملعب Stade Bollaert-Delelis في دور الـ64 من كأس فرنسا، أمام 36,915 متفرجًا وبإدارة الحكم Bastien Dechepy، ليضرب موعدًا مع AJ Auxerre في دور الـ16.
+تجاوز Lens منافسه Reipertswiller، أحد أندية الدرجة الإقليمية الأولى، بهدفين دون رد مساء الأحد على ملعب Stade Bollaert-Delelis في دور الـ64 من كأس فرنسا، أمام 36,915 متفرجًا وبإدارة الحكم Bastien Dechepy، ليضرب موعدًا مع AJ Auxerre في دور الـ32.
 
 ## هدفان في النصف ساعة الأولى
 
