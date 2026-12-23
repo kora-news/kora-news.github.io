@@ -1,0 +1,117 @@
+{
+  "demo": true,
+  "updated_at": "2026-12-23T05:55:00+02:00",
+  "note": "نسخة تجريبية: البوستات دي أمثلة على شكل الفيد. لما تحدد الصفحات، البوستات الحقيقية بتيجي هنا بنفس الشكل (time بدل ago_minutes + لينك البوست).",
+  "pages": [
+    {
+      "id": "goal",
+      "name": "GOAL",
+      "slug": "goal",
+      "color": "#1D4ED8",
+      "url": "https://www.facebook.com/goal",
+      "label": "GOAL"
+    },
+    {
+      "id": "fabrizioromano",
+      "name": "Fabrizio Romano",
+      "slug": "fabrizioromano",
+      "color": "#1E40AF",
+      "url": "https://www.facebook.com/fabrizioromano",
+      "label": "FR"
+    },
+    {
+      "id": "skysports",
+      "name": "Sky Sports",
+      "slug": "skysports",
+      "color": "#B91C1C",
+      "url": "https://www.facebook.com/skysports",
+      "label": "SKY"
+    },
+    {
+      "id": "433",
+      "name": "433",
+      "slug": "433",
+      "color": "#B45309",
+      "url": "https://www.facebook.com/433",
+      "label": "433"
+    },
+    {
+      "id": "espnfc",
+      "name": "ESPN FC",
+      "slug": "espnfc",
+      "color": "#0E7490",
+      "followers": "3.1 مليون",
+      "url": "https://www.facebook.com/espnfc",
+      "suggested": true,
+      "label": "ESPN"
+    },
+    {
+      "id": "onefootball",
+      "name": "OneFootball",
+      "slug": "onefootball",
+      "color": "#4D7C0F",
+      "followers": "2.8 مليون",
+      "url": "https://www.facebook.com/onefootball",
+      "suggested": true,
+      "label": "1F"
+    },
+    {
+      "id": "transfermarkt",
+      "name": "Transfermarkt",
+      "slug": "transfermarkt",
+      "color": "#7C3AED",
+      "followers": "1.4 مليون",
+      "url": "https://www.facebook.com/transfermarkt",
+      "suggested": true,
+      "label": "TM"
+    }
+  ],
+  "posts": [
+    {
+      "id": "goal-20261223-1",
+      "page_id": "goal",
+      "ago_minutes": 12,
+      "image": "pitch",
+      "credit": "الصورة: إنتر ميامي",
+      "text": "رسميًا: ميسي يوقّع مع إنتر ميامي لموسمين إضافيين، والصفقة فيها بند يسمح له يلعب كأس العالم 2030، والراتب السنوي وصل رقم قياسي في تاريخ الدوري الأمريكي.",
+      "url": "https://www.facebook.com/goal"
+    },
+    {
+      "id": "romano-20261223-1",
+      "page_id": "fabrizioromano",
+      "ago_minutes": 40,
+      "text": "مانشستر سيتي دخل بجدية على صفقة ظهير أيسر جديد، والمفاوضات ماشية بخطوات ثابتة. التفاصيل قريبًا.",
+      "url": "https://www.facebook.com/fabrizioromano"
+    },
+    {
+      "id": "sky-20261223-1",
+      "page_id": "skysports",
+      "ago_minutes": 62,
+      "image": "pitch",
+      "text": "أرتيتا: إصابة ساكا مش خطيرة، بس مش هيشارك في ماتش السبت. الفريق بيتعامل مع الحالة يوم بيوم.",
+      "url": "https://www.facebook.com/skysports"
+    },
+    {
+      "id": "433-20261223-1",
+      "page_id": "433",
+      "ago_minutes": 180,
+      "text": "صلاح على بعد هدف واحد من رقم تاريخي جديد في الدوري الإنجليزي.",
+      "url": "https://www.facebook.com/433"
+    },
+    {
+      "id": "goal-20261222-2",
+      "page_id": "goal",
+      "ago_minutes": 1560,
+      "text": "تشكيل متوقع لريال مدريد ضد دورتموند: مبابي وفينيسيوس في الهجوم، وتغيير واحد في وسط الملعب.",
+      "url": "https://www.facebook.com/goal"
+    },
+    {
+      "id": "sky-20261221-2",
+      "page_id": "skysports",
+      "ago_minutes": 2880,
+      "image": "pitch",
+      "text": "رسميًا: البريميرليج يعلن مواعيد الجولة 18، وفيها مباراة قمة يوم الأحد الساعة 6:30 بالوقت المحلي.",
+      "url": "https://www.facebook.com/skysports"
+    }
+  ]
+}
