@@ -34,6 +34,9 @@ social_image: arsenal-saka-return-arteta-update-wide.png
 
 Arsenal متصدر الدوري الإنجليزي حاليًا، ويلعب يوم الأحد خارج أرضه أمام Crystal Palace، ثم يزور Fulham بعد ثلاثة أيام في آخر مبارياته في 2026، قبل مواجهتين على أرضه أمام Ipswich Town وBrentford في بداية العام الجديد.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122331230102020302)
+
 ## المصادر
 - [Arsenal.com: Arteta offers Saka injury update before Christmas fixtures](https://www.arsenal.com/news/arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD)
 - [Arsenal.com: Every word of Arteta's pre-Crystal Palace press conference](https://www.arsenal.com/news/every-word-of-mikels-pre-crystal-palace-press-conference-aOCb90I2MhHw)
