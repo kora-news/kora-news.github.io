@@ -34,6 +34,9 @@ Tomasson (51 عامًا) لاعب منتخب الدنمارك السابق، و�
 
 ويستلم Norwich وهو تاسع ترتيب دوري البطولة بفارق ثلاث نقاط عن مراكز الملحق، بحسب تقارير Press Association.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122331252116020302)
+
 ## المصادر
 - [Norwich City: Jon Dahl Tomasson appointed Norwich City Head Coach for the remainder of 2026/27 season](https://www.canaries.co.uk/news/jon-dahl-tomasson-appointed-norwich-city-head-coach-remainder-202627-season)
 - [Norwich City: Club update — Philippe Clement](https://www.canaries.co.uk/news/club-update-philippe-clement-0)
