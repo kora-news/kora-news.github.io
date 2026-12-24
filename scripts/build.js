@@ -406,6 +406,15 @@ const clubPages = buildClubs({root:ROOT,dist:DIST,head,header,footer,esc,fmtDate
 
 const fixturePages=buildFixtures({root:ROOT,dist:DIST,head,header,footer,esc});
 
+// Latest-news block on the clubs index: an indexed page that links every new story.
+{
+  const clubsFile = path.join(DIST, 'clubs.html');
+  const latest = posts.slice(0, 30);
+  const block = `<section class="news-connections" aria-labelledby="latest-news-heading"><h2 id="latest-news-heading">أحدث الأخبار</h2><ul class="linked-news">${latest.map(p => `<li><a href="posts/${esc(p.slug)}.html">${esc(p.title)}</a><time datetime="${esc(p.date)}">${fmtDate(p.date)}</time></li>`).join('')}</ul><p class="news-hint">أحدث ${latest.length} خبرًا على الموقع بترتيب النشر.</p></section>`;
+  const html = fs.readFileSync(clubsFile, 'utf8');
+  if (!html.includes('latest-news-heading')) fs.writeFileSync(clubsFile, html.replace('</main>', block + '</main>'));
+}
+
 // feed.xml + sitemap.xml + robots.txt
 const base = BASE_URL;
 const feed = `<?xml version="1.0" encoding="UTF-8"?>
@@ -418,7 +427,7 @@ const smWrap = body => `<?xml version="1.0" encoding="UTF-8"?>
 ${body}
 </urlset>`;
 const smUrl = (url, lastmod) => `<url><loc>${base}/${url}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`;
-const day = d => new Date(d).toISOString().slice(0, 10);
+const day = d => new Date(d).toISOString().replace(/\.\d{3}Z$/, '+00:00');
 const smFiles = [];
 const addSm = (name, body, lastmod) => { fs.writeFileSync(path.join(DIST, name), smWrap(body)); smFiles.push([name, lastmod]); };
 const postsLast = posts.map(p => day(p.date)).sort().pop();
