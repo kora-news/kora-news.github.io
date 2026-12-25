@@ -24,13 +24,15 @@ social_image: premier-league-boxing-day-preview-wide.png
 
 ## فيلا وليدز وسبيرز وبورنماوث
 
-يلتقي Aston Villa مع Leeds يوم السبت الساعة 14:30 بتوقيت القاهرة، ويغيب عن Villa اللاعب Joao Gomes بسبب الإيقاف بحسب Sky Sports.
+يلتقي Aston Villa مع Leeds يوم السبت 26 ديسمبر الساعة 14:30 بتوقيت القاهرة، ويغيب عن Villa اللاعب Joao Gomes بسبب الإيقاف بحسب Sky Sports.
 
-وفي نفس اليوم الساعة 17:00 بتوقيت القاهرة يستضيف Tottenham فريق Bournemouth، في مباراة يبحث فيها Dominic Solanke عن أهدافه الأولى أمام ناديه السابق، بعد أن سجل هدفين فقط في الدوري هذا الموسم، وسجل Spurs 17 هدفًا في الدوري حتى الآن بحسب Sky Sports.
+وفي نفس اليوم السبت الساعة 17:00 بتوقيت القاهرة يستضيف Tottenham فريق Bournemouth، في مباراة يبحث فيها Dominic Solanke عن أهدافه الأولى أمام ناديه السابق، بعد أن سجل هدفين فقط في الدوري هذا الموسم، وسجل Spurs 17 هدفًا في الدوري حتى الآن بحسب Sky Sports.
 
 ## بقية الجولة
 
-تشمل الجولة أيضًا مواجهة Hull مع Liverpool، واستقبال Crystal Palace لفريق Arsenal، إضافة إلى مباريات أخرى تقام على مدى اليومين.
+يوم السبت 26 ديسمبر يستضيف Hull فريق Liverpool الساعة 19:30 بتوقيت القاهرة، وتقام في نفس اليوم السبت مباريات Everton مع Sunderland وFulham مع Brighton وIpswich مع Brentford.
+
+أما يوم الأحد 27 ديسمبر فيستقبل Coventry فريق Chelsea الساعة 16:00 بتوقيت القاهرة، ويلعب Manchester United مع Nottingham Forest الساعة 18:30، ويستضيف Crystal Palace فريق Arsenal الساعة 21:00 بتوقيت القاهرة.
 
 ## المصادر
 - [Premier League: Ten KEY questions for Matchweek 17's fixtures](https://www.premierleague.com/en/news/4803768)
