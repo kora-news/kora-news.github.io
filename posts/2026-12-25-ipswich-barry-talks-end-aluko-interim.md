@@ -32,6 +32,9 @@ social_image: ipswich-barry-talks-end-aluko-interim-wide.png
 
 وبعد Brentford، يستضيف الفريق Chelsea يوم 30 ديسمبر، ثم يحل ضيفًا على Arsenal يوم 2 يناير، قبل أن يستقبل Coventry City في 6 يناير.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122331260372020302)
+
 ## المصادر
 - [BBC Sport: Barry to remain with England as Ipswich move off](https://www.bbc.co.uk/sport/football/articles/c674480gm220o)
 - [The Guardian: Ipswich pull plug on Anthony Barry move and resume search for new manager](https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager)
