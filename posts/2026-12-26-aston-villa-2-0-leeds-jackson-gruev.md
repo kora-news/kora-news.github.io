@@ -28,6 +28,9 @@ social_image: aston-villa-2-0-leeds-jackson-gruev-wide.png
 
 وعلى الجانب الآخر، غاب Gabriel Gudmundsson وEthan Ampadu عن Leeds بسبب الإصابة، وهو ما دفع إلى مشاركة Gruev أساسيًا.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122331562604020302)
+
 ## المصادر
 - [BBC Sport: Aston Villa 2-0 Leeds United — match summary](https://www.bbc.com/sport/football/live/cwkggn2xvxzxt)
 - [RTÉ: Sloppy Leeds United offer up Christmas present to Aston Villa](https://www.rte.ie/sport/soccer/2026/1226/1603937-sloppy-leeds-offer-up-christmas-present-to-aston-villa/)
