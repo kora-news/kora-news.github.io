@@ -34,6 +34,18 @@ social_image: premier-league-boxing-day-preview-wide.png
 
 أما يوم الأحد 27 ديسمبر فيستقبل Coventry فريق Chelsea الساعة 16:00 بتوقيت القاهرة، ويلعب Manchester United مع Nottingham Forest الساعة 18:30، ويستضيف Crystal Palace فريق Arsenal الساعة 21:00 بتوقيت القاهرة.
 
+## مباريات البريميرليج يوم 26 ديسمبر
+
+كل المواعيد بتوقيت القاهرة:
+
+- Aston Villa ضد Leeds، الساعة 14:30
+- Everton ضد Sunderland، الساعة 17:00
+- Fulham ضد Brighton، الساعة 17:00
+- Ipswich ضد Brentford، الساعة 17:00
+- Tottenham ضد Bournemouth، الساعة 17:00
+- Hull ضد Liverpool، الساعة 19:30
+- Newcastle ضد Manchester City، الساعة 22:00
+
 ## المصادر
 - [Premier League: Ten KEY questions for Matchweek 17's fixtures](https://www.premierleague.com/en/news/4803768)
 - [Sky Sports: Premier League Boxing Day games — talking points](https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points)
