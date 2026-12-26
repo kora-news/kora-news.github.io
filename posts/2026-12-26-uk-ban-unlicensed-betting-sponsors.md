@@ -32,6 +32,9 @@ social_image: uk-ban-unlicensed-betting-sponsors-wide.png
 
 وقالت وزيرة الثقافة Lisa Nandy إن ملايين الناس في بريطانيا يراهنون على الرياضة، لكن الشركات غير المرخصة لا تلتزم بالقواعد، وإنه ليس من المقبول أن تستخدم هذه الشركات أكبر الأندية الرياضية لتجميل صورتها والوصول إلى الجماهير.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122331522482020302)
+
 ## المصادر
 - [GOV.UK: Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season](https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season)
 - [BBC Sport: Unlicensed betting sponsors to be banned from Premier League](https://www.bbc.com/sport/football/articles/cr5yyxjyqgppo)
