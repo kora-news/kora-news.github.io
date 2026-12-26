@@ -34,6 +34,9 @@ social_image: garnacho-wants-leave-villa-emery-wide.png
 
 وأضافت أن Chelsea، النادي المالك للاعب، لا ينوي استعادته في يناير، ونقلت عن مدربه Xabi Alonso: «لم نتحدث في ذلك، ولن نتعامل معه في يناير. ربما في الصيف».
 
+## على فيسبوك
+البوست على صفحة كورة نيوز على فيسبوك: [جارناتشو يريد الرحيل عن أستون فيلا](https://www.facebook.com/122328134054020302/posts/122331588512020302)
+
 ## المصادر
 - [BBC Sport: Garnacho wants to leave Villa in January — Emery](https://www.bbc.com/sport/football/articles/ckx22vxv7l0xo)
 - [Marca: Emery da vía libre a Garnacho — «Se quiere ir, está claro»](https://www.marca.com/futbol/premier-league/2026/12/26/emery-da-via-libre-garnacho-quiere-claro.html)
