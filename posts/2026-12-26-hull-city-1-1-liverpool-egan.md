@@ -3,7 +3,7 @@ title: هال سيتي 1-1 ليفربول: هدف إيغان الجدلي يوق
 slug: hull-city-1-1-liverpool-egan
 date: 2026-12-26T21:40:00+02:00
 category: الدوري الإنجليزي
-excerpt: John Egan أدرك التعادل لـ Hull City في الدقيقة 60 أمام Liverpool، في لقطة جدلية جاءت والريدز بـ10 لاعبين بعد خروج Joe Gomez من الملعب للإصابة، لينتهي اللقاء 1-1 على ملعب MKM Stadium.
+excerpt: John Egan أدرك التعادل لـ Hull City في الدقيقة 60 أمام Liverpool، في لقطة جدلية جاءت وJoe Gomez خارج الملعب دقيقة كاملة بحكم القانون، لينتهي اللقاء 1-1 على ملعب MKM Stadium.
 image: hull-city-1-1-liverpool-egan.png
 social_image: hull-city-1-1-liverpool-egan-wide.png
 ---
@@ -18,7 +18,7 @@ social_image: hull-city-1-1-liverpool-egan-wide.png
 
 ## هدف التعادل والجدل
 
-جاء التعادل في الدقيقة 60، حين حول John Egan عرضية Sorba Thomas من عمق الملعب بضربة نصف طائرة سكنت أعلى الشباك، وكان Liverpool حينها بـ10 لاعبين بعد أن كان Joe Gomez خارج الملعب.
+جاء التعادل في الدقيقة 60، حين حول John Egan عرضية Sorba Thomas من عمق الملعب بضربة نصف طائرة سكنت أعلى الشباك، وكان Joe Gomez خارج الملعب في تلك اللحظة، أي أن Liverpool كان ناقصًا لاعبًا لكن من دون طرد.
 
 وغادر Gomez الملعب بعد تدخل من Matt Crooks، ولم يتلقَّ علاجًا داخل الملعب، لكن الحكام ألزموه بالبقاء خارجه دقيقة كاملة قبل أن يُسمح له بالعودة، وهي الفترة التي جاء فيها الهدف.
 
@@ -35,6 +35,9 @@ social_image: hull-city-1-1-liverpool-egan-wide.png
 حافظ Hull City على سجله بلا خسارة على أرضه، بعد أن حقق ثلاثة انتصارات وستة تعادلات في تسع مباريات على ملعبه منذ الصعود إلى الدوري الإنجليزي الممتاز.
 
 وحضر المباراة 24,470 متفرجًا.
+
+## على فيسبوك
+البوست على صفحة كورة نيوز على فيسبوك: [هال سيتي يوقف ليفربول بتعادل مثير للجدل](https://www.facebook.com/122328134054020302/posts/122331597974020302)
 
 ## المصادر
 - [BBC Sport: Hull City 1-1 Liverpool — full time](https://www.bbc.com/sport/football/live/cmqjjrlk0p87t)
