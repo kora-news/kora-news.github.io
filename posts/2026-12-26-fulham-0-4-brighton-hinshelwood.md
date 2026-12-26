@@ -24,6 +24,9 @@ social_image: fulham-0-4-brighton-hinshelwood-wide.png
 
 ولعب Fulham بدون الموقوفين Antonee Robinson وShea Charles، وبغياب المصابين Josh King وOscar Bobb وRyan Sessegnon، فدفع بكل من Macaulay Zepa وManuel Angel في أول مشاركة أساسية لهما.
 
+## على فيسبوك
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122331585440020302)
+
 ## المصادر
 - [The Guardian: Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin](https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report)
 - [Sky Sports: Fulham 0-4 Brighton — match report and highlights](https://www.skysports.com/football/fulham-vs-brighton/report/559608)
