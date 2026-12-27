@@ -40,6 +40,9 @@ social_image: maresca-donnarumma-rest-everton-wide.png
 
 يذكر أن Donnarumma (27 عامًا) فاز بدوري أبطال أوروبا مع Paris Saint-Germain قبل انضمامه إلى City.
 
+## على فيسبوك
+البوست على صفحة كورة نيوز على فيسبوك: [ماريسكا يدرس إراحة دوناروما](https://www.facebook.com/122328134054020302/posts/122331665972020302)
+
 ## المصادر
 - [BBC Sport: Another 'huge mistake' — even Maresca says Donnarumma may need rest](https://www.bbc.co.uk/sport/articles/cv366e94dpn1o)
 - [Sky Sports: Donnarumma could be taken out of team for a break, says Maresca](https://www.skysports.com/football/news/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca)
