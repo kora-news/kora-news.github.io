@@ -30,6 +30,9 @@ social_image: crystal-palace-1-1-arsenal-disasi-wide.png
 
 ورفع بالاس رصيده إلى 13 نقطة ليخرج من قاع الجدول إلى المركز 19، وهو الآن على بعد نقطة واحدة من Manchester United صاحب المركز 17 (14 نقطة).
 
+## على فيسبوك
+البوست على صفحة كورة نيوز على فيسبوك: [ديساسي يخطف التعادل من أرسنال](https://www.facebook.com/122328134054020302/posts/122331789146020302)
+
 ## المصادر
 - [BBC Sport: Crystal Palace 1-1 Arsenal — full time](https://www.bbc.com/sport/football/live/cqgkk72m5rlnt)
 - [The Standard: Crystal Palace 1-1 Arsenal — Disasi the hero as Gunners frustrated](https://www.standard.co.uk/sport/football/crystal-palace-arsenal-fc-result-disasi-havertz-b1310361.html)
