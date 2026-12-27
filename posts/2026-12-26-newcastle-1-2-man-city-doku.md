@@ -42,6 +42,9 @@ social_image: newcastle-1-2-man-city-doku-wide.png
 
 ويلعب City مباراته التالية خارج أرضه أمام Everton يوم الثلاثاء، ويستضيف Newcastle فريق Nottingham Forest يوم الأربعاء.
 
+## على فيسبوك
+البوست على صفحة كورة نيوز على فيسبوك: [غلطة دوناروما ودوكو يحسمها لسيتي](https://www.facebook.com/122328134054020302/posts/122331635396020302)
+
 ## المصادر
 - [BBC Sport: Newcastle United 1-2 Manchester City — live](https://www.bbc.com/sport/football/live/cm200679g4e5t)
 - [Sky Sports: Newcastle United vs Manchester City — live](https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612)
