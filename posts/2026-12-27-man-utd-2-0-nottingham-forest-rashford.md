@@ -40,6 +40,9 @@ social_image: man-utd-2-0-nottingham-forest-rashford-wide.png
 
 وحضر المباراة 74,118 متفرجًا.
 
+## على فيسبوك
+البوست على صفحة كورة نيوز على فيسبوك: [راشفورد يخرج يونايتد من منطقة الهبوط](https://www.facebook.com/122328134054020302/posts/122331779054020302)
+
 ## المصادر
 - [BBC Sport: Manchester United 2-0 Nottingham Forest — full time](https://www.bbc.com/sport/football/live/cqkggn2yv8mgt)
 - [BBC Sport: Rashford on target in vital Man Utd win — player ratings](https://www.bbc.com/sport/football/articles/cwyvv44ddpyqo)
