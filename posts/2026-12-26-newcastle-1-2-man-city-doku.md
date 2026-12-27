@@ -38,7 +38,7 @@ social_image: newcastle-1-2-man-city-doku-wide.png
 
 ## الترتيب
 
-بهذه النتيجة صعد City إلى المركز الثاني بفارق ثلاث نقاط عن Arsenal المتصدر، الذي يحل ضيفًا على Crystal Palace يوم الأحد، بينما صار Newcastle تاسعًا بفارق ثلاث نقاط عن Aston Villa صاحب المركز الخامس.
+بهذه النتيجة صعد City إلى المركز الثاني بفارق ثلاث نقاط عن Arsenal المتصدر، الذي يحل ضيفًا على Crystal Palace يوم الأحد، بينما صار Newcastle عاشرًا بفارق ثلاث نقاط عن Aston Villa صاحب المركز الخامس.
 
 ويلعب City مباراته التالية خارج أرضه أمام Everton يوم الثلاثاء، ويستضيف Newcastle فريق Nottingham Forest يوم الأربعاء.
 
