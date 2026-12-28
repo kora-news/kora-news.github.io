@@ -28,6 +28,10 @@ social_image: glasner-hate-myself-nottingham-forest-wide.png
 
 بقي Forest في المركز 13 برصيد 18 نقطة، أي خمس نقاط فوق المراكز الثلاثة الأخيرة، بينما خرج Manchester United من منطقة الهبوط بفوزه 2-0.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122331903938020302)
+
 ## المصادر
 - [BBC Sport: 'I hate myself today' — Glasner upset at Man Utd goals](https://www.bbc.com/sport/football/articles/cwx225xx1xljo)
 

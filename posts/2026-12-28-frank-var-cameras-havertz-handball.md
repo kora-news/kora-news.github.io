@@ -38,6 +38,10 @@ social_image: frank-var-cameras-havertz-handball-wide.png
 
 وبقي بالاس في المركز 19 برصيد 13 نقطة، بفارق نقطة واحدة عن Manchester United صاحب المركز 17.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122331903716020302)
+
 ## المصادر
 - [BBC Sport: 'VAR needs more cameras' — Frank unhappy but was Havertz goal handball?](https://www.bbc.com/sport/football/articles/cqrkkej1kjmro)
 
