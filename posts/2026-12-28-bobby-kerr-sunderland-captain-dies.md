@@ -46,6 +46,10 @@ social_image: bobby-kerr-sunderland-captain-dies-wide.png
 
 وقال زميله في فريق 1973 دينيس تويارت في تأبين النادي: «بوبي كان قائدًا عظيمًا، قاد بالقدوة. المسافات التي كان يقطعها في الملعب كانت لا تُصدق، وتمريراته من الناحية اليمنى كانت نموذجية. أخصائي العلاج الطبيعي عندنا جوني ووترز كان يصفه بـ«الميني بالمتور بتاع الرولز رويس»، وده كان بيوصفه بالظبط».
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122331900890020302)
+
 ## المصادر
 
 - [تأبين سندرلاند الرسمي: Rob Mason pays tribute to Bobby Kerr](https://www.premierleague.com/en/news/4809362/bobby-kerr-obituary-rob-mason-pays-tribute-to-sunderland-legend)
