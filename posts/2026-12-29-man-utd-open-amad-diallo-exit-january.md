@@ -32,6 +32,10 @@ Manchester United منفتح على فكرة رحيل Amad Diallo الشهر ا�
 
 لكن الانتقال الدائم، أو إعارة مع التزام بالشراء، ممكن يكونوا حل مناسب للنادي وهو بيحاول يوسّع ميزانيته بعد نص موسم سيء.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332001042020302)
+
 ## المصادر
 
 - [BBC Sport: Man Utd transfer stance could open door to Amad exit](https://www.bbc.com/sport/football/articles/cqzrrl5lxvlgo)
