@@ -805,7 +805,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "amadou-onana",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -1657,7 +1657,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "alphonso-davies",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bayern-munich",
@@ -2761,7 +2761,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "amine-adli",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bournemouth",
@@ -4561,7 +4561,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "anan-khalaili",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -5881,7 +5881,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ange-yoan-bonny",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -5893,7 +5893,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "andy-diouf",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -7669,7 +7669,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "amadou-haidara",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lens",
@@ -9313,7 +9313,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "angel-gomes",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "marseille",
@@ -9373,7 +9373,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "amine-harit",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "marseille",
@@ -9385,7 +9385,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "amine-gouiri",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "marseille",
@@ -9757,7 +9757,7 @@
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
       "profileId": "alisson",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "napoli",
@@ -10045,7 +10045,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "amar-dedic",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "newcastle-united",
@@ -11509,7 +11509,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "alvaro-carreras",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
