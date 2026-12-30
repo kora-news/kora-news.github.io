@@ -697,7 +697,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "boubacar-kamara",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "aston-villa",
@@ -2653,7 +2653,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ben-gannon-doak",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bournemouth",
@@ -4201,7 +4201,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "brandon-thomas-asante",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -4633,7 +4633,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ben-chilwell",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -5017,7 +5017,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "bernd-leno",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "fulham",
@@ -5257,7 +5257,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "benjamin-lecomte",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "fulham",
@@ -5965,7 +5965,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "benjamin-pavard",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -7237,7 +7237,7 @@
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
       "profileId": "benjamin-henrichs",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leipzig",
@@ -7801,7 +7801,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "berke-ozer",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lille",
@@ -7933,7 +7933,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "benjamin-andre",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lille",
@@ -9625,7 +9625,7 @@
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
       "profileId": "billy-gilmour",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "napoli",
@@ -9937,7 +9937,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "bazoumana-toure",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "newcastle-united",
@@ -11641,7 +11641,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "brahim-diaz",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
@@ -12529,7 +12529,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "bilal-el-khannouss",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "stuttgart",
