@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Antonio Nusa",
       "url": "https://en.wikipedia.org/wiki/Antonio_Nusa"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Antonio Nusa Morocco v Norway 7 June 2026-110 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_Morocco_v_Norway_7_June_2026-110_(cropped).jpg"
     }
   ],
   "nationalityAr": "نرويجي",
@@ -65,9 +70,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T11:17:55+02:00"
+    "file": "antonio-nusa-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "leipzig",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "أنطونيو نوسا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_Morocco_v_Norway_7_June_2026-110_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Antonio_Nusa_Morocco_v_Norway_7_June_2026-110_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T11:11:28+02:00"
   },
   "birthDate": "2005-04-17"
 }

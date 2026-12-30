@@ -5305,7 +5305,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "antonee-robinson",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "fulham",
@@ -6925,7 +6925,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "anton-stach",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leeds-united",
@@ -7369,7 +7369,7 @@
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
       "profileId": "antonio-nusa",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leipzig",
@@ -12505,7 +12505,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "angelo-stiller",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "stuttgart",
