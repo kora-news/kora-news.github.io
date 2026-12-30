@@ -40,6 +40,10 @@ Everton كان مختلفًا تمامًا عن الفريق اللي خسر م�
 
 والفريقان هيتقابلوا كمان في نصف نهائي كأس الرابطة.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332074044020302)
+
 ## المصادر
 
 - [The Guardian: Manchester City drop Donnarumma then two points at improved Everton](https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report)
