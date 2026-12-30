@@ -2365,7 +2365,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "daniel-svensson",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "borussia-dortmund",
@@ -2809,7 +2809,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "daniel-jebbison",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bournemouth",
@@ -2977,7 +2977,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "dango-ouattara",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brentford",
@@ -4549,7 +4549,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "dario-osorio",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -5617,7 +5617,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "darko-gyabi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "hull-city",
@@ -6073,7 +6073,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "darnell-furlong",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -6277,7 +6277,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "dara-o-shea",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -6529,7 +6529,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "daniele-rugani",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
