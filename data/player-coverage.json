@@ -2017,7 +2017,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "aursnes",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "benfica",
@@ -4357,7 +4357,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "axel-disasi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -8029,7 +8029,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ayase-ueda",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lille",
