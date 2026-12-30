@@ -4477,7 +4477,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "daichi-kamada",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -6361,7 +6361,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "daizen-maeda",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -10033,7 +10033,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "dan-burn",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "newcastle-united",
@@ -10609,7 +10609,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "dan-ndoye",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nottingham-forest",
@@ -12469,7 +12469,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "dan-axel-zagadou",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "stuttgart",
