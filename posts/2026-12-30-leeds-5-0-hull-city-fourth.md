@@ -38,6 +38,10 @@ social_image: leeds-5-0-hull-city-fourth-wide.png
 
 يلعب ليدز مع Everton يوم الجمعة، بعد أن أراح Farke بعض لاعبيه في الشوط الثاني.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332071458020302)
+
 ## المصادر
 
 - [The Guardian: Leeds march up to fourth with crushing win to end Hull's unbeaten home run](https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report)
