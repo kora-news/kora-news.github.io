@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Christoph Baumgartner",
       "url": "https://en.wikipedia.org/wiki/Christoph_Baumgartner"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Austria national under-21 football team - Teamcamp October 2019 (60).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Austria_national_under-21_football_team_-_Teamcamp_October_2019_(60).jpg"
     }
   ],
   "nationalityAr": "نمساوي",
@@ -56,9 +61,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T11:17:55+02:00"
+    "file": "christoph-baumgartner-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "leipzig",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "--Steindy (talk) 18:47, 13 October 2019 (UTC)",
+    "creditAr": "--Steindy (talk) 18:47, 13 October 2019 (UTC)",
+    "altAr": "كريستوف باومغارتنر في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austria_national_under-21_football_team_-_Teamcamp_October_2019_(60).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Austria_national_under-21_football_team_-_Teamcamp_October_2019_%2860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور --Steindy (talk) 18:47, 13 October 2019 (UTC).",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T20:37:43+02:00"
   },
   "birthDate": "1999-08-01"
 }

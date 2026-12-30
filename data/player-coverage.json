@@ -265,7 +265,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "christian-pulisic",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ac-milan",
@@ -1021,7 +1021,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "cristian-romero",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "atletico-madrid",
@@ -3373,7 +3373,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "costinha",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -6301,7 +6301,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "christian-walton",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "ipswich-town",
@@ -6313,7 +6313,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "chuba-akpom",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -7297,7 +7297,7 @@
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
       "profileId": "christoph-baumgartner",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leipzig",
@@ -7417,7 +7417,7 @@
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
       "profileId": "christopher-nkunku",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leipzig",
@@ -8341,7 +8341,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "conor-bradley",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "liverpool",

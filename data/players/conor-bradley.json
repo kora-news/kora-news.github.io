@@ -96,6 +96,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Conor Bradley in 2021.jpg (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Conor_Bradley_in_2021.jpg"
     }
   ],
   "stats": [
@@ -115,16 +120,23 @@
     }
   ],
   "photo": {
-    "file": "conor-bradley-liverpool-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "conor-bradley-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "liverpool",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.liverpoolfc.com/teams/mens-team/ronald-araujo",
-    "sourceAssetUrl": "https://contentfulproxy.stadion.io/rm6ms1yxue4m/7ACGxr1EEuec4x0FqZwQL5/366754faa46f958bb45c7a5a09ccb47f/conor-bradley-app-profile.png?fm=webp&fit=fill&f=top&w=1808&h=1808",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 4.0",
+    "author": "Biser Todorov",
+    "creditAr": "Biser Todorov",
+    "altAr": "كونور برادلي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conor_Bradley_in_2021.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Conor_Bradley_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 4.0، المصور Biser Todorov.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T20:37:43+02:00"
   }
 }
