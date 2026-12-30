@@ -6517,7 +6517,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "andrea-cambiaso",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -7261,7 +7261,7 @@
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
       "profileId": "assan-ouedraogo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leipzig",
@@ -11125,7 +11125,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "armando-obispo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psv",

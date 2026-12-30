@@ -145,6 +145,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: FC Lorient - May 24th 2013 training - Benjamin Lecomte 1.JPG (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:FC_Lorient_-_May_24th_2013_training_-_Benjamin_Lecomte_1.JPG"
     }
   ],
   "stats": [
@@ -164,16 +169,23 @@
     }
   ],
   "photo": {
-    "file": "benjamin-lecomte-fulham-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "benjamin-lecomte-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "fulham",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/34/Fulham/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/86873.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T11:43:22+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "XIIIfromTOKYO",
+    "creditAr": "XIIIfromTOKYO",
+    "altAr": "بنجامين ليكومت في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_Lorient_-_May_24th_2013_training_-_Benjamin_Lecomte_1.JPG",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/FC_Lorient_-_May_24th_2013_training_-_Benjamin_Lecomte_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور XIIIfromTOKYO.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T11:22:04+02:00"
   }
 }

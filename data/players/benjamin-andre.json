@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Benjamin André",
       "url": "https://en.wikipedia.org/wiki/Benjamin_Andr%C3%A9"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Rennes - Orléans 20140706 - Benjamin André bis.JPG (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Rennes_-_Orl%C3%A9ans_20140706_-_Benjamin_Andr%C3%A9_bis.JPG"
     }
   ],
   "nationalityAr": "فرنسي",
@@ -56,9 +61,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "benjamin-andre-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "lille",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "S. Plaine",
+    "creditAr": "S. Plaine",
+    "altAr": "بنجامين أندريه في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rennes_-_Orl%C3%A9ans_20140706_-_Benjamin_Andr%C3%A9_bis.JPG",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Rennes_-_Orl%C3%A9ans_20140706_-_Benjamin_Andr%C3%A9_bis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور S. Plaine.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T11:22:04+02:00"
   },
   "birthDate": "1990-08-03"
 }
