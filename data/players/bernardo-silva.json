@@ -77,6 +77,11 @@
       "id": "stats",
       "title": "FBref: ريال مدريد بالدوري الإسباني 2026/27",
       "url": "https://fbref.com/en/squads/53a2f082/Real-Madrid-Stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Bernardo Silva Croatia v Portugal 2 July 2026-238.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bernardo_Silva_Croatia_v_Portugal_2_July_2026-238.jpg"
     }
   ],
   "stats": [
@@ -96,16 +101,22 @@
     }
   ],
   "photo": {
-    "file": "bernardo-silva-real-madrid-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "bernardo-silva-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "real-madrid",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.realmadrid.com/en-US/football/first-team/players/bernardo-silva",
-    "sourceAssetUrl": "https://assets.realmadrid.com/is/image/realmadrid/BERRNARDO-SILVA_POSE_1500X2000?$Desktop$&fit=wrap&wid=420",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:56:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "creditAr": "Bryan Berlin",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bernardo_Silva_Croatia_v_Portugal_2_July_2026-238.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bernardo_Silva_Croatia_v_Portugal_2_July_2026-238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:16:11+02:00",
+    "author": "Bryan Berlin"
   }
 }

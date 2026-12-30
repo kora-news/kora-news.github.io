@@ -119,16 +119,30 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Bukayo Saka England v Ghana 23 June 2026-057 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg"
     }
   ],
   "photo": {
-    "file": "bukayo-saka-arsenal-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "bukayo-saka-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "arsenal",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/bukayo-saka",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/b37d73aaf85458753e39592770db8b41b5b61dee0ab7e37224e778cc2e723c3a/bukayo-saka-arsenal-2026-27-ucl-body-footylogos.png",
-    "approvalMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGOTlFMzk0QUFEMEY0MTY3RTBDMTNCQTI4MDFEMjgA",
-    "modifications": "Cropped to upper body and trimmed transparent padding; original face and kit retained."
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "creditAr": "Bryan Berlin",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:16:11+02:00",
+    "author": "Bryan Berlin"
   }
 }

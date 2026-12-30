@@ -100,6 +100,11 @@
       "id": "match",
       "title": "FBref: برشلونة وفياريال، 22 نوفمبر 2026",
       "url": "https://fbref.com/en/matches/2b97aa0f/Barcelona-Villarreal-November-22-2026-La-Liga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Andreas Christensen 2019.jpg (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Andreas_Christensen_2019.jpg"
     }
   ],
   "stats": [
@@ -120,16 +125,22 @@
     }
   ],
   "photo": {
-    "file": "andreas-christensen-barcelona-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "andreas-christensen-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "barcelona",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.fcbarcelona.com/en/football/first-team/players/4495/andreas-christensen",
-    "sourceAssetUrl": "https://www.fcbarcelona.com/photo-resources/2026/07/21/6e0054f3-5ae7-4b3a-a92c-af81cee28235/15-Christensen.png?width=670&height=790",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:30:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "creditAr": "Антон Зайцев",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andreas_Christensen_2019.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Andreas_Christensen_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور Антон Зайцев.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:16:11+02:00",
+    "author": "Антон Зайцев"
   }
 }

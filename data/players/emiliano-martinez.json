@@ -137,6 +137,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Emiliano Martinez Argentina v Spain 19 July 2026-269.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Emiliano_Martinez_Argentina_v_Spain_19_July_2026-269.jpg"
     }
   ],
   "stats": [
@@ -156,16 +161,22 @@
     }
   ],
   "photo": {
-    "file": "emiliano-martinez-chelsea-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "emiliano-martinez-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "chelsea",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.chelseafc.com/en/teams/profile/emiliano-martinez",
-    "sourceAssetUrl": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/people/first-team/2026-27/With%20USDC/3333x5000_Avatar_Image_Men_26_27_Martinez_SF_Home_26_27_RGB",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:59:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "creditAr": "Bryan Berlin",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emiliano_Martinez_Argentina_v_Spain_19_July_2026-269.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Emiliano_Martinez_Argentina_v_Spain_19_July_2026-269.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:16:11+02:00",
+    "author": "Bryan Berlin"
   }
 }

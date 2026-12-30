@@ -72,6 +72,11 @@
       "id": "stats",
       "title": "FBref: ريال مدريد بالدوري الإسباني 2026/27",
       "url": "https://fbref.com/en/squads/53a2f082/Real-Madrid-Stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Arda Güler 2025 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Arda_G%C3%BCler_2025_(cropped).jpg"
     }
   ],
   "stats": [
@@ -91,16 +96,22 @@
     }
   ],
   "photo": {
-    "file": "arda-guler-real-madrid-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "arda-guler-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "real-madrid",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/arda-guler",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/baced6e7b1659e8954a9d80a8e6388cfadfcb49ed7bf0903ae2b05125b4f3f6d/arda-guler-real-madrid-2026-27-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; cropped full-body image to upper body; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:25:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "creditAr": "LawEnthusiast",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arda_G%C3%BCler_2025_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Arda_G%C3%BCler_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور LawEnthusiast.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:16:11+02:00",
+    "author": "LawEnthusiast"
   }
 }

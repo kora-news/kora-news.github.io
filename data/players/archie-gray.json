@@ -69,6 +69,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Rangers v Tottenham Hotspur - 54202663229 (Archie Gray).jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Rangers_v_Tottenham_Hotspur_-_54202663229_(Archie_Gray).jpg"
     }
   ],
   "stats": [
@@ -88,19 +93,22 @@
     }
   ],
   "photo": {
-    "file": "archie-gray-tottenham-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "archie-gray-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "tottenham",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/archie-gray",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/50627fad11d53ee9474b8ec764fcae4c46195ecd3db2ed5eb4181b66b7b29dbd/archie-gray-tottenham-hotspur-2025-26-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2025/26",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:27:27.614046+02:00",
-    "identityCheckedAgainst": "https://www.tottenhamhotspur.com/player/547701/archie-gray",
-    "identityReferenceImage": "https://resources.thfc.pulselive.com/photo-resources/2026/08/20/1db3353f-ed6c-486b-b07b-c61b76791a1c/firstteam_profiles_202627_archiegray.png?width=363&height=433",
-    "identityCheckedAt": "2026-11-23T21:50:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "creditAr": "Jim Easton",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rangers_v_Tottenham_Hotspur_-_54202663229_(Archie_Gray).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Rangers_v_Tottenham_Hotspur_-_54202663229_%28Archie_Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Jim Easton.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:16:11+02:00",
+    "author": "Jim Easton"
   }
 }
