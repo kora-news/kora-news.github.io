@@ -92,6 +92,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Carlos Baleba 2026.jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Carlos_Baleba_2026.jpg"
     }
   ],
   "stats": [
@@ -111,18 +116,23 @@
     }
   ],
   "photo": {
-    "file": "carlos-baleba-manchester-united-checked-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "carlos-baleba-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "manchester-united",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.manutd.com/en/teams/mens-team/carlos-baleba",
-    "sourceAssetUrl": "https://dynamic-crop-cdn.scoreplay.io/472/5955367/media_120963187_120576617.jpg?fmt=webp&f=center&w=720&h=981",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Removed studio background and trimmed padding; no face or shirt replacement.",
-    "checkedAt": "2026-11-23T22:27:00+02:00",
-    "identityReferenceUrl": "https://www.manutd.com/en/teams/mens-team/carlos-baleba",
-    "identityReferenceAssetUrl": "https://dynamic-crop-cdn.scoreplay.io/472/5955367/media_120963187_120576617.jpg?fmt=webp&f=center&w=720&h=981"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Timmy96",
+    "creditAr": "Timmy96",
+    "altAr": "كارلوس باليبا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carlos_Baleba_2026.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Carlos_Baleba_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Timmy96.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T20:29:57+02:00"
   }
 }

@@ -3361,7 +3361,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "charalampos-kostoulas",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -4153,7 +4153,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "carl-rushworth",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -4345,7 +4345,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "chadi-riad",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -4585,7 +4585,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "cheick-doucoure",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -4897,7 +4897,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "christian-nrgaard",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "everton",
@@ -4909,7 +4909,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "charly-alcaraz",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "everton",
@@ -5977,7 +5977,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "carlos-augusto",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "inter",
@@ -6097,7 +6097,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "cedric-kipre",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -6421,7 +6421,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "carlo-pinsoglio",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -8869,7 +8869,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "carlos-baleba",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-united",
@@ -12253,7 +12253,7 @@
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
       "profileId": "chidera-ejuke",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sevilla",
@@ -12517,7 +12517,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "chris-fuhrich",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "stuttgart",
@@ -12733,7 +12733,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "chemsdine-talbi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",
@@ -12781,7 +12781,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "chris-rigg",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "sunderland",
