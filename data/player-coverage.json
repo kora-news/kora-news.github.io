@@ -997,7 +997,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "david-hancko",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "atletico-madrid",
@@ -6289,7 +6289,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "david-button",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -7201,7 +7201,7 @@
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
       "profileId": "david-raum",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leipzig",
@@ -9685,7 +9685,7 @@
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
       "profileId": "david-neres",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "napoli",
