@@ -86,6 +86,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Fumio Kishida with Japan National Football Team after Qatar World Cup (5) (cropped).jpg (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_with_Japan_National_Football_Team_after_Qatar_World_Cup_(5)_(cropped).jpg"
     }
   ],
   "stats": [
@@ -105,16 +110,23 @@
     }
   ],
   "photo": {
-    "file": "ao-tanaka-leeds-united-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "ao-tanaka-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "leeds-united",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/248056.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T12:18:41+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 4.0",
+    "author": "内閣官房内閣広報室",
+    "creditAr": "内閣官房内閣広報室",
+    "altAr": "أو تاناكا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_with_Japan_National_Football_Team_after_Qatar_World_Cup_(5)_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Fumio_Kishida_with_Japan_National_Football_Team_after_Qatar_World_Cup_%285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 4.0، المصور 内閣官房内閣広報室.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T14:29:54+02:00"
   }
 }

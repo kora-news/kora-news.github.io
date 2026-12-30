@@ -109,6 +109,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Kalimuendo asse srfc 2425.png (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Kalimuendo_asse_srfc_2425.png"
     }
   ],
   "stats": [
@@ -128,16 +133,23 @@
     }
   ],
   "photo": {
-    "file": "arnaud-kalimuendo-nottingham-forest-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "arnaud-kalimuendo-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "nottingham-forest",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/15/Nottingham-Forest/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/465680.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T12:18:47+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Paté kroute",
+    "creditAr": "Paté kroute",
+    "altAr": "أرنود كاليمويندو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalimuendo_asse_srfc_2425.png",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Kalimuendo_asse_srfc_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Paté kroute.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T14:29:54+02:00"
   }
 }

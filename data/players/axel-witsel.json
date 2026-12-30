@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Axel Witsel",
       "url": "https://en.wikipedia.org/wiki/Axel_Witsel"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Witsel celebrating bronze (cropped).jpg (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Witsel_celebrating_bronze_(cropped).jpg"
     }
   ],
   "nationalityAr": "بلجيكي",
@@ -101,9 +106,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "axel-witsel-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "nice",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "Кирилл Венедиктов",
+    "creditAr": "Кирилл Венедиктов",
+    "altAr": "أكسل فيتسل في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Witsel_celebrating_bronze_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Witsel_celebrating_bronze_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور Кирилл Венедиктов.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T14:29:54+02:00"
   },
   "birthDate": "1989-01-12"
 }
