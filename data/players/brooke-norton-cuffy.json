@@ -118,6 +118,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Brooke Norton-Cuffy 17102026 (1).jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooke_Norton-Cuffy_17102026_(1).jpg"
     }
   ],
   "stats": [
@@ -137,8 +142,23 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-11-29T11:30:23+02:00"
+    "file": "brooke-norton-cuffy-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "hull-city",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Timmy96",
+    "creditAr": "Timmy96",
+    "altAr": "بروك نورتون كافي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooke_Norton-Cuffy_17102026_(1).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Brooke_Norton-Cuffy_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Timmy96.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T18:28:41+02:00"
   }
 }

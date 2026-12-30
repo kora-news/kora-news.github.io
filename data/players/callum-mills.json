@@ -33,6 +33,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Callum Mills 2017.4.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Callum_Mills_2017.4.jpg"
     }
   ],
   "stats": [
@@ -52,16 +57,23 @@
     }
   ],
   "photo": {
-    "file": "callum-mills-leeds-united-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "callum-mills-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "leeds-united",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/632460.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T12:18:41+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Flickerd",
+    "creditAr": "Flickerd",
+    "altAr": "كالوم ميلز في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Callum_Mills_2017.4.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Callum_Mills_2017.4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Flickerd.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T18:28:41+02:00"
   }
 }

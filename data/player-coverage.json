@@ -865,7 +865,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "brian-madjo",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -2869,7 +2869,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "caoimhin-kelleher",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -3001,7 +3001,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "callum-wilson",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brentford",
@@ -4045,7 +4045,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "caleb-yirenkyi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -4885,7 +4885,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "brennan-johnson",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "everton",
@@ -5041,7 +5041,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "calvin-bassey",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "fulham",
@@ -5545,7 +5545,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "brooke-norton-cuffy",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "hull-city",
@@ -6877,7 +6877,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "brenden-aaronson",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leeds-united",
@@ -7093,7 +7093,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "callum-mills",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leipzig",
@@ -7861,7 +7861,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "calvin-verdonk",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lille",
@@ -8821,7 +8821,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "bryan-mbeumo",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-united",
@@ -10537,7 +10537,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "callum-hudson-odoi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -11785,7 +11785,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "bryan-cristante",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "roma",
@@ -12757,7 +12757,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "brian-brobbey",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",
