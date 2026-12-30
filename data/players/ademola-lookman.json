@@ -105,6 +105,11 @@
       "id": "stats",
       "title": "FBref: أتلتيكو بالدوري الإسباني 2026/27",
       "url": "https://fbref.com/en/squads/db3b9613/2026-2027/c12/Atletico-Madrid-Stats-La-Liga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: 2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2586 by Stepro.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2019-10-23_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2586_by_Stepro.jpg"
     }
   ],
   "stats": [
@@ -124,16 +129,23 @@
     }
   ],
   "photo": {
-    "file": "ademola-lookman-atletico-madrid-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "ademola-lookman-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "atletico-madrid",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://en.atleticodemadrid.com/jugadores/ademola-olajade-alade-aylola-lookman-2026-2027",
-    "sourceAssetUrl": "https://img-estaticos.atleticodemadrid.com/system/fotos/19605/destacado_920x920/lookman-ficha.png?1787050141",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Steffen Prößdorf",
+    "creditAr": "Steffen Prößdorf",
+    "altAr": "أديمولا لوكمان في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-10-23_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2586_by_Stepro.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2586_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Steffen Prößdorf.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:28:04+02:00"
   }
 }

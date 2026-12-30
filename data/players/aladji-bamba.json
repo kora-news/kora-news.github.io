@@ -73,6 +73,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Aladji Bamba.png (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Aladji_Bamba.png"
     }
   ],
   "stats": [
@@ -92,16 +97,23 @@
     }
   ],
   "photo": {
-    "file": "aladji-bamba-newcastle-united-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "aladji-bamba-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "newcastle-united",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/23/Newcastle-United/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/632794.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T12:18:41+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Perchybits",
+    "creditAr": "Perchybits",
+    "altAr": "ألاجي بامبا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aladji_Bamba.png",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Aladji_Bamba.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Perchybits.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:28:04+02:00"
   }
 }

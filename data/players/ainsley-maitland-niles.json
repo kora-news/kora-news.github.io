@@ -109,6 +109,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Miles asse ol 2425.png (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Miles_asse_ol_2425.png"
     }
   ],
   "stats": [
@@ -128,8 +133,23 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-11-29T11:20:57+02:00"
+    "file": "ainsley-maitland-niles-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "everton",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Paté kroute",
+    "creditAr": "Paté kroute",
+    "altAr": "إينسلي مايتلاند نيلز في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miles_asse_ol_2425.png",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Miles_asse_ol_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Paté kroute.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:28:04+02:00"
   }
 }

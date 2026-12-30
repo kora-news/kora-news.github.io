@@ -95,6 +95,11 @@
       "id": "matchstats",
       "title": "FBref: إحصاءات مباراة ميلان وفروزينوني، 22 نوفمبر",
       "url": "https://fbref.com/en/matches/25afa302/Milan-Frosinone-November-22-2026-Serie-A"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Adrien Rabiot France v Senegal 16 June 2026-253.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Adrien_Rabiot_France_v_Senegal_16_June_2026-253.jpg"
     }
   ],
   "stats": [
@@ -116,16 +121,23 @@
     }
   ],
   "photo": {
-    "file": "adrien-rabiot-ac-milan-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "adrien-rabiot-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "ac-milan",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.acmilan.com/en/teams/men-first-team/players/adrien-rabiot",
-    "sourceAssetUrl": "https://assets-eu-01.kc-usercontent.com:443/006f7528-416b-01e4-8ef2-ab6ab3f4e177/81970c9c-7628-456e-b6fc-ee6e4492a271/Rabiot-2627-Front.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "أدريان رابيو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adrien_Rabiot_France_v_Senegal_16_June_2026-253.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Adrien_Rabiot_France_v_Senegal_16_June_2026-253.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-30T10:28:04+02:00"
   }
 }
