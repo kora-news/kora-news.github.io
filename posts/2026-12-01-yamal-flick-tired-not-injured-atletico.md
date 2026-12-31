@@ -26,6 +26,12 @@ social_image: yamal-flick-tired-not-injured-atletico-wide.png
 
 المصدر: آس (AS) وكوبي (COPE)
 
+## اقرأ كمان
+
+- [فولهام 1-2 أرسنال: تزوليس يقلب التأخر ويوسّع صدارة أرسنال](fulham-1-2-arsenal-tzolis.html)
+- [أستون فيلا 2-5 ليفربول: تشيزا يقود ريمونتادا من تأخر بهدفين](aston-villa-2-5-liverpool-chiesa.html)
+- [مان يونايتد 2-0 سندرلاند: راشفورد وبرونو يرفعان الفريق للمركز 15](man-united-2-0-sunderland-fernandes-rashford.html)
+
 ## المصدر
 
 - [آس: فليك يوضح حالة لامين](https://as.com/futbol/primera/flick-estaba-cansado-no-es-una-lesion-f202612-n/)
