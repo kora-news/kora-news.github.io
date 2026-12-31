@@ -325,7 +325,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "goncalo-ramos",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "arsenal",
@@ -1177,7 +1177,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "giuliano-simeone",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "atletico-madrid",
@@ -1561,7 +1561,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "hamza-abdelkarim",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bayern-munich",
@@ -2185,7 +2185,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "gregor-kobel",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "borussia-dortmund",
@@ -3169,7 +3169,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gustavo-nunes",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brentford",
@@ -4081,7 +4081,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "haji-wright",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -4297,7 +4297,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gustavo-hamer",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -4969,7 +4969,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "harrison-armstrong",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "everton",
@@ -5905,7 +5905,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "hakan-calhanoglu",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -6433,7 +6433,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "guglielmo-vicario",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "juventus",
@@ -6469,7 +6469,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gleison-bremer",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -11233,7 +11233,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "guus-til",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psv",
@@ -12553,7 +12553,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "grischa-promel",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "stuttgart",
@@ -12865,7 +12865,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "habib-diarra",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",
@@ -12973,7 +12973,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "granit-xhaka",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",
