@@ -114,6 +114,11 @@
       "id": "arrival",
       "title": "ليفربول: اتفاق 2024 على انضمام مامارداشفيلي في 2025",
       "url": "https://www.liverpoolfc.com/news/liverpool-agree-deal-sign-giorgi-mamardashvili"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Giorgi Mamardashvili 04012026 (1).jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Giorgi_Mamardashvili_04012026_(1).jpg"
     }
   ],
   "stats": [
@@ -133,16 +138,23 @@
     }
   ],
   "photo": {
-    "file": "giorgi-mamardashvili-liverpool-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "giorgi-mamardashvili-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "liverpool",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.liverpoolfc.com/teams/mens-team/vitezslav-jaros",
-    "sourceAssetUrl": "https://contentfulproxy.stadion.io/rm6ms1yxue4m/5oYNAJ73mYfRXNpHt7uFP9/e3d6827dd2ac27c81bc5a35b48376215/giorgi-mamardashvili-app-profile.png?fm=webp&fit=fill&f=top&w=1704&h=1704",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Timmy96",
+    "creditAr": "Timmy96",
+    "altAr": "جيورجي مامارداشفيلي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgi_Mamardashvili_04012026_(1).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Giorgi_Mamardashvili_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Timmy96.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T10:34:44+02:00"
   }
 }

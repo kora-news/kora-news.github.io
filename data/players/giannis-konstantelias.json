@@ -82,6 +82,11 @@
       "id": "stats",
       "title": "FBref: دورتموند في الدوري الألماني 2026/27",
       "url": "https://fbref.com/en/squads/add600ae/2026-2027/c20/Dortmund-Stats-Bundesliga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: GAE - PAOK Saloniki - 53032344835 (Giannis Konstantelias).jpg (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:GAE_-_PAOK_Saloniki_-_53032344835_(Giannis_Konstantelias).jpg"
     }
   ],
   "stats": [
@@ -101,18 +106,23 @@
     }
   ],
   "photo": {
-    "file": "giannis-konstantelias-borussia-dortmund-checked-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "giannis-konstantelias-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "borussia-dortmund",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.bvb.de/de/de/mannschaften/fussball/spieler/giannis-konstantelias.html",
-    "sourceAssetUrl": "https://www.bvb.de/content/dam/bvbweb/en/player/fussball/profis/45-giannis-konstantelias/konstantelias-slider.jpg",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Removed studio background and trimmed transparent padding; lower shirt cropped where needed; no face or shirt replacement.",
-    "checkedAt": "2026-11-23T22:27:00+02:00",
-    "identityReferenceUrl": "https://www.bvb.de/de/de/mannschaften/fussball/spieler/giannis-konstantelias.html",
-    "identityReferenceAssetUrl": "https://s7g10.scene7.com/is/image/BORUSSIADORTMUNDGMBHANDCOKGAA/konstantelias-slider-1%3APlayer-Teaser?ts=1788450191759&dpr=off"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 2.0",
+    "author": "Carlo Bruil Fotografie",
+    "creditAr": "Carlo Bruil Fotografie",
+    "altAr": "يانيس كونستانتيلياس في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GAE_-_PAOK_Saloniki_-_53032344835_(Giannis_Konstantelias).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/GAE_-_PAOK_Saloniki_-_53032344835_%28Giannis_Konstantelias%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 2.0، المصور Carlo Bruil Fotografie.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T10:34:44+02:00"
   }
 }

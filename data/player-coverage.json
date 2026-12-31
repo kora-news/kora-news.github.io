@@ -421,7 +421,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gabriel-magalhaes",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "arsenal",
@@ -937,7 +937,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "george-hemmings",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -1453,7 +1453,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "frenkie-de-jong",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "barcelona",
@@ -1477,7 +1477,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gabriel-jesus",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "barcelona",
@@ -1945,7 +1945,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gabriel-indio",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "benfica",
@@ -2497,7 +2497,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "giannis-konstantelias",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "borussia-dortmund",
@@ -3289,7 +3289,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "georginio-rutter",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -8041,7 +8041,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gaetan-perrin",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lille",
@@ -8425,7 +8425,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "giorgi-mamardashvili",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "liverpool",
@@ -8437,7 +8437,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "freddie-woodman",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "liverpool",
@@ -8485,7 +8485,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gianluigi-donnarumma",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-city",
@@ -8497,7 +8497,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "geronimo-rulli",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-city",
@@ -9337,7 +9337,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "geoffrey-kondogbia",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "marseille",
@@ -9565,7 +9565,7 @@
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
       "profileId": "giovanni-di-lorenzo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "napoli",
@@ -10297,7 +10297,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gauthier-hein",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nice",
@@ -11917,7 +11917,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "gianluca-mancini",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "roma",
@@ -12205,7 +12205,7 @@
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
       "profileId": "gabriel-suazo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sevilla",
