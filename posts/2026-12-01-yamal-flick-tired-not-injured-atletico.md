@@ -28,9 +28,9 @@ social_image: yamal-flick-tired-not-injured-atletico-wide.png
 
 ## اقرأ كمان
 
-- [فولهام 1-2 أرسنال: تزوليس يقلب التأخر ويوسّع صدارة أرسنال](fulham-1-2-arsenal-tzolis.html)
-- [أستون فيلا 2-5 ليفربول: تشيزا يقود ريمونتادا من تأخر بهدفين](aston-villa-2-5-liverpool-chiesa.html)
-- [مان يونايتد 2-0 سندرلاند: راشفورد وبرونو يرفعان الفريق للمركز 15](man-united-2-0-sunderland-fernandes-rashford.html)
+- [فولهام 1-2 أرسنال: تزوليس يقلب التأخر ويوسّع صدارة أرسنال](https://kora-news.github.io/posts/fulham-1-2-arsenal-tzolis.html)
+- [أستون فيلا 2-5 ليفربول: تشيزا يقود ريمونتادا من تأخر بهدفين](https://kora-news.github.io/posts/aston-villa-2-5-liverpool-chiesa.html)
+- [مان يونايتد 2-0 سندرلاند: راشفورد وبرونو يرفعان الفريق للمركز 15](https://kora-news.github.io/posts/man-united-2-0-sunderland-fernandes-rashford.html)
 
 ## المصدر
 
