@@ -102,6 +102,11 @@
       "id": "match",
       "title": "FBref: تقرير برشلونة وفياريال 22 نوفمبر 2026",
       "url": "https://fbref.com/en/matches/2b97aa0f/Barcelona-Villarreal-November-22-2026-La-Liga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Fermín López.jpg (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferm%C3%ADn_L%C3%B3pez.jpg"
     }
   ],
   "stats": [
@@ -122,16 +127,23 @@
     }
   ],
   "photo": {
-    "file": "fermin-lopez-barcelona-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "fermin-lopez-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "barcelona",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.fcbarcelona.com/en/players/118929",
-    "sourceAssetUrl": "https://www.fcbarcelona.com/photo-resources/2026/07/21/2d251fe0-dd9c-45cf-9789-125254d39a65/16-Fermin.png?width=670&height=790",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:30:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 4.0",
+    "author": "Biso",
+    "creditAr": "Biso",
+    "altAr": "فيرمين لوبيز في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferm%C3%ADn_L%C3%B3pez.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ferm%C3%ADn_L%C3%B3pez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 4.0، المصور Biso.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T08:34:02+02:00"
   }
 }

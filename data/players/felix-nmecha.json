@@ -59,6 +59,11 @@
       "id": "stats",
       "title": "FBref: دورتموند في الدوري الألماني 2026/27",
       "url": "https://fbref.com/en/squads/add600ae/2026-2027/c20/Dortmund-Stats-Bundesliga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Felix Nmecha Ecuador v Germany 25 June 2026-150.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Felix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg"
     }
   ],
   "stats": [
@@ -78,18 +83,23 @@
     }
   ],
   "photo": {
-    "file": "felix-nmecha-verified-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "felix-nmecha-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "borussia-dortmund",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/felix-nmecha",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/e4c14c6c856e282e8848a86980d5cf123bdd1586a34622a16b736d0e7f736b73/felix-nmecha-borussia-dortmund-2026-27-portrait-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding and lower body where applicable; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:20:00+02:00",
-    "identityReferenceUrl": "https://www.bvb.de/de/en/teams/football/player/felix-nmecha.html",
-    "identityReferenceAssetUrl": "https://s7g10.scene7.com/is/image/BORUSSIADORTMUNDGMBHANDCOKGAA/nmecha-stage-1?ts=1782835623558&dpr=off"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "فيليكس نميشا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Felix_Nmecha_Ecuador_v_Germany_25_June_2026-150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T08:34:02+02:00"
   }
 }

@@ -145,7 +145,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "fikayo-tomori",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ac-milan",
@@ -1405,7 +1405,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "fermin-lopez",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "barcelona",
@@ -2245,7 +2245,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "felix-nmecha",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "borussia-dortmund",
@@ -2713,7 +2713,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "fraser-forster",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bournemouth",
@@ -3409,7 +3409,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "ferdi-kadoglu",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -3541,7 +3541,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "femi-azeez",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -4129,7 +4129,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "frank-onyeka",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -6001,7 +6001,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "federico-dimarco",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -6481,7 +6481,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "federico-gatti",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -6661,7 +6661,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "francisco-conceicao",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -7693,7 +7693,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "florian-sotoca",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lens",
@@ -7717,7 +7717,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "florian-thauvin",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lens",
@@ -8221,7 +8221,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "florian-wirtz",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "liverpool",
@@ -10849,7 +10849,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ferran-torres",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psg",
@@ -11173,7 +11173,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "filip-kostic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psv",
@@ -11533,7 +11533,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ferland-mendy",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
@@ -11581,7 +11581,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "federico-valverde",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
@@ -13045,7 +13045,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "felix-scott",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",
