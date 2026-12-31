@@ -443,6 +443,9 @@ fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSite
 const topSlugs = ['man-city-958-page-ruling','man-city-420m-five-signings-after-draft-verdict','atletico-madrid-5-6-real-betis-ezzalzouli','yamal-hamstring-injury-barcelona-statement-out-until-after-break','alaves-beat-real-madrid-bernabeu-bellingham-sent-off','chelsea-3-0-liverpool-full-time','barcelona-4-1-celta-vigo-gavi-gordon-raphinha','barcelona-atletico-madrid-2-1-raphinha-yamal','man-city-leeds-2-0-haaland-178th-goal','man-united-3-1-coventry-pochettino-first-win','toulouse-0-2-psg-torres-mayulu-red-card','marseille-1-0-nice-hojbjerg-90-4','frosinone-4-4-inter-rimonta-esposito','liverpool-sunderland-2-1-barcola-late-winner','newcastle-man-united-2-1-harvey-barnes-brace','napoli-lecce-1-0-geubbels-allegri-crisis','bayern-1-0-paderborn-olise-ulreich','kimmich-ban-bayern-appeal-hearing-december-10','brentford-1-1-man-city-thiago-88','villa-palace-3-3-weekend-results-dec5'];
 const topPosts = topSlugs.map(s => posts.find(p => p.slug === s)).filter(Boolean);
 fs.writeFileSync(path.join(DIST, 'sitemap-top.xml'), smWrap(topPosts.map(p => smUrl('posts/' + p.slug + '.html', day(p.date))).join('\n')));
+// tiny flat sitemap: 40 newest articles only (fetch test for Search Console)
+const latestPosts = [...posts].sort((a,b)=> new Date(b.date)-new Date(a.date)).slice(0,40);
+fs.writeFileSync(path.join(DIST, 'sitemap-latest.xml'), smWrap(latestPosts.map(p => `<url><loc>${base}/posts/${p.slug}.html</loc></url>`).join('\n')));
 fs.writeFileSync(path.join(DIST, 'googled832250a486ad6bd.html'), 'google-site-verification: googled832250a486ad6bd.html\n');
 
 console.log('Built', posts.length, 'posts ->', DIST);
