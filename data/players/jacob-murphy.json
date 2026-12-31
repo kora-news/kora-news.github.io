@@ -136,6 +136,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Jacob Murphy.jpg (CC BY-SA 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jacob_Murphy.jpg"
     }
   ],
   "stats": [
@@ -155,8 +160,23 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-11-29T11:20:57+02:00"
+    "file": "jacob-murphy-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "newcastle-united",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 2.0",
+    "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+    "creditAr": "@cfcunofficial (Chelsea Debs) London from London, UK",
+    "altAr": "جاكوب ميرفي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacob_Murphy.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Jacob_Murphy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 2.0، المصور @cfcunofficial (Chelsea Debs) London from London, UK.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T16:37:17+02:00"
   }
 }

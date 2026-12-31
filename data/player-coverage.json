@@ -1729,7 +1729,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jamal-musiala",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bayern-munich",
@@ -1849,7 +1849,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ismael-saibari",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "benfica",
@@ -3049,7 +3049,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jaidon-anthony",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brentford",
@@ -3277,7 +3277,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jack-hinshelwood",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -4009,7 +4009,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jack-rudoni",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -4177,7 +4177,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jake-bidwell",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -4381,7 +4381,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ismaila-sarr",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -4801,7 +4801,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jack-grealish",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "everton",
@@ -5365,7 +5365,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jack-butland",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "hull-city",
@@ -5665,7 +5665,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ilyas-ansah",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "hull-city",
@@ -6181,7 +6181,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jaden-philogene",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "ipswich-town",
@@ -6253,7 +6253,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jacob-greaves",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -6901,7 +6901,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jaka-bijol",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "leeds-united",
@@ -9985,7 +9985,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jacob-murphy",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "newcastle-united",
@@ -10057,7 +10057,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jacob-ramsey",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "newcastle-united",
@@ -10669,7 +10669,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jair-cunha",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nottingham-forest",
@@ -10813,7 +10813,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "illia-zabarnyi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psg",
@@ -11305,7 +11305,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ivan-perisic",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psv",

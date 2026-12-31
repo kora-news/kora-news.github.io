@@ -84,6 +84,11 @@
       "id": "stats",
       "title": "FBref: بايرن بالدوري الألماني 2026/27",
       "url": "https://fbref.com/en/squads/054efa67/2026-2027/c20/Bayern-Munich-Stats-Bundesliga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Ismael Saibari Brazil V Morocco 13 June 2026-152.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ismael_Saibari_Brazil_V_Morocco_13_June_2026-152.jpg"
     }
   ],
   "stats": [
@@ -103,16 +108,23 @@
     }
   ],
   "photo": {
-    "file": "ismael-saibari-bayern-munich-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "ismael-saibari-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "bayern-munich",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://fcbayern.com/en/teams/first-team/ismael-saibari",
-    "sourceAssetUrl": "https://img.fcbayern.com/image/upload/f_png/q_auto/w_1000/v1786621024/cms/public/images/fcbayern-com/players/spielerportraits/ganzkoerper/ismael-saibari.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "إسماعيل صيباري في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ismael_Saibari_Brazil_V_Morocco_13_June_2026-152.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Ismael_Saibari_Brazil_V_Morocco_13_June_2026-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T16:37:17+02:00"
   }
 }
