@@ -493,7 +493,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "eberechi-eze",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "arsenal",
@@ -1273,7 +1273,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "dominik-livakovic",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "barcelona",
@@ -3109,7 +3109,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "el-hadji-malick-diouf",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brentford",
@@ -4057,7 +4057,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ellis-simms",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -4405,7 +4405,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "eddie-nketiah",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -4429,7 +4429,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "dwight-mcneil",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -5293,7 +5293,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "emile-smith-rowe",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "fulham",
@@ -5581,7 +5581,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "elliot-stroud",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "hull-city",
@@ -6589,7 +6589,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "douglas-luiz",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -6697,7 +6697,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "edon-zhegrova",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -6853,7 +6853,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "dominic-calvert-lewin",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leeds-united",
@@ -8233,7 +8233,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "dominik-szoboszlai",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "liverpool",
@@ -10441,7 +10441,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "elye-wahi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nice",
@@ -11449,7 +11449,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "eder-militao",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
@@ -11569,7 +11569,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "eduardo-camavinga",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
@@ -11737,7 +11737,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "donyell-malen",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "roma",
@@ -13285,7 +13285,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "dominic-solanke",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "tottenham",

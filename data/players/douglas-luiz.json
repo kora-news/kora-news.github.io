@@ -116,6 +116,11 @@
       "id": "loan",
       "title": "يوفنتوس: نهاية إعارة فورست وإعارة أستون فيلا",
       "url": "https://www.juventus.com/en/news/articles/douglas-luiz-joins-aston-villa-on-loan"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Douglas Luiz April 2026 (cropped).jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Douglas_Luiz_April_2026_(cropped).jpg"
     }
   ],
   "stats": [
@@ -135,16 +140,23 @@
     }
   ],
   "photo": {
-    "file": "douglas-luiz-juventus-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "douglas-luiz-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "juventus",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.juventus.com/en/teams/first-team-men/squad/douglas-luiz-soares-de-paulo",
-    "sourceAssetUrl": "https://www.juventus.com/images/image/private/t_portrait_mobile/f_png/dev/yn4j36rmosjy87tg7m1c.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:01:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "MintyGel",
+    "creditAr": "MintyGel",
+    "altAr": "دوغلاس لويز في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Douglas_Luiz_April_2026_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Douglas_Luiz_April_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور MintyGel.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T04:32:33+02:00"
   }
 }

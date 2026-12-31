@@ -100,6 +100,11 @@
       "id": "history",
       "title": "ويكيبيديا: تسلسل الأندية والإعارات",
       "url": "https://en.wikipedia.org/wiki/Edon_Zhegrova"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Zhegrova asselosc 2425 (cropped).jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Zhegrova_asselosc_2425_(cropped).jpg"
     }
   ],
   "stats": [
@@ -119,16 +124,23 @@
     }
   ],
   "photo": {
-    "file": "edon-zhegrova-juventus-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "edon-zhegrova-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "juventus",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.juventus.com/en/teams/first-team-men/squad/edon-zhegrova",
-    "sourceAssetUrl": "https://www.juventus.com/images/image/private/t_portrait_mobile/f_png/dev/j7jkmthaibw0a517grtj.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:01:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Paté kroute",
+    "creditAr": "Paté kroute",
+    "altAr": "إيدون جيغروفا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhegrova_asselosc_2425_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Zhegrova_asselosc_2425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Paté kroute.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T04:32:33+02:00"
   }
 }
