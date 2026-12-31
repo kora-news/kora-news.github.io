@@ -337,7 +337,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "david-raya",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "arsenal",
@@ -12721,7 +12721,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "dayann-methalie",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",
