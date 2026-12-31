@@ -127,6 +127,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: St. Louis City vs Aston Villa (Jul 2025) 06 (Ian Maatsen).jpg (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_06_(Ian_Maatsen).jpg"
     }
   ],
   "stats": [
@@ -146,16 +151,23 @@
     }
   ],
   "photo": {
-    "file": "ian-maatsen-aston-villa-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "ian-maatsen-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "aston-villa",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/2/Aston-Villa/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/441302.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T11:40:45+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 4.0",
+    "author": "u/reepers_hellcat",
+    "creditAr": "u/reepers_hellcat",
+    "altAr": "إيان ماتسين في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_06_(Ian_Maatsen).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/St._Louis_City_vs_Aston_Villa_%28Jul_2025%29_06_%28Ian_Maatsen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 4.0، المصور u/reepers_hellcat.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T14:36:32+02:00"
   }
 }

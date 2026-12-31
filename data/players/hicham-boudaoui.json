@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Hicham Boudaoui",
       "url": "https://en.wikipedia.org/wiki/Hicham_Boudaoui"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Boudaoui asse ogcn 2425.png (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Boudaoui_asse_ogcn_2425.png"
     }
   ],
   "nationalityAr": "جزائري",
@@ -56,9 +61,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "hicham-boudaoui-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "nice",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Paté kroute",
+    "creditAr": "Paté kroute",
+    "altAr": "هشام بوداوي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boudaoui_asse_ogcn_2425.png",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Boudaoui_asse_ogcn_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Paté kroute.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T14:36:32+02:00"
   },
   "birthDate": "1999-09-23"
 }
