@@ -96,6 +96,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Jan Paul van Hecke 24012026 (2) (cropped).jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jan_Paul_van_Hecke_24012026_(2)_(cropped).jpg"
     }
   ],
   "stats": [
@@ -115,16 +120,23 @@
     }
   ],
   "photo": {
-    "file": "jan-paul-van-hecke-tottenham-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "jan-paul-van-hecke-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "tottenham",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.tottenhamhotspur.com/player/469142/jan-paul-van-hecke",
-    "sourceAssetUrl": "https://resources.thfc.pulselive.com/photo-resources/2026/08/20/9d4ab04c-5def-49e4-9a24-ba7315459d56/firstteam_profiles_202627_janpaulvanhecke.png?width=726&height=866",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:55:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Timmy96",
+    "creditAr": "Timmy96",
+    "altAr": "يان بول فان هيكه في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_Paul_van_Hecke_24012026_(2)_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Jan_Paul_van_Hecke_24012026_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Timmy96.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T18:38:13+02:00"
   }
 }

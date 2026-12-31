@@ -114,6 +114,11 @@
       "id": "stats",
       "title": "FBref: أتلتيكو بالدوري الإسباني 2026/27",
       "url": "https://fbref.com/en/squads/db3b9613/2026-2027/c12/Atletico-Madrid-Stats-La-Liga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Jan Oblak 2019.jpg (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_2019.jpg"
     }
   ],
   "stats": [
@@ -133,16 +138,23 @@
     }
   ],
   "photo": {
-    "file": "jan-oblak-atletico-madrid-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "jan-oblak-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "atletico-madrid",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://en.atleticodemadrid.com/jugadores/jan-oblak-2026-2027",
-    "sourceAssetUrl": "https://img-estaticos.atleticodemadrid.com/system/fotos/19582/destacado_920x920/oblak-ficha.png?1787056312",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "Анна Нэсси",
+    "creditAr": "Анна Нэсси",
+    "altAr": "يان أوبلاك في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_Oblak_2019.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Jan_Oblak_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور Анна Нэсси.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T18:38:13+02:00"
   }
 }

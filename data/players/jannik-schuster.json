@@ -82,6 +82,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: FC Liefering gegen SKN St. Pölten (2024-03-02) 28.jpg (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SKN_St._P%C3%B6lten_(2024-03-02)_28.jpg"
     }
   ],
   "stats": [
@@ -101,16 +106,23 @@
     }
   ],
   "photo": {
-    "file": "jannik-schuster-brentford-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "jannik-schuster-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "brentford",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/130/Brentford/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/513086.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T11:40:55+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 4.0",
+    "author": "Werner100359",
+    "creditAr": "Werner100359",
+    "altAr": "يانيك شوستر في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SKN_St._P%C3%B6lten_(2024-03-02)_28.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/FC_Liefering_gegen_SKN_St._P%C3%B6lten_%282024-03-02%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 4.0، المصور Werner100359.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T18:38:13+02:00"
   }
 }
