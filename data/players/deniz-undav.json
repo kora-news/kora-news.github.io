@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Deniz Undav",
       "url": "https://en.wikipedia.org/wiki/Deniz_Undav"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Deniz Undav Ecuador v Germany 25 June 2026-203.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203.jpg"
     }
   ],
   "nationalityAr": "ألماني",
@@ -92,9 +97,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "deniz-undav-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "stuttgart",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "دنيز أونداف في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T02:37:48+02:00"
   },
   "birthDate": "1996-07-19"
 }

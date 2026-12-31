@@ -105,6 +105,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Sweden-Slovenia Nations League 2022-09-27 17 Kulusevski (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_17_Kulusevski_(cropped).jpg"
     }
   ],
   "stats": [
@@ -124,19 +129,23 @@
     }
   ],
   "photo": {
-    "file": "dejan-kulusevski-tottenham-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "dejan-kulusevski-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "tottenham",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/dejan-kulusevski",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/bd78cafff6554aa1e4f53720f7a59a3c2fbded01fdea3f6b53774cd68dcc2065/dejan-kulusevski-tottenham-hotspur-2024-25-portrait-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2024/25",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:27:27.736984+02:00",
-    "identityCheckedAgainst": "https://www.tottenhamhotspur.com/player/445044/dejan-kulusevski",
-    "identityReferenceImage": "https://resources.thfc.pulselive.com/photo-resources/2026/08/20/4ab2ea12-719b-419d-a7b8-cec1c0f7e02f/firstteam_profiles_202627_dejankulusevski.png?width=363&height=433",
-    "identityCheckedAt": "2026-11-23T21:50:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Original:  Rolandhino1 / Derivative work:  Danyele",
+    "creditAr": "Original:  Rolandhino1 / Derivative work:  Danyele",
+    "altAr": "ديان كولوسيفسكي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_17_Kulusevski_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sweden-Slovenia_Nations_League_2022-09-27_17_Kulusevski_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Original:  Rolandhino1 / Derivative work:  Danyele.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T02:37:48+02:00"
   }
 }
