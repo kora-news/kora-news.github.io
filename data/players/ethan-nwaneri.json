@@ -78,6 +78,11 @@
       "id": "stats",
       "title": "FBref: دورتموند في الدوري الألماني 2026/27",
       "url": "https://fbref.com/en/squads/add600ae/2026-2027/c20/Dortmund-Stats-Bundesliga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Ethan Nwaneri.png (CC BY 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ethan_Nwaneri.png"
     }
   ],
   "stats": [
@@ -97,18 +102,23 @@
     }
   ],
   "photo": {
-    "file": "ethan-nwaneri-borussia-dortmund-checked-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "ethan-nwaneri-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "borussia-dortmund",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.bvb.de/de/de/mannschaften/fussball/spieler/ethan-nwaneri.html",
-    "sourceAssetUrl": "https://www.bvb.de/content/dam/bvbweb/en/player/fussball/profis/18-ethan-nwaneri/nwaneri-slider.jpg",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Removed studio background and trimmed transparent padding; lower shirt cropped where needed; no face or shirt replacement.",
-    "checkedAt": "2026-11-23T22:27:00+02:00",
-    "identityReferenceUrl": "https://www.bvb.de/de/de/mannschaften/fussball/spieler/ethan-nwaneri.html",
-    "identityReferenceAssetUrl": "https://s7g10.scene7.com/is/image/BORUSSIADORTMUNDGMBHANDCOKGAA/nwaneri-slider-1%3APlayer-Teaser?ts=1788450191759&dpr=off"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 3.0",
+    "author": "WorldWide1z",
+    "creditAr": "WorldWide1z",
+    "altAr": "إيثان نوانيري في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ethan_Nwaneri.png",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ethan_Nwaneri.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 3.0، المصور WorldWide1z.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T06:33:17+02:00"
   }
 }

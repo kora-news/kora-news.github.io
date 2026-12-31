@@ -87,6 +87,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Federico Chiesa vs Zenit 2021-10-20 (cropped2).jpg (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Federico_Chiesa_vs_Zenit_2021-10-20_(cropped2).jpg"
     }
   ],
   "stats": [
@@ -106,16 +111,23 @@
     }
   ],
   "photo": {
-    "file": "federico-chiesa-liverpool-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "federico-chiesa-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "liverpool",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.liverpoolfc.com/teams/mens-team/victor-munoz",
-    "sourceAssetUrl": "https://contentfulproxy.stadion.io/rm6ms1yxue4m/18NgYSR0yhB293Ng5WzTlf/10067d12690b0307db8e3efa1f2f2cc5/federico-chiesa-app-profile.png?fm=webp&fit=fill&f=top&w=1768&h=1768",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "Kirill Venediktov",
+    "creditAr": "Kirill Venediktov",
+    "altAr": "فيديريكو كييزا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federico_Chiesa_vs_Zenit_2021-10-20_(cropped2).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Federico_Chiesa_vs_Zenit_2021-10-20_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور Kirill Venediktov.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T06:33:17+02:00"
   }
 }
