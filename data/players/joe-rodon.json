@@ -95,6 +95,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Wales-Switzerland match at Euro 2020 in Baku 5 (cropped).jpg (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Wales-Switzerland_match_at_Euro_2020_in_Baku_5_(cropped).jpg"
     }
   ],
   "stats": [
@@ -114,16 +119,23 @@
     }
   ],
   "photo": {
-    "file": "joe-rodon-leeds-united-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "joe-rodon-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "leeds-united",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/214225.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T12:18:41+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 4.0",
+    "author": "Press Service of the President of the Republic of Azerbaijan",
+    "creditAr": "Press Service of the President of the Republic of Azerbaijan",
+    "altAr": "جو رودون في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wales-Switzerland_match_at_Euro_2020_in_Baku_5_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Wales-Switzerland_match_at_Euro_2020_in_Baku_5_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 4.0، المصور Press Service of the President of the Republic of Azerbaijan.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T22:39:25+02:00"
   }
 }

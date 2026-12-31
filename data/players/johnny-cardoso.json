@@ -73,6 +73,11 @@
       "id": "stats",
       "title": "FBref: أتلتيكو بالدوري الإسباني 2026/27",
       "url": "https://fbref.com/en/squads/db3b9613/2026-2027/c12/Atletico-Madrid-Stats-La-Liga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Johnny Cardoso USMNT v Belgium Mar 28 2026-115 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Johnny_Cardoso_USMNT_v_Belgium_Mar_28_2026-115_(cropped).jpg"
     }
   ],
   "stats": [
@@ -92,16 +97,23 @@
     }
   ],
   "photo": {
-    "file": "johnny-cardoso-atletico-madrid-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "johnny-cardoso-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "atletico-madrid",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://en.atleticodemadrid.com/jugadores/jo-o-lucas-de-souza-cardoso-2026-2027",
-    "sourceAssetUrl": "https://img-estaticos.atleticodemadrid.com/system/fotos/19602/destacado_920x920/cardoso-ficha.png?1787054792",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "جوني كاردوسو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johnny_Cardoso_USMNT_v_Belgium_Mar_28_2026-115_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Johnny_Cardoso_USMNT_v_Belgium_Mar_28_2026-115_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T22:39:25+02:00"
   }
 }

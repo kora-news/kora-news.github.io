@@ -101,16 +101,8 @@
     }
   ],
   "photo": {
-    "file": "jonas-urbig-bayern-munich-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
-    "currentClubId": "bayern-munich",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://fcbayern.com/en/teams/first-team/jonas-urbig",
-    "sourceAssetUrl": "https://img.fcbayern.com/image/upload/f_png/q_auto/w_1000/v1785247491/cms/public/images/fcbayern-com/players/spielerportraits/teaser/jonas-urbig.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-30T20:00:00+02:00"
   }
 }

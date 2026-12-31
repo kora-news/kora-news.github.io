@@ -685,7 +685,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "john-mcginn",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -1093,7 +1093,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "johnny-cardoso",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "atletico-madrid",
@@ -1225,7 +1225,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jonathan-david",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "atletico-madrid",
@@ -1597,7 +1597,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jonas-urbig",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bayern-munich",
@@ -2377,7 +2377,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "joey-veerman",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "borussia-dortmund",
@@ -4189,7 +4189,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "joel-latibeaudiere",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -5197,7 +5197,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jonah-kusi-asare",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "fulham",
@@ -5485,7 +5485,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "joe-gelhardt",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "hull-city",
@@ -5797,7 +5797,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "john-stones",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -6817,7 +6817,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "joe-rodon",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leeds-united",
@@ -7585,7 +7585,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jonathan-gradit",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lens",
@@ -8293,7 +8293,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "joe-gomez",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "liverpool",
@@ -9853,7 +9853,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "joelinton",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "newcastle-united",
@@ -10009,7 +10009,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "joe-willock",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "newcastle-united",
@@ -10273,7 +10273,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "jonathan-clauss",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nice",
@@ -12217,7 +12217,7 @@
       "rosterCheckedAt": "2026-12-09T11:30:00+02:00",
       "profileId": "jon-guridi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sevilla",
@@ -12985,7 +12985,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "jocelin-ta-bi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",

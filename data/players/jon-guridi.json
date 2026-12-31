@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Jon Guridi",
       "url": "https://en.wikipedia.org/wiki/Jon_Guridi"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Jon Guridi 2018.jpg (CC BY-SA 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jon_Guridi_2018.jpg"
     }
   ],
   "nationalityAr": "إسباني",
@@ -74,9 +79,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:22:28+02:00"
+    "file": "jon-guridi-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "sevilla",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 2.0",
+    "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+    "creditAr": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+    "altAr": "يون غوريدي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jon_Guridi_2018.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jon_Guridi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 2.0، المصور Giovanni Batista Rodriguez from San Sebastian-Donostia, España.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T22:39:25+02:00"
   },
   "birthDate": "1995-02-28"
 }
