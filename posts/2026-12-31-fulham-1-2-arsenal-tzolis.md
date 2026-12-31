@@ -34,6 +34,10 @@ social_image: fulham-1-2-arsenal-tzolis-wide.png
 
 قال مدرب Arsenal Mikel Arteta بعد المباراة إنه كان «فوز كبير بجد»، والفريق الآن متقدم بست نقاط في القمة.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332250468020302)
+
 ## المصادر
 
 - [Sky Sports: Fulham 1-2 Arsenal report](https://www.skysports.com/football/fulham-vs-arsenal/report/559618)

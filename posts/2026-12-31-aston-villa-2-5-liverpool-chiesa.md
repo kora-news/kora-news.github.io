@@ -42,6 +42,10 @@ social_image: aston-villa-2-5-liverpool-chiesa-wide.png
 
 الفوز أنهى سلسلة Villa بلا خسارة في 13 مباراة، وبقى الفريق تامن في الجدول، في حين أنهى Liverpool العام داخل المراكز الأربعة الأولى.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332250468020302)
+
 ## المصادر
 
 - [Liverpool FC: Match report, Aston Villa 2-5 Liverpool](https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report)
