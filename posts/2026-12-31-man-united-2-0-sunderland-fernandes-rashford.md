@@ -39,6 +39,10 @@ social_image: man-united-2-0-sunderland-fernandes-rashford-wide.png
 
 يلعب يونايتد خارج أرضه مع Brighton يوم السبت، في حين درّب Sunderland في المباراة Régis Le Bris.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332250468020302)
+
 ## المصادر
 
 - [Sky Sports: Man Utd 2-0 Sunderland report](https://www.skysports.com/football/news/13626750/man-utd-2-0-sunderland-bruno-fernandes-scores-after-penalty-miss-as-united-ease-relegation-fears-with-back-to-back-wins)
