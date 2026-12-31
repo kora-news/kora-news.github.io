@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Jeff Chabot",
       "url": "https://en.wikipedia.org/wiki/Jeff_Chabot"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Jeff Chabot (2018).jpg (CC BY 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jeff_Chabot_(2018).jpg"
     }
   ],
   "nationalityAr": "ألماني",
@@ -101,9 +106,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "jeff-chabot-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "stuttgart",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 3.0",
+    "author": "Victor van Werkhooven",
+    "creditAr": "Victor van Werkhooven",
+    "altAr": "جيف شابو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeff_Chabot_(2018).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Jeff_Chabot_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 3.0، المصور Victor van Werkhooven.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T20:38:55+02:00"
   },
   "birthDate": "1998-02-12"
 }

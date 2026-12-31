@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Jeffrey de Lange",
       "url": "https://en.wikipedia.org/wiki/Jeffrey_de_Lange"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: GAE - FC Groningen - 52878469158 (cropped).jpg (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:GAE_-_FC_Groningen_-_52878469158_(cropped).jpg"
     }
   ],
   "nationalityAr": "هولندي",
@@ -56,9 +61,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T11:12:15+02:00"
+    "file": "jeffrey-de-lange-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "marseille",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 2.0",
+    "author": "Carlo Bruil Fotografie",
+    "creditAr": "Carlo Bruil Fotografie",
+    "altAr": "جيفري دي لانغه في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GAE_-_FC_Groningen_-_52878469158_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/GAE_-_FC_Groningen_-_52878469158_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 2.0، المصور Carlo Bruil Fotografie.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T20:38:55+02:00"
   },
   "birthDate": "1998-04-01"
 }

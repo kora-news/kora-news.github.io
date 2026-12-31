@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Jerdy Schouten",
       "url": "https://en.wikipedia.org/wiki/Jerdy_Schouten"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Jerdy schouten-1772637173 (cropped).JPG (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jerdy_schouten-1772637173_(cropped).JPG"
     }
   ],
   "nationalityAr": "هولندي",
@@ -74,9 +79,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:22:27+02:00"
+    "file": "jerdy-schouten-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "psv",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Hans Reefman",
+    "creditAr": "Hans Reefman",
+    "altAr": "ييردي شاوتن في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerdy_schouten-1772637173_(cropped).JPG",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Jerdy_schouten-1772637173_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Hans Reefman.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T20:38:55+02:00"
   },
   "birthDate": "1997-01-12"
 }

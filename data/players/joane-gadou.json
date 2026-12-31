@@ -59,6 +59,11 @@
       "id": "stats",
       "title": "FBref: دورتموند في الدوري الألماني 2026/27",
       "url": "https://fbref.com/en/squads/add600ae/2026-2027/c20/Dortmund-Stats-Bundesliga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Joane Gadou (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Joane_Gadou_(cropped).jpg"
     }
   ],
   "stats": [
@@ -78,18 +83,23 @@
     }
   ],
   "photo": {
-    "file": "joane-gadou-borussia-dortmund-checked-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "joane-gadou-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "borussia-dortmund",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/joane-gadou",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/a6a8e1d5f48bd62b40c8a8facdb4cdfa6411e6fd5efc9929586b91ff1a0fc73a/joane-gadou-borussia-dortmund-2026-27-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:21:00+02:00",
-    "identityReferenceUrl": "https://www.bvb.de/de/de/mannschaften/fussball/spieler/joane-gadou.html",
-    "identityReferenceAssetUrl": "https://s7g10.scene7.com/is/image/BORUSSIADORTMUNDGMBHANDCOKGAA/gadou-stage?ts=1782396724606&dpr=off"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "creditAr": "Werner100359",
+    "altAr": "جوان غادو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joane_Gadou_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Joane_Gadou_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Werner100359.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T20:38:55+02:00"
   }
 }

@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Jhon Durán",
       "url": "https://en.wikipedia.org/wiki/Jhon_Dur%C3%A1n"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Jhon Durán, SL Benfica, 26 Aug 2026.jpg (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jhon_Dur%C3%A1n,_SL_Benfica,_26_Aug_2026.jpg"
     }
   ],
   "nationalityAr": "كولومبي",
@@ -101,9 +106,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:22:27+02:00"
+    "file": "jhon-duran-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "benfica",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 4.0",
+    "author": "Sport Lisboa e Benfica",
+    "creditAr": "Sport Lisboa e Benfica",
+    "altAr": "جون دوران في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jhon_Dur%C3%A1n,_SL_Benfica,_26_Aug_2026.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Jhon_Dur%C3%A1n%2C_SL_Benfica%2C_26_Aug_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 4.0، المصور Sport Lisboa e Benfica.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2026-12-31T20:38:55+02:00"
   },
   "birthDate": "2003-12-13"
 }
