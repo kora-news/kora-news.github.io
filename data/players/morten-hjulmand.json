@@ -82,6 +82,11 @@
       "id": "stats",
       "title": "FBref: أتلتيكو بالدوري الإسباني 2026/27",
       "url": "https://fbref.com/en/squads/db3b9613/2026-2027/c12/Atletico-Madrid-Stats-La-Liga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Morten Hjulmand, FC Admira Wacker Mödling vs. LASK Linz 2018-08-12.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Morten_Hjulmand,_FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12.jpg"
     }
   ],
   "stats": [
@@ -101,16 +106,23 @@
     }
   ],
   "photo": {
-    "file": "morten-hjulmand-atletico-madrid-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "morten-hjulmand-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "atletico-madrid",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://en.atleticodemadrid.com/jugadores/morten-hjulmand-2026-2027",
-    "sourceAssetUrl": "https://img-estaticos.atleticodemadrid.com/system/fotos/20934/destacado_920x920/hjulmand-ficha.png?1786991330",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Steindy (talk) 23:15, 4 September 2018 (UTC)",
+    "creditAr": "Steindy (talk) 23:15, 4 September 2018 (UTC)",
+    "altAr": "مورتن هيولماند في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morten_Hjulmand,_FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Morten_Hjulmand%2C_FC_Admira_Wacker_M%C3%B6dling_vs._LASK_Linz_2018-08-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Steindy (talk) 23:15, 4 September 2018 (UTC).",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T20:47:55+02:00"
   }
 }

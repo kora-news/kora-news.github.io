@@ -469,7 +469,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "myles-lewis-skelly",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "arsenal",
@@ -925,7 +925,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "modou-keba-cisse",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "aston-villa",
@@ -1189,7 +1189,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "morten-hjulmand",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "atletico-madrid",
@@ -3073,7 +3073,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "nathan-collins",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brentford",
@@ -3817,7 +3817,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "moises-caicedo",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "chelsea",
@@ -3913,7 +3913,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "morgan-rogers",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "chelsea",
@@ -5473,7 +5473,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mohamed-belloumi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "hull-city",
@@ -5749,7 +5749,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mohamed-ali-cho",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "hull-city",
@@ -7885,7 +7885,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "nathan-ngoy",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lille",
@@ -10189,7 +10189,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mohamed-abdelmonem",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nice",
@@ -10309,7 +10309,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "morgan-sanson",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nice",
@@ -10573,7 +10573,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "morgan-gibbs-white",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "nottingham-forest",
@@ -11893,7 +11893,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "nahuel-molina",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "roma",
@@ -13297,7 +13297,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mohammed-kudus",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "tottenham",
@@ -13345,7 +13345,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mykhailo-mudryk",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "tottenham",

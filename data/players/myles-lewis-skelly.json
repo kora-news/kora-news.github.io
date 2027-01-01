@@ -91,6 +91,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: 1 Myles Lewis-Skelly arsenal 2025.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:1_Myles_Lewis-Skelly_arsenal_2025.jpg"
     }
   ],
   "stats": [
@@ -110,16 +115,23 @@
     }
   ],
   "photo": {
-    "file": "myles-lewis-skelly-arsenal-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "myles-lewis-skelly-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "arsenal",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.arsenal.com/fixtures/men/players/myles-lewis-skelly-aIsu57v3pDqR",
-    "sourceAssetUrl": "https://assets.arsenal.com/prod/images/medium_square/9cc3c7715139-arsenalmenssquad262749myles-lewis-skelly.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Chensiyuan",
+    "creditAr": "Chensiyuan",
+    "altAr": "مايلز لويس سكيلي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_Myles_Lewis-Skelly_arsenal_2025.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/1_Myles_Lewis-Skelly_arsenal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Chensiyuan.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T20:47:55+02:00"
   }
 }

@@ -96,6 +96,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: GAE - Ajax - 52788309814 (Mohammed Kudus).jpg (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788309814_(Mohammed_Kudus).jpg"
     }
   ],
   "stats": [
@@ -115,19 +120,23 @@
     }
   ],
   "photo": {
-    "file": "mohammed-kudus-tottenham-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "mohammed-kudus-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "tottenham",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/mohammed-kudus",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/e0d0124093b0b9c5b9ef03b0e20a949557828baeca1441afd3bb644f7e9cbe19/mohammed-kudus-tottenham-hotspur-2025-26-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2025/26",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:27:28.781509+02:00",
-    "identityCheckedAgainst": "https://www.tottenhamhotspur.com/player/460842/mohammed-kudus",
-    "identityReferenceImage": "https://resources.thfc.pulselive.com/photo-resources/2026/08/20/4362504b-ee3c-4019-974e-fc0d0b3e23c1/firstteam_profiles_202627_mohamedkudus.png?width=363&height=433",
-    "identityCheckedAt": "2026-11-23T21:50:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 2.0",
+    "author": "Carlo Bruil Fotografie",
+    "creditAr": "Carlo Bruil Fotografie",
+    "altAr": "محمد قدوس في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788309814_(Mohammed_Kudus).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/GAE_-_Ajax_-_52788309814_%28Mohammed_Kudus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 2.0، المصور Carlo Bruil Fotografie.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T20:47:55+02:00"
   }
 }
