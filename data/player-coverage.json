@@ -817,7 +817,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "lamare-bogarde",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -829,7 +829,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "leon-goretzka",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -1117,7 +1117,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "lee-kang-in",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "atletico-madrid",
@@ -1489,7 +1489,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "lamine-yamal",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "barcelona",
@@ -3253,7 +3253,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "lewis-dunk",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -3697,7 +3697,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "levi-colwill",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "chelsea",
@@ -5377,7 +5377,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "lewie-coyle",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "hull-city",
@@ -5845,7 +5845,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "lautaro-martinez",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -6085,7 +6085,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "leif-davis",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -8173,7 +8173,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "lewis-koumas",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "liverpool",
@@ -9049,7 +9049,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "lisandro-martinez",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-united",
@@ -9085,7 +9085,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "leny-yoro",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "manchester-united",
@@ -9601,7 +9601,7 @@
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
       "profileId": "leonardo-spinazzola",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "napoli",
@@ -10105,7 +10105,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "lewis-miley",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "newcastle-united",
@@ -10321,7 +10321,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "laurent-abergel",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nice",
@@ -11929,7 +11929,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "leonardo-balerdi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "roma",

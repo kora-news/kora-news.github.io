@@ -72,6 +72,11 @@
       "id": "photo",
       "title": "FootyLogos: مصدر الصورة المختارة",
       "url": "https://www.footylogos.com/player-pngs/lamine-yamal"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Lamine Yamal Argentina v Spain 19 July 2026-214 (new cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_(new_cropped).jpg"
     }
   ],
   "stats": [
@@ -91,13 +96,23 @@
     }
   ],
   "photo": {
-    "file": "lamine-yamal-barcelona-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "lamine-yamal-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "barcelona",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/lamine-yamal",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/112eba5f6941f0537a5748c260983a85df42f6034767ef7f51848fa4a24c3995/lamine-yamal-fc-barcelona-2026-27-ucl-body-footylogos.png",
-    "approvalMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGOTlFMzk0QUFEMEY0MTY3RTBDMTNCQTI4MDFEMjgA",
-    "modifications": "Trimmed transparent padding; original face and kit retained."
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "لامين يامال في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_(new_cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_%28new_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T06:42:29+02:00"
   }
 }

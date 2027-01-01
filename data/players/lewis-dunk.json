@@ -82,6 +82,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: BHA 5 v Espanyol 1 pre season 30 07 2022 03.jpg (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_03.jpg"
     }
   ],
   "stats": [
@@ -101,16 +106,23 @@
     }
   ],
   "photo": {
-    "file": "lewis-dunk-brighton-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "lewis-dunk-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "brighton",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/83299.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T11:43:10+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 2.0",
+    "author": "jamesboyes",
+    "creditAr": "jamesboyes",
+    "altAr": "لويس دانك في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_03.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/BHA_5_v_Espanyol_1_pre_season_30_07_2022_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 2.0، المصور jamesboyes.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T06:42:29+02:00"
   }
 }
