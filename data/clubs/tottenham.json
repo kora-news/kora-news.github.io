@@ -100,6 +100,16 @@
       "publisher": "tottenham",
       "checkedAt": "2026-11-23T13:37:00+02:00",
       "noteAr": "الشعار علامة تخص النادي، ويُستخدم للتعريف التحريري فقط دون الإيحاء برعاية أو اعتماد."
+    },
+    {
+      "id": "richarlison-departure",
+      "title": "Richarlison departs",
+      "url": "https://www.tottenhamhotspur.com/news/1272184",
+      "publisher": "Tottenham Hotspur",
+      "kind": "official",
+      "publishedOn": "2026-12-24",
+      "checkedAt": "2027-01-01T18:20:00+02:00",
+      "noteAr": ""
     }
   ],
   "unresolved": [
@@ -431,7 +441,7 @@
   },
   "squad": {
     "status": "verified",
-    "checkedAt": "2026-12-16T13:45:00+02:00",
+    "checkedAt": "2027-01-01T18:20:00+02:00",
     "scopeAr": "الفريق الأول للرجال كما يظهر في دليل النادي عند المراجعة. لا تشمل هذه القائمة المعارين خارج النادي أو قوائم الأكاديمية المنفصلة. المراكز وفق تصنيف النادي، وليست تشكيلًا لمباراة.",
     "sourceIds": [
       "current-squad"
@@ -466,11 +476,6 @@
         "nameEn": "Conor Gallagher",
         "number": 8,
         "positionAr": "لاعب وسط"
-      },
-      {
-        "nameEn": "Richarlison",
-        "number": 9,
-        "positionAr": "مهاجم"
       },
       {
         "nameEn": "James Maddison",
@@ -589,5 +594,15 @@
     "sourceIds": [
       "club-crest"
     ]
-  }
+  },
+  "outOfSquad": [
+    {
+      "nameEn": "Richarlison",
+      "nameAr": "ريتشارليسون",
+      "reasonAr": "انتقل إلى طرابزون سبور في 1 يناير 2027 باتفاق مع النادي.",
+      "sourceIds": [
+        "richarlison-departure"
+      ]
+    }
+  ]
 }
