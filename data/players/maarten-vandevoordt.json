@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Maarten Vandevoordt",
       "url": "https://en.wikipedia.org/wiki/Maarten_Vandevoordt"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Maarten Vandevoordt USMNT v Belgium Mar 28 2026-26 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Maarten_Vandevoordt_USMNT_v_Belgium_Mar_28_2026-26_(cropped).jpg"
     }
   ],
   "nationalityAr": "بلجيكي",
@@ -47,9 +52,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T11:17:55+02:00"
+    "file": "maarten-vandevoordt-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "leipzig",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "مارتن فانديفورت في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maarten_Vandevoordt_USMNT_v_Belgium_Mar_28_2026-26_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Maarten_Vandevoordt_USMNT_v_Belgium_Mar_28_2026-26_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T10:44:25+02:00"
   },
   "birthDate": "2002-02-26"
 }

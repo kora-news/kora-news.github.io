@@ -118,6 +118,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Mamadou Sangare (2023-11-25).jpg (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Mamadou_Sangare_(2023-11-25).jpg"
     }
   ],
   "stats": [
@@ -137,16 +142,23 @@
     }
   ],
   "photo": {
-    "file": "mamadou-sangare-brentford-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "mamadou-sangare-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "brentford",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/130/Brentford/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/513545.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T11:40:55+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 4.0",
+    "author": "Werner100359",
+    "creditAr": "Werner100359",
+    "altAr": "مامادو سانغاري في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mamadou_Sangare_(2023-11-25).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Mamadou_Sangare_%282023-11-25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 4.0، المصور Werner100359.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T10:44:25+02:00"
   }
 }

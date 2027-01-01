@@ -74,6 +74,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Luke Shaw, Manchester United v Newcastle United, 11 September 2021 (44) (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Luke_Shaw,_Manchester_United_v_Newcastle_United,_11_September_2021_(44)_(cropped).jpg"
     }
   ],
   "stats": [
@@ -93,19 +98,23 @@
     }
   ],
   "photo": {
-    "file": "luke-shaw-manchester-united-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "luke-shaw-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "manchester-united",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/luke-shaw",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/3fa2f472137f7bc70ac78c7f0ee491791978d53e6e8da31d16f34c84da3c2ba7/luke-shaw-manchester-united-2026-27-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:27:26.443798+02:00",
-    "identityCheckedAgainst": "https://www.manutd.com/en/teams/mens-team/luke-shaw",
-    "identityReferenceImage": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559870_102166995.jpg?fmt=webp&f=center&w=720&h=981",
-    "identityCheckedAt": "2026-11-23T21:50:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Ardfern",
+    "creditAr": "Ardfern",
+    "altAr": "لوك شاو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luke_Shaw,_Manchester_United_v_Newcastle_United,_11_September_2021_(44)_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Luke_Shaw%2C_Manchester_United_v_Newcastle_United%2C_11_September_2021_%2844%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Ardfern.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T10:44:25+02:00"
   }
 }

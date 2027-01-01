@@ -105,6 +105,11 @@
       "id": "arrival",
       "title": "إنتر: إعارة أكانجي مع شروط الشراء",
       "url": "https://www.inter.it/en/news/manuel-akanji-new-inter-player"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: 2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2792 (Manuel Akanji).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2792_(Manuel_Akanji).jpg"
     }
   ],
   "stats": [
@@ -124,16 +129,23 @@
     }
   ],
   "photo": {
-    "file": "manuel-akanji-inter-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "manuel-akanji-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "inter",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.inter.it/en/teams/first-team/player/manuel-akanji",
-    "sourceAssetUrl": "https://intermilan.bynder.com/asset/335afa0b-e1b6-4941-8e62-19cc39e0e1dc/thumbnail/webimage-Akanji_2x",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:56:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Steffen Prößdorf",
+    "creditAr": "Steffen Prößdorf",
+    "altAr": "مانويل أكانجي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2792_(Manuel_Akanji).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2792_%28Manuel_Akanji%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Steffen Prößdorf.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T10:44:25+02:00"
   }
 }

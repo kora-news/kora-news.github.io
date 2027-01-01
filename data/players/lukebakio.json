@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Lukebakio",
       "url": "https://en.wikipedia.org/wiki/Lukebakio"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Dodi Lukebakio Belgium v USA 6 July 2026-028.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Dodi_Lukebakio_Belgium_v_USA_6_July_2026-028.jpg"
     }
   ],
   "nationalityAr": "بلجيكي",
@@ -119,9 +124,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:22:27+02:00"
+    "file": "lukebakio-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "benfica",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "دودي لوكيباكيو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dodi_Lukebakio_Belgium_v_USA_6_July_2026-028.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Dodi_Lukebakio_Belgium_v_USA_6_July_2026-028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T10:44:25+02:00"
   },
   "birthDate": "1997-09-24"
 }
