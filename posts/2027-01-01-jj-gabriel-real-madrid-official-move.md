@@ -38,6 +38,10 @@ AFP ذكرت إن Gabriel من المتوقع إنه ينضم لفريق الك�
 
 وتقدر تقرا كمان [تقرير BBC السابق عن اتفاق غابرييل مع ريال مدريد](https://kora-news.github.io/posts/jj-gabriel-real-madrid-reported-agreement.html).
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332402088020302)
+
 ## المصادر
 
 - [Al Jazeera / AFP ورويترز: JJ Gabriel joins Real Madrid](https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football)
