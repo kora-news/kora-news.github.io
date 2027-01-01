@@ -106,6 +106,11 @@
       "id": "getafe-purchase",
       "title": "برشلونة: خيتافي يفعّل شراء كوكوريلا في2020",
       "url": "https://www.fcbarcelona.com/en/football/first-team/news/1861840/the-lowdown-on-getafe-cf"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Marc Cucurella Argentina v Spain 19 July 2026-064 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_(cropped).jpg"
     }
   ],
   "stats": [
@@ -125,16 +130,23 @@
     }
   ],
   "photo": {
-    "file": "marc-cucurella-real-madrid-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "marc-cucurella-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "real-madrid",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/marc-cucurella",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/ce1c763332b2dae2c15939b53461a4195e9ec5510b804d4acf295863f1d018e9/marc-cucurella-real-madrid-2026-27-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:21:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "مارك كوكوريلا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T12:44:52+02:00"
   }
 }

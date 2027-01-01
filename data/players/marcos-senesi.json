@@ -78,6 +78,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Marcos Senesi Argentina v Spain 19 July 2026-266.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Marcos_Senesi_Argentina_v_Spain_19_July_2026-266.jpg"
     }
   ],
   "stats": [
@@ -97,16 +102,23 @@
     }
   ],
   "photo": {
-    "file": "marcos-senesi-tottenham-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "marcos-senesi-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "tottenham",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.tottenhamhotspur.com/player/221466/marcos-senesi",
-    "sourceAssetUrl": "https://resources.thfc.pulselive.com/photo-resources/2026/08/20/58bb0862-d3c3-4a1d-9e23-0fe7b0d02bf3/firstteam_profiles_202627_marcossenesi.png?width=726&height=866",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:55:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "ماركوس سينيسي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcos_Senesi_Argentina_v_Spain_19_July_2026-266.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Marcos_Senesi_Argentina_v_Spain_19_July_2026-266.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T12:44:52+02:00"
   }
 }

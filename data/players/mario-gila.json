@@ -77,6 +77,11 @@
       "id": "matchstats",
       "title": "FBref: إحصاءات مباراة ميلان وفروزينوني، 22 نوفمبر",
       "url": "https://fbref.com/en/matches/25afa302/Milan-Frosinone-November-22-2026-Serie-A"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: CFR Cluj - Lazio 0-0 (52708190375) (Mario Gila).png (CC BY-SA 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:CFR_Cluj_-_Lazio_0-0_(52708190375)_(Mario_Gila).png"
     }
   ],
   "stats": [
@@ -98,16 +103,23 @@
     }
   ],
   "photo": {
-    "file": "mario-gila-ac-milan-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "mario-gila-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "ac-milan",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.acmilan.com/en/teams/men-first-team/players/mario-gila",
-    "sourceAssetUrl": "https://assets-eu-01.kc-usercontent.com:443/006f7528-416b-01e4-8ef2-ab6ab3f4e177/f74071a4-93b4-4275-8ffb-2f93540d50c8/Gila-2627-Front.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 2.0",
+    "author": "Nuță Lucian from Cluj-Napoca, Romania",
+    "creditAr": "Nuță Lucian from Cluj-Napoca, Romania",
+    "altAr": "ماريو خيلا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CFR_Cluj_-_Lazio_0-0_(52708190375)_(Mario_Gila).png",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/CFR_Cluj_-_Lazio_0-0_%2852708190375%29_%28Mario_Gila%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 2.0، المصور Nuță Lucian from Cluj-Napoca, Romania.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T12:44:52+02:00"
   }
 }

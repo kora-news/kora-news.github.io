@@ -109,7 +109,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mario-gila",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ac-milan",
@@ -877,7 +877,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marco-bizot",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -1009,7 +1009,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marc-pubill",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "atletico-madrid",
@@ -1153,7 +1153,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marcos-llorente",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "atletico-madrid",
@@ -1465,7 +1465,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marc-bernal",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "barcelona",
@@ -1573,7 +1573,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "manuel-neuer",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bayern-munich",
@@ -2317,7 +2317,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "marcel-sabitzer",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "borussia-dortmund",
@@ -2701,7 +2701,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marcus-tavernier",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bournemouth",
@@ -5221,7 +5221,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "manuel-angel",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "fulham",
@@ -5833,7 +5833,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marcus-thuram",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -6325,7 +6325,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "marcelino-nunez",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -6565,7 +6565,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "manuel-locatelli",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -8473,7 +8473,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marcus-bettinelli",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-city",
@@ -8545,7 +8545,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marc-guehi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-city",
@@ -8833,7 +8833,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marcus-rashford",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-united",
@@ -11497,7 +11497,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marc-cucurella",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
@@ -13129,7 +13129,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "marcos-senesi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "tottenham",

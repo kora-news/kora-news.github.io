@@ -92,6 +92,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Marc Guehi England v Panama 27 June 26-182.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Panama_27_June_26-182.jpg"
     }
   ],
   "stats": [
@@ -111,16 +116,23 @@
     }
   ],
   "photo": {
-    "file": "marc-guehi-manchester-city-official-hi-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "marc-guehi-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "manchester-city",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.mancity.com/players/marc-guehi",
-    "sourceAssetUrl": "https://www.mancity.com/meta/media/j1sp3vkr/marc-gue-hi-elec-bl.png?width=800&quality=100",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "مارك غيهي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Panama_27_June_26-182.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marc_Guehi_England_v_Panama_27_June_26-182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T12:44:52+02:00"
   }
 }
