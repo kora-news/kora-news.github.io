@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Odysseas Vlachodimos",
       "url": "https://en.wikipedia.org/wiki/Odysseas_Vlachodimos"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Odisseas vlachodimos.jpg (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Odisseas_vlachodimos.jpg"
     }
   ],
   "nationalityAr": "يوناني",
@@ -92,9 +97,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:22:28+02:00"
+    "file": "odysseas-vlachodimos-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "sevilla",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "jeollo von http://www.vfb-exklusiv.de",
+    "creditAr": "jeollo von http://www.vfb-exklusiv.de",
+    "altAr": "أوديسياس فلاخوديموس في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odisseas_vlachodimos.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Odisseas_vlachodimos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور jeollo von http://www.vfb-exklusiv.de.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T00:49:27+02:00"
   },
   "birthDate": "1994-04-26"
 }

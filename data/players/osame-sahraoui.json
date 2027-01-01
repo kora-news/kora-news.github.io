@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Osame Sahraoui",
       "url": "https://en.wikipedia.org/wiki/Osame_Sahraoui"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Osame Sahraoui asse losc 2425 (cropped).jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Osame_Sahraoui_asse_losc_2425_(cropped).jpg"
     }
   ],
   "nationalityAr": "مغربي",
@@ -56,9 +61,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "osame-sahraoui-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "lille",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Paté kroute",
+    "creditAr": "Paté kroute",
+    "altAr": "أسامة الصحراوي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osame_Sahraoui_asse_losc_2425_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Osame_Sahraoui_asse_losc_2425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Paté kroute.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T00:49:27+02:00"
   },
   "birthDate": "2001-06-11"
 }
