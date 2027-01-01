@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Mile Svilar",
       "url": "https://en.wikipedia.org/wiki/Mile_Svilar"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Web Summit 2017 - Press Conferences CG1 7321 (38213808892) (cropped).jpg (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Press_Conferences_CG1_7321_(38213808892)_(cropped).jpg"
     }
   ],
   "nationalityAr": "صربي",
@@ -65,9 +70,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T10:19:24+02:00"
+    "file": "mile-svilar-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "roma",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 2.0",
+    "author": "Web Summit",
+    "creditAr": "Web Summit",
+    "altAr": "ميل سفيلار في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Press_Conferences_CG1_7321_(38213808892)_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Web_Summit_2017_-_Press_Conferences_CG1_7321_%2838213808892%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 2.0، المصور Web Summit.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T18:47:20+02:00"
   },
   "birthDate": "1999-08-27"
 }

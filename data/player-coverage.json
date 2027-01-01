@@ -13,7 +13,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mike-maignan",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ac-milan",
@@ -505,7 +505,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mikel-merino",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "arsenal",
@@ -1837,7 +1837,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "michael-olise",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bayern-munich",
@@ -2749,7 +2749,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "michele-di-gregorio",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "bournemouth",
@@ -3097,7 +3097,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mikkel-damsgaard",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brentford",
@@ -3145,7 +3145,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "michael-kayode",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brentford",
@@ -3481,7 +3481,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "michael-svoboda",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "brighton",
@@ -3637,7 +3637,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mike-penders",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "chelsea",
@@ -6913,7 +6913,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "michael-zetterer",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leeds-united",
@@ -6997,7 +6997,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "melvin-bard",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leeds-united",
@@ -7633,7 +7633,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "michal-skoras",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lens",
@@ -8329,7 +8329,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "milos-kerkez",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "liverpool",
@@ -10945,7 +10945,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mika-godts",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psg",
@@ -12013,7 +12013,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mile-svilar",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sevilla",
@@ -12421,7 +12421,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "maximilian-mittelstadt",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "stuttgart",
@@ -12949,7 +12949,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "melker-ellborg",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",
@@ -13405,7 +13405,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "micky-van-de-ven",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "tottenham",

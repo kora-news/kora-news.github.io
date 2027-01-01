@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Michał Skóraś",
       "url": "https://en.wikipedia.org/wiki/Micha%C5%82_Sk%C3%B3ra%C5%9B"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Lech Poznań football team 2022-07-21 Michał Skóraś.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lech_Pozna%C5%84_football_team_2022-07-21_Micha%C5%82_Sk%C3%B3ra%C5%9B.jpg"
     }
   ],
   "nationalityAr": "بولندي",
@@ -92,9 +97,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "michal-skoras-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "lens",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Klapi",
+    "creditAr": "Klapi",
+    "altAr": "ميخاو سكوراش في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lech_Pozna%C5%84_football_team_2022-07-21_Micha%C5%82_Sk%C3%B3ra%C5%9B.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Lech_Pozna%C5%84_football_team_2022-07-21_Micha%C5%82_Sk%C3%B3ra%C5%9B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Klapi.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T18:47:20+02:00"
   },
   "birthDate": "2000-02-15"
 }

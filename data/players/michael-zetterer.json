@@ -113,6 +113,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: FC Liefering gegen SK Austria Klagenfurt (1. Juni 2019) 39.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Austria_Klagenfurt_(1._Juni_2019)_39.jpg"
     }
   ],
   "stats": [
@@ -132,16 +137,23 @@
     }
   ],
   "photo": {
-    "file": "michael-zetterer-leeds-united-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "michael-zetterer-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "leeds-united",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/9/Leeds-United/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/155465.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T12:18:41+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "creditAr": "Werner100359",
+    "altAr": "ميكائيل زيترر في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Austria_Klagenfurt_(1._Juni_2019)_39.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/FC_Liefering_gegen_SK_Austria_Klagenfurt_%281._Juni_2019%29_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Werner100359.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T18:47:20+02:00"
   }
 }
