@@ -17,11 +17,6 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Kiliann Sildillia",
       "url": "https://en.wikipedia.org/wiki/Kiliann_Sildillia"
-    },
-    {
-      "id": "photo-commons",
-      "title": "ويكيميديا كومنز: Kiliann Sildillia.JPG (CC BY-SA 4.0)",
-      "url": "https://commons.wikimedia.org/wiki/File:Kiliann_Sildillia.JPG"
     }
   ],
   "nationalityAr": "فرنسي",
@@ -70,24 +65,9 @@
     }
   ],
   "photo": {
-    "file": "kiliann-sildillia-wikimedia-20261230.jpg",
-    "status": "licensed-current-club-archive",
-    "currentClubId": "psv",
-    "rightsStatus": "licensed-free-cc",
-    "license": "CC BY-SA 4.0",
-    "author": "Hans Reefman",
-    "creditAr": "Hans Reefman",
-    "altAr": "كيليان سيلديليا في صورة أرشيفية",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiliann_Sildillia.JPG",
-    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Kiliann_Sildillia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "sourceEdition": "Wikimedia Commons portrait",
-    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
-    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
-    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Hans Reefman.",
-    "sourceIds": [
-      "photo-commons"
-    ],
-    "checkedAt": "2027-01-01T04:41:47+02:00"
+    "status": "awaiting-licensed-current-shirt-photo",
+    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
+    "checkedAt": "2026-12-30T20:00:00+02:00"
   },
   "birthDate": "2002-05-16"
 }
