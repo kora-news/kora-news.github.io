@@ -38,6 +38,10 @@ André لعب أول مباراة رسمية مع Corinthians في سبتمبر 
 
 الفريق كان أنهى الشوط الأول من الموسم في المركز العاشر في الدوري الإيطالي، بحسب AFP، وكان قريب من ضم André قبل 10 شهور لما كان قريب من Milan، بحسب Goal.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332462838020302)
+
 ## المصادر
 
 - [Goal: Napoli confirm André signing: all the details](https://www.goal.com/en/news/napoli-confirm-andre-signing-all-the-details-his-first-words-i-want-to-leave-an-important-legacy/bltbe3aa5266b6b94cc)
