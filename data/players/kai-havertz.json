@@ -98,6 +98,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Kai Havertz Ecuador v Germany 25 June 2026-118.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg"
     }
   ],
   "stats": [
@@ -117,13 +122,23 @@
     }
   ],
   "photo": {
-    "file": "kai-havertz-arsenal-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "kai-havertz-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "arsenal",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/kai-havertz",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/3ae430f873b6665b2c881b2941a67600724ed399d013937810ba531627d8a088/kai-havertz-arsenal-2026-27-ucl-body-footylogos.png",
-    "approvalMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGOTlFMzk0QUFEMEY0MTY3RTBDMTNCQTI4MDFEMjgA",
-    "modifications": "Cropped to upper body and trimmed transparent padding; original face and kit retained."
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "كاي هافرتز في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T02:41:02+02:00"
   }
 }
