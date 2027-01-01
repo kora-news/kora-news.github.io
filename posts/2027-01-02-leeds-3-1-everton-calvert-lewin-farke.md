@@ -39,6 +39,10 @@ social_image: leeds-3-1-everton-calvert-lewin-farke-wide.png
 
 إيفرتون في المركز 14 بـ19 نقطة من 19 ماتش (4 فوز، 7 تعادل، 8 خسارة)، وبقى بلا فوز في 9 ماتشات متتالية في البريميرليج بعد ما كان بلا فوز في 8 قبل الماتش (ليفربول إيكو وجدول البريميرليج).
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332529210020302)
+
 ## المصادر
 
 - [Premier League: Leeds United 3-1 Everton (صفحة الماتش)](https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton)
