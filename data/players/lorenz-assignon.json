@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Lorenz Assignon",
       "url": "https://en.wikipedia.org/wiki/Lorenz_Assignon"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Assignon asse srfc 2425.png (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Assignon_asse_srfc_2425.png"
     }
   ],
   "nationalityAr": "فرنسي",
@@ -74,9 +79,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "lorenz-assignon-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "stuttgart",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Paté kroute",
+    "creditAr": "Paté kroute",
+    "altAr": "لورينز أسينيون في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assignon_asse_srfc_2425.png",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Assignon_asse_srfc_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Paté kroute.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T08:43:21+02:00"
   },
   "birthDate": "2000-06-22"
 }

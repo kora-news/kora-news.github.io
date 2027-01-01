@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Lucas Chevalier",
       "url": "https://en.wikipedia.org/wiki/Lucas_Chevalier"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Lucas Chevalier ASSE losc 2425.jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lucas_Chevalier_ASSE_losc_2425.jpg"
     }
   ],
   "nationalityAr": "فرنسي",
@@ -74,9 +79,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T10:14:52+02:00"
+    "file": "lucas-chevalier-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "psg",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Paté kroute",
+    "creditAr": "Paté kroute",
+    "altAr": "لوكاس شوفالييه في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucas_Chevalier_ASSE_losc_2425.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Lucas_Chevalier_ASSE_losc_2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Paté kroute.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T08:43:21+02:00"
   },
   "birthDate": "2001-11-06"
 }

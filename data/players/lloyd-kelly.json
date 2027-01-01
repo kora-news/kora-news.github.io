@@ -88,6 +88,11 @@
       "id": "arrival",
       "title": "يوفنتوس: إعارة كيلي مع إلزام بالشراء",
       "url": "https://www.juventus.com/en/news/articles/lloyd-kelly-is-a-new-juventus-player"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Lloyd Kelly 2020.png (CC BY 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lloyd_Kelly_2020.png"
     }
   ],
   "stats": [
@@ -107,16 +112,23 @@
     }
   ],
   "photo": {
-    "file": "lloyd-kelly-juventus-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "lloyd-kelly-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "juventus",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.juventus.com/en/teams/first-team-men/squad/lloyd-casius-kelly",
-    "sourceAssetUrl": "https://www.juventus.com/images/image/private/t_portrait_mobile/f_png/dev/si9sy4wifeoqe8aut1jy.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:01:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 3.0",
+    "author": "AFC Bournemouth",
+    "creditAr": "AFC Bournemouth",
+    "altAr": "لويد كيلي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lloyd_Kelly_2020.png",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Lloyd_Kelly_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 3.0، المصور AFC Bournemouth.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T08:43:21+02:00"
   }
 }

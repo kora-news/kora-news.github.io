@@ -159,11 +159,31 @@
       "id": "wiki",
       "title": "ويكيبيديا: Lorenzo Lucca",
       "url": "https://en.wikipedia.org/wiki/Lorenzo_Lucca"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Lorenzo Lucca high five (cropped, head shot).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lorenzo_Lucca_high_five_(cropped,_head_shot).jpg"
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:11:52+02:00"
+    "file": "lorenzo-lucca-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "napoli",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Original:  Giova36 / Derivative work:  Danyele",
+    "creditAr": "Original:  Giova36 / Derivative work:  Danyele",
+    "altAr": "لورينزو لوكا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lorenzo_Lucca_high_five_(cropped,_head_shot).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Lorenzo_Lucca_high_five_%28cropped%2C_head_shot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Original:  Giova36 / Derivative work:  Danyele.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T08:43:21+02:00"
   }
 }

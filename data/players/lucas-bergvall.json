@@ -69,6 +69,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Sweden - Greece6 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Greece6_(cropped).jpg"
     }
   ],
   "stats": [
@@ -88,19 +93,23 @@
     }
   ],
   "photo": {
-    "file": "lucas-bergvall-tottenham-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "lucas-bergvall-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "tottenham",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/lucas-bergvall",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/004b0301b9bd91919022843bbedd2bc815bbf9c4d60a6b8279a3d94b38dd0368/lucas-bergvall-tottenham-hotspur-2025-26-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2025/26",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:27:28.274614+02:00",
-    "identityCheckedAgainst": "https://www.tottenhamhotspur.com/player/570526/lucas-bergvall",
-    "identityReferenceImage": "https://resources.thfc.pulselive.com/photo-resources/2026/08/20/e9d2feac-56db-456e-b1ba-b3bdf56694ff/firstteam_profiles_202627_lucasbergvall.png?width=363&height=433",
-    "identityCheckedAt": "2026-11-23T21:50:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Mikael Hervestad",
+    "creditAr": "Mikael Hervestad",
+    "altAr": "لوكاس بيرغفال في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sweden_-_Greece6_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Sweden_-_Greece6_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Mikael Hervestad.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T08:43:21+02:00"
   }
 }
