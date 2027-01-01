@@ -84,6 +84,11 @@
       "id": "history",
       "title": "ويكيبيديا: تسلسل الأندية والإعارات",
       "url": "https://en.wikipedia.org/wiki/Kh%C3%A9phren_Thuram"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Lens - Nice (23-01-2021) 36 (cropped).jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lens_-_Nice_(23-01-2021)_36_(cropped).jpg"
     }
   ],
   "stats": [
@@ -103,16 +108,23 @@
     }
   ],
   "photo": {
-    "file": "khephren-thuram-juventus-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "khephren-thuram-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "juventus",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.juventus.com/en/teams/first-team-men/squad/khephren-thuram",
-    "sourceAssetUrl": "https://www.juventus.com/images/image/private/t_portrait_mobile/f_png/dev/kvfbcraxbkyq4s22fvpc.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:01:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Supporterhéninois",
+    "creditAr": "Supporterhéninois",
+    "altAr": "كيفرين تورام في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lens_-_Nice_(23-01-2021)_36_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lens_-_Nice_%2823-01-2021%29_36_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Supporterhéninois.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T04:41:47+02:00"
   }
 }
