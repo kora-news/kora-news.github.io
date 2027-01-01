@@ -97,7 +97,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "matteo-gabbia",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "awaiting-licensed-current-shirt-photo"
     },
     {
       "clubId": "ac-milan",
@@ -625,7 +625,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "matty-cash",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -733,7 +733,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "matteo-ruggeri",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -2269,7 +2269,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "maximilian-beier",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "borussia-dortmund",
@@ -2797,7 +2797,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "max-aarons",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bournemouth",
@@ -3469,7 +3469,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "maxim-de-cuyper",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -3493,7 +3493,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "matt-o-riley",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -3685,7 +3685,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "maxence-lacroix",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "chelsea",
@@ -4021,7 +4021,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "matt-grimes",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "coventry-city",
@@ -5605,7 +5605,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "matt-targett",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "hull-city",
@@ -7153,7 +7153,7 @@
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
       "profileId": "maxime-esteve",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leipzig",
@@ -7549,7 +7549,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "matthieu-udol",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lens",
@@ -7969,7 +7969,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "maurits-kjaergaard",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lille",
@@ -9013,7 +9013,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "matthijs-de-ligt",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-united",
@@ -9721,7 +9721,7 @@
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
       "profileId": "matteo-politano",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "napoli",
@@ -10705,7 +10705,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "matz-sels",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nottingham-forest",
@@ -11017,7 +11017,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "matvey-safonov",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psg",
@@ -11161,7 +11161,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "mauro-junior",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psv",

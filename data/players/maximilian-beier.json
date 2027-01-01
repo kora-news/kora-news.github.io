@@ -86,6 +86,11 @@
       "id": "stats",
       "title": "FBref: دورتموند في الدوري الألماني 2026/27",
       "url": "https://fbref.com/en/squads/add600ae/2026-2027/c20/Dortmund-Stats-Bundesliga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Maximilian Beier Ecuador v Germany 25 June 2026-152.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Maximilian_Beier_Ecuador_v_Germany_25_June_2026-152.jpg"
     }
   ],
   "stats": [
@@ -105,18 +110,23 @@
     }
   ],
   "photo": {
-    "file": "maximilian-beier-verified-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "maximilian-beier-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "borussia-dortmund",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/maximilian-beier",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/fba8ca645ae911fbf1d201110c10c5272a823ff4f9898fc7df0380ee0ed07e31/maximilian-beier-borussia-dortmund-2026-27-portrait-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding and lower body where applicable; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:20:00+02:00",
-    "identityReferenceUrl": "https://www.bvb.de/de/en/teams/football/player/maximilian-beier.html",
-    "identityReferenceAssetUrl": "https://s7g10.scene7.com/is/image/BORUSSIADORTMUNDGMBHANDCOKGAA/beier-stage-1?ts=1782835623362&dpr=off"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "ماكسيميليان باير في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maximilian_Beier_Ecuador_v_Germany_25_June_2026-152.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Maximilian_Beier_Ecuador_v_Germany_25_June_2026-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T16:46:22+02:00"
   }
 }

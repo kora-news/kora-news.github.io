@@ -86,6 +86,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Max Aarons 2021-08-07 1.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Max_Aarons_2021-08-07_1.jpg"
     }
   ],
   "stats": [
@@ -105,16 +110,23 @@
     }
   ],
   "photo": {
-    "file": "max-aarons-bournemouth-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "max-aarons-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "bournemouth",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/127/Bournemouth/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/232980.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T11:40:45+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Mattythewhite",
+    "creditAr": "Mattythewhite",
+    "altAr": "ماكس أرونز في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Max_Aarons_2021-08-07_1.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Max_Aarons_2021-08-07_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Mattythewhite.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T16:46:22+02:00"
   }
 }

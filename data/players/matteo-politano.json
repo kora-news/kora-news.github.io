@@ -105,11 +105,31 @@
       "id": "wiki",
       "title": "ويكيبيديا: Matteo Politano",
       "url": "https://en.wikipedia.org/wiki/Matteo_Politano"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Politano con uno striscione per Spinazzola.jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Politano_con_uno_striscione_per_Spinazzola.jpg"
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:11:52+02:00"
+    "file": "matteo-politano-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "napoli",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Bicibite67",
+    "creditAr": "Bicibite67",
+    "altAr": "ماتيو بوليتانو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Politano_con_uno_striscione_per_Spinazzola.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Politano_con_uno_striscione_per_Spinazzola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Bicibite67.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T16:46:22+02:00"
   }
 }
