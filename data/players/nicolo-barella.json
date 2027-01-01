@@ -90,6 +90,11 @@
       "id": "arrival",
       "title": "إنتر: إعارة باريلا مع إلزام بالشراء",
       "url": "https://www.inter.it/en/news/2019-07-12-nicolo-barella-is-an-inter-player"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Nicolò Barella in 2021.jpg (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Nicol%C3%B2_Barella_in_2021.jpg"
     }
   ],
   "stats": [
@@ -109,16 +114,23 @@
     }
   ],
   "photo": {
-    "file": "nicolo-barella-inter-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "nicolo-barella-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "inter",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/nicolo-barella",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/8acb68ea587217c2d91a008603c3f2c5cb47949c878bdfba99ca18f28b7e6820/nicolo-barella-inter-milan-2026-27-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:17:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 4.0",
+    "author": "Biser Todorov",
+    "creditAr": "Biser Todorov",
+    "altAr": "نيكولو باريلا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicol%C3%B2_Barella_in_2021.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Nicol%C3%B2_Barella_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 4.0، المصور Biser Todorov.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T22:48:44+02:00"
   }
 }

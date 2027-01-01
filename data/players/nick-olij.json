@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Nick Olij",
       "url": "https://en.wikipedia.org/wiki/Nick_Olij"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Sparta - Go Ahead Eagles - 53478974060.jpg (CC BY 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Sparta_-_Go_Ahead_Eagles_-_53478974060.jpg"
     }
   ],
   "nationalityAr": "هولندي",
@@ -92,9 +97,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:22:27+02:00"
+    "file": "nick-olij-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "psv",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 2.0",
+    "author": "Carlo Bruil Fotografie",
+    "creditAr": "Carlo Bruil Fotografie",
+    "altAr": "نيك أولاي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sparta_-_Go_Ahead_Eagles_-_53478974060.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Sparta_-_Go_Ahead_Eagles_-_53478974060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 2.0، المصور Carlo Bruil Fotografie.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T22:48:44+02:00"
   },
   "birthDate": "1995-08-01"
 }

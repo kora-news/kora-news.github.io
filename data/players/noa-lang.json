@@ -105,11 +105,31 @@
       "id": "wiki",
       "title": "ويكيبيديا: Noa Lang",
       "url": "https://en.wikipedia.org/wiki/Noa_Lang"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Austria U-18 vs. Netherlands U-18 2017-03-23 (094).jpg (CC BY 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg"
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:11:52+02:00"
+    "file": "noa-lang-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "napoli",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 3.0",
+    "author": "Steindy (talk) 23:03, 30 March 2017 (UTC)",
+    "creditAr": "Steindy (talk) 23:03, 30 March 2017 (UTC)",
+    "altAr": "نوا لانغ في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(094).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 3.0، المصور Steindy (talk) 23:03, 30 March 2017 (UTC).",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T22:48:44+02:00"
   }
 }
