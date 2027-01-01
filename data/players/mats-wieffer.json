@@ -100,6 +100,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09) 39 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_(Testspiel_2022-07-09)_39_(cropped).jpg"
     }
   ],
   "stats": [
@@ -119,16 +124,23 @@
     }
   ],
   "photo": {
-    "file": "mats-wieffer-brighton-official-20261129.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "mats-wieffer-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "brighton",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.premierleague.com/clubs/131/Brighton-and-Hove-Albion/overview",
-    "sourceAssetUrl": "https://resources.premierleague.com/premierleague25/photos/players/110x140/467779.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 Premier League portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "None; official file used as published (small size).",
-    "checkedAt": "2026-11-29T11:43:10+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "creditAr": "Werner100359",
+    "altAr": "ماتس ويفر في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_(Testspiel_2022-07-09)_39_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_%28Testspiel_2022-07-09%29_39_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Werner100359.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T14:45:37+02:00"
   }
 }

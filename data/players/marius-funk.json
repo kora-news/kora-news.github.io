@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Marius Funk",
       "url": "https://en.wikipedia.org/wiki/Marius_Funk"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Marius funk.jpg (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Marius_funk.jpg"
     }
   ],
   "nationalityAr": "ألماني",
@@ -83,9 +88,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "marius-funk-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "stuttgart",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "Jeollo von http://www.vfb-exklusiv.de",
+    "creditAr": "Jeollo von http://www.vfb-exklusiv.de",
+    "altAr": "ماريوس فونك في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marius_funk.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Marius_funk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور Jeollo von http://www.vfb-exklusiv.de.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T14:45:37+02:00"
   },
   "birthDate": "1996-01-01"
 }

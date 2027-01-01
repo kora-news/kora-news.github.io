@@ -123,6 +123,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Martin Dubravka 2018.jpg (CC BY-SA 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Martin_Dubravka_2018.jpg"
     }
   ],
   "stats": [
@@ -142,16 +147,23 @@
     }
   ],
   "photo": {
-    "file": "martin-dubravka-tottenham-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "martin-dubravka-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "tottenham",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.tottenhamhotspur.com/player/67089/martin-d-bravka",
-    "sourceAssetUrl": "https://resources.thfc.pulselive.com/photo-resources/2026/08/20/4a87516c-805c-4961-8428-bdabed4f45a8/firstteam_profiles_202627_martindubravka.png?width=726&height=866",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:55:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 2.0",
+    "author": "@cfcunofficial (Chelsea Debs) London",
+    "creditAr": "@cfcunofficial (Chelsea Debs) London",
+    "altAr": "مارتن دوبرافكا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martin_Dubravka_2018.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Martin_Dubravka_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 2.0، المصور @cfcunofficial (Chelsea Debs) London.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-01T14:45:37+02:00"
   }
 }
