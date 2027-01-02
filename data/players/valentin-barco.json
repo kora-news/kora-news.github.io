@@ -106,6 +106,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Valentin Barco Argentina v Spain 19 July 2026-027.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Valentin_Barco_Argentina_v_Spain_19_July_2026-027.jpg"
     }
   ],
   "stats": [
@@ -125,16 +130,23 @@
     }
   ],
   "photo": {
-    "file": "valentin-barco-chelsea-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "valentin-barco-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "chelsea",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.chelseafc.com/en/teams/profile/valentin-barco",
-    "sourceAssetUrl": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/people/first-team/2026-27/With%20USDC/Barco_profile_26_27_avatar",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:59:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "فالنتين باركو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valentin_Barco_Argentina_v_Spain_19_July_2026-027.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Valentin_Barco_Argentina_v_Spain_19_July_2026-027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T18:56:21+02:00"
   }
 }

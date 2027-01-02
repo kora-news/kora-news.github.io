@@ -565,7 +565,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "viktor-gyokeres",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "arsenal",
@@ -637,7 +637,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "victor-lindelof",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -661,7 +661,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "tyrone-mings",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -1969,7 +1969,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "tomas-araujo",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "benfica",
@@ -2665,7 +2665,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "tyler-adams",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bournemouth",
@@ -3793,7 +3793,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "valentin-barco",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "chelsea",
@@ -8905,7 +8905,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "tyler-fletcher",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-united",
@@ -11473,7 +11473,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "trent-alexander-arnold",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
@@ -13021,7 +13021,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "trey-samuel-ogunsuyi",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",
