@@ -72,6 +72,11 @@
       "id": "match",
       "title": "FBref: برشلونة وفياريال، 22 نوفمبر 2026",
       "url": "https://fbref.com/en/matches/2b97aa0f/Barcelona-Villarreal-November-22-2026-La-Liga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Rodri France v Spain 7.24.26-096.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Rodri_France_v_Spain_7.24.26-096.jpg"
     }
   ],
   "stats": [
@@ -92,16 +97,23 @@
     }
   ],
   "photo": {
-    "file": "rodri-barcelona-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "rodri-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "barcelona",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.fcbarcelona.com/en/football/first-team/players/16286/rodrigo-hernandez-cascante",
-    "sourceAssetUrl": "https://www.fcbarcelona.com/photo-resources/2026/08/18/e8a9d0db-9e45-4f40-8db5-c91530aefc21/00-Rodri.png?width=670&height=790",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:55:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "رودري في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rodri_France_v_Spain_7.24.26-096.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rodri_France_v_Spain_7.24.26-096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T08:52:35+02:00"
   }
 }

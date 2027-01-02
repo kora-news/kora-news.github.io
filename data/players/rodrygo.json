@@ -72,6 +72,11 @@
       "id": "stats",
       "title": "FBref: ريال مدريد بالدوري الإسباني 2026/27",
       "url": "https://fbref.com/en/squads/53a2f082/Real-Madrid-Stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Rodrygo 2023 (cropped).jpg (CC BY-SA 2.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Rodrygo_2023_(cropped).jpg"
     }
   ],
   "stats": [
@@ -91,16 +96,23 @@
     }
   ],
   "photo": {
-    "file": "rodrygo-real-madrid-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "rodrygo-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "real-madrid",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/rodrygo",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/17f32ba350c909a7c84d6dcc70689aca274ab9e72b5787d575ecf1d302f9b6ca/rodrygo-real-madrid-2026-27-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; cropped full-body image to upper body; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:25:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 2.0",
+    "author": "Junta de Andalucía",
+    "creditAr": "Junta de Andalucía",
+    "altAr": "رودريغو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rodrygo_2023_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Rodrygo_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 2.0، المصور Junta de Andalucía.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T08:52:35+02:00"
   }
 }
