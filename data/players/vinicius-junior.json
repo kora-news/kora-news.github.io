@@ -72,6 +72,11 @@
       "id": "photo",
       "title": "FootyLogos: مصدر الصورة المختارة",
       "url": "https://www.footylogos.com/player-pngs/vinicius-junior"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Vinícius Júnior Brazil V Morocco 13 June 2026-207 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg"
     }
   ],
   "stats": [
@@ -92,13 +97,23 @@
     }
   ],
   "photo": {
-    "file": "vinicius-junior-real-madrid-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "vinicius-junior-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "real-madrid",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/vinicius-junior",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/04339655a21da3ed9c791629e6649745a635029cc1db7297255ffe40e6963220/vinicius-junior-real-madrid-2026-27-ucl-body-footylogos.png",
-    "approvalMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGOTlFMzk0QUFEMEY0MTY3RTBDMTNCQTI4MDFEMjgA",
-    "modifications": "Trimmed transparent padding; original face and kit retained."
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "فينيسيوس جونيور في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T20:57:19+02:00"
   }
 }

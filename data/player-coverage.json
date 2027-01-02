@@ -373,7 +373,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "william-saliba",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "arsenal",
@@ -2197,7 +2197,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "waldemar-anton",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "borussia-dortmund",
@@ -4489,7 +4489,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "will-hughes",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -4849,7 +4849,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "vitalii-mykolenko",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "everton",
@@ -6625,7 +6625,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "weston-mckennie",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -7165,7 +7165,7 @@
       "rosterCheckedAt": "2026-12-10T11:16:00+02:00",
       "profileId": "willi-orban",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leipzig",
@@ -8305,7 +8305,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "virgil-van-dijk",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "liverpool",
@@ -8449,7 +8449,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "vitezslav-jaros",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "liverpool",
@@ -10921,7 +10921,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "vitinha",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psg",
@@ -11005,7 +11005,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "warren-zaire-emery",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psg",
@@ -11041,7 +11041,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "willian-pacho",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psg",
@@ -11653,7 +11653,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "vinicius-junior",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
@@ -12853,7 +12853,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "wilson-isidor",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "sunderland",
@@ -13357,7 +13357,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "wilson-odobert",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "tottenham",

@@ -101,6 +101,11 @@
       "id": "history",
       "title": "ويكيبيديا: تسلسل الأندية والإعارات",
       "url": "https://en.wikipedia.org/wiki/Weston_McKennie"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Weston McKennie USMNT v Belgium Mar 28 2026-68 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Weston_McKennie_USMNT_v_Belgium_Mar_28_2026-68_(cropped).jpg"
     }
   ],
   "stats": [
@@ -120,16 +125,23 @@
     }
   ],
   "photo": {
-    "file": "weston-mckennie-juventus-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "weston-mckennie-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "juventus",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.juventus.com/en/teams/first-team-men/squad/weston-mckennie",
-    "sourceAssetUrl": "https://www.juventus.com/images/image/private/t_portrait_mobile/f_png/dev/ivuxgcvcpqlp69temd7f.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:01:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "ويستون ماكيني في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weston_McKennie_USMNT_v_Belgium_Mar_28_2026-68_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Weston_McKennie_USMNT_v_Belgium_Mar_28_2026-68_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T20:57:19+02:00"
   }
 }

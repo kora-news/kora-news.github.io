@@ -87,6 +87,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Wilson Odobert 2022.jpg (CC BY 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Wilson_Odobert_2022.jpg"
     }
   ],
   "stats": [
@@ -106,19 +111,23 @@
     }
   ],
   "photo": {
-    "file": "wilson-odobert-tottenham-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "wilson-odobert-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "tottenham",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/wilson-odobert",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/8b880eed6b5764f186af59c36e15911f341731f59eb2f9e71a96e7aca23cf0fe/wilson-odobert-tottenham-hotspur-2025-26-ucl-body-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2025/26",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:27:29.314053+02:00",
-    "identityCheckedAgainst": "https://www.tottenhamhotspur.com/player/550839/wilson-odobert",
-    "identityReferenceImage": "https://resources.thfc.pulselive.com/photo-resources/2026/08/20/db59a58e-6ce0-4be1-873d-d5ea004c94e0/firstteam_profiles_202627_wilsonodobert.png?width=363&height=433",
-    "identityCheckedAt": "2026-11-23T21:50:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY 3.0",
+    "author": "ESTAC Troyes",
+    "creditAr": "ESTAC Troyes",
+    "altAr": "ويلسون أودوبير في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wilson_Odobert_2022.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Wilson_Odobert_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY 3.0، المصور ESTAC Troyes.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T20:57:19+02:00"
   }
 }
