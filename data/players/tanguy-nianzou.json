@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Tanguy Nianzou",
       "url": "https://en.wikipedia.org/wiki/Tanguy_Nianzou"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: 2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–020.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93020.jpg"
     }
   ],
   "nationalityAr": "فرنسي",
@@ -65,9 +70,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "tanguy-nianzou-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "lille",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Sandro Halank, Wikimedia Commons",
+    "creditAr": "Sandro Halank, Wikimedia Commons",
+    "altAr": "تانغي نيانزو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93020.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Sandro Halank, Wikimedia Commons.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T16:55:44+02:00"
   },
   "birthDate": "2002-06-07"
 }

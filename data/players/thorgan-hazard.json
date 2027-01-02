@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Thorgan Hazard",
       "url": "https://en.wikipedia.org/wiki/Thorgan_Hazard"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Januzaj and Hazard (cropped) 2 (cropped).jpg (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Januzaj_and_Hazard_(cropped)_2_(cropped).jpg"
     }
   ],
   "nationalityAr": "بلجيكي",
@@ -110,9 +115,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T18:08:57+02:00"
+    "file": "thorgan-hazard-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "lens",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "Кирилл Венедиктов",
+    "creditAr": "Кирилл Венедиктов",
+    "altAr": "تورغان هازارد في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Januzaj_and_Hazard_(cropped)_2_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Januzaj_and_Hazard_%28cropped%29_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور Кирилл Венедиктов.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T16:55:44+02:00"
   },
   "birthDate": "1993-03-29"
 }
