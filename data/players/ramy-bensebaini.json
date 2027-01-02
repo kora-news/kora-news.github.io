@@ -105,6 +105,11 @@
       "id": "stats",
       "title": "FBref: دورتموند في الدوري الألماني 2026/27",
       "url": "https://fbref.com/en/squads/add600ae/2026-2027/c20/Dortmund-Stats-Bundesliga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Stade rennais vs USM Alger, July 16th 2016 - 25.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Stade_rennais_vs_USM_Alger,_July_16th_2016_-_25.jpg"
     }
   ],
   "stats": [
@@ -124,18 +129,23 @@
     }
   ],
   "photo": {
-    "file": "ramy-bensebaini-verified-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "ramy-bensebaini-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "borussia-dortmund",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/ramy-bensebaini",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/4d365b2c0848a603be16fdfdd5d37249b7e6aef510a4e0f2e402bb2176e22d80/ramy-bensebaini-borussia-dortmund-2026-27-portrait-footylogos.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding and lower body where applicable; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:20:00+02:00",
-    "identityReferenceUrl": "https://www.bvb.de/de/en/teams/football/player/ramy-bensebaini.html",
-    "identityReferenceAssetUrl": "https://s7g10.scene7.com/is/image/BORUSSIADORTMUNDGMBHANDCOKGAA/bensebaini-stage-1?ts=1782835615341&dpr=off"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "S. Plaine",
+    "creditAr": "S. Plaine",
+    "altAr": "رامي بن سبعيني في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stade_rennais_vs_USM_Alger,_July_16th_2016_-_25.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Stade_rennais_vs_USM_Alger%2C_July_16th_2016_-_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور S. Plaine.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T06:51:52+02:00"
   }
 }

@@ -93,6 +93,11 @@
       "id": "purchase",
       "title": "يوفنتوس: تفعيل شراء كالولو",
       "url": "https://www.juventus.com/en/news/articles/happy-birthday-pierre-kalulu-2025"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: PierreKalulu2022.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:PierreKalulu2022.jpg"
     }
   ],
   "stats": [
@@ -112,16 +117,23 @@
     }
   ],
   "photo": {
-    "file": "pierre-kalulu-juventus-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "pierre-kalulu-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "juventus",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.juventus.com/en/teams/first-team-men/squad/pierre-kazeye-rommel-kalulu-kyatengwa",
-    "sourceAssetUrl": "https://www.juventus.com/images/image/private/t_portrait_mobile/f_png/dev/pratirrd9ty6lx46yqgl.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:01:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "creditAr": "Werner100359",
+    "altAr": "بيير كالولو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PierreKalulu2022.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/PierreKalulu2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Werner100359.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T06:51:52+02:00"
   }
 }

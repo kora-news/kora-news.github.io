@@ -25,7 +25,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pietro-terracciano",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ac-milan",
@@ -409,7 +409,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "piero-hincapie",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "arsenal",
@@ -1501,7 +1501,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "raphinha",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "barcelona",
@@ -2221,7 +2221,7 @@
       "rosterCheckedAt": "2026-11-23T13:39:00+02:00",
       "profileId": "ramy-bensebaini",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "borussia-dortmund",
@@ -3313,7 +3313,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "promise-david",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -3721,7 +3721,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "reece-james",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "chelsea",
@@ -4537,7 +4537,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "quinten-timber",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "crystal-palace",
@@ -5809,7 +5809,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "piotr-zielinski",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -6025,7 +6025,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pio-esposito",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -6505,7 +6505,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pierre-kalulu",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -8509,7 +8509,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "rayan-ait-nouri",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-city",
@@ -8641,7 +8641,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "rayan-cherki",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-city",
@@ -9349,7 +9349,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pierre-emile-hojbjerg",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "marseille",
@@ -9697,7 +9697,7 @@
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
       "profileId": "rasmus-hjlund",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "napoli",
@@ -12001,7 +12001,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pierluigi-gollini",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "roma",
