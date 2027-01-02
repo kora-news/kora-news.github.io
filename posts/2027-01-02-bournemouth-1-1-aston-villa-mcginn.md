@@ -40,6 +40,10 @@ social_image: bournemouth-1-1-aston-villa-mcginn-wide.png
 
 [نتائج السبت في البريميرليج.. أوديجارد بثنائية وليفربول يخطف الفوز في الدقيقة 91](/posts/premier-league-saturday-results-2-jan-2027.html)
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332664726020302)
+
 ## المصادر
 
 - [Premier League: AFC Bournemouth 1-1 Aston Villa](https://www.premierleague.com/en/news/4818592/afc-bournemouth-1-1-aston-villa)
