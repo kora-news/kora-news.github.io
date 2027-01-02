@@ -95,6 +95,11 @@
       "id": "matchstats",
       "title": "FBref: إحصاءات مباراة ميلان وفروزينوني، 22 نوفمبر",
       "url": "https://fbref.com/en/matches/25afa302/Milan-Frosinone-November-22-2026-Serie-A"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: FC RB Salzburg gegen Olympiakos Piräus (Testspiel, 2022-07-02) 39.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Olympiakos_Pir%C3%A4us_(Testspiel,_2022-07-02)_39.jpg"
     }
   ],
   "stats": [
@@ -116,16 +121,23 @@
     }
   ],
   "photo": {
-    "file": "strahinja-pavlovic-ac-milan-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "strahinja-pavlovic-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "ac-milan",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.acmilan.com/en/teams/men-first-team/players/strahinja-pavlovic",
-    "sourceAssetUrl": "https://assets-eu-01.kc-usercontent.com:443/006f7528-416b-01e4-8ef2-ab6ab3f4e177/e23fa974-7296-4785-ae12-23dd6f79ad04/Pavlovic-2627-Front.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "creditAr": "Werner100359",
+    "altAr": "ستراهينيا بافلوفيتش في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Olympiakos_Pir%C3%A4us_(Testspiel,_2022-07-02)_39.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/FC_RB_Salzburg_gegen_Olympiakos_Pir%C3%A4us_%28Testspiel%2C_2022-07-02%29_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Werner100359.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T14:54:59+02:00"
   }
 }

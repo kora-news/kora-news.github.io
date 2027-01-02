@@ -86,6 +86,11 @@
       "id": "stats",
       "title": "FBref: بايرن بالدوري الألماني 2026/27",
       "url": "https://fbref.com/en/squads/054efa67/2026-2027/c20/Bayern-Munich-Stats-Bundesliga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: 2019147183738 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 0363 - B70I8662 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2019147183738_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0363_-_B70I8662_(cropped).jpg"
     }
   ],
   "stats": [
@@ -105,16 +110,23 @@
     }
   ],
   "photo": {
-    "file": "sven-ulreich-bayern-munich-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "sven-ulreich-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "bayern-munich",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://fcbayern.com/en/teams/first-team/sven-ulreich",
-    "sourceAssetUrl": "https://img.fcbayern.com/image/upload/f_png/q_auto/w_1000/v1785247520/cms/public/images/fcbayern-com/players/spielerportraits/ganzkoerper/sven_ulreich.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Sven Mandel",
+    "creditAr": "Sven Mandel",
+    "altAr": "سفين أولرايش في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019147183738_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0363_-_B70I8662_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/2019147183738_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0363_-_B70I8662_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Sven Mandel.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T14:54:59+02:00"
   }
 }
