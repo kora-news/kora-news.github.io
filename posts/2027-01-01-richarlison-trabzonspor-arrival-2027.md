@@ -42,6 +42,10 @@ social_image: richarlison-trabzonspor-arrival-2027-wide.png
 
 وأندريه أونانا، حارس طرابزون المعار من مانشستر يونايتد، رجع في نفس الرحلة الخاصة (ديلي صباح).
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332598702020302)
+
 ## المصادر
 
 - [Tottenham: Richarlison departs](https://www.tottenhamhotspur.com/news/1272184/richarlison-departs)
