@@ -92,6 +92,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 45 (cropped).jpg (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_45_(cropped).jpg"
     }
   ],
   "stats": [
@@ -111,16 +116,23 @@
     }
   ],
   "photo": {
-    "file": "ronald-araujo-liverpool-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "ronald-araujo-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "liverpool",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.liverpoolfc.com/teams/mens-team/luke-chambers",
-    "sourceAssetUrl": "https://contentfulproxy.stadion.io/rm6ms1yxue4m/4E2g0cxRx0FsDkqTZNUqIp/213e271cd29472f3c6f24cec4ce135a8/ronald-araujo-app-profile.png?fm=webp&fit=fill&f=top&w=1784&h=1784",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC0",
+    "author": "Werner100359",
+    "creditAr": "Werner100359",
+    "altAr": "رونالد أراوخو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_45_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC0، المصور Werner100359.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T10:53:27+02:00"
   }
 }
