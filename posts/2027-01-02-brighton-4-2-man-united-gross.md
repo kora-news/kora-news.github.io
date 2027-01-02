@@ -38,6 +38,10 @@ social_image: brighton-4-2-man-united-gross-wide.png
 
 مان يونايتد في المركز 16 بـ17 نقطة من 19 ماتش (4 فوز، 5 تعادل، 10 خسارة، 27 هدف ليه و39 عليه).
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332635830020302)
+
 ## المصادر
 
 - [Premier League: Brighton 4-2 Manchester United (صفحة الماتش)](https://www.premierleague.com/en/matches/premier-league/2026-27)
