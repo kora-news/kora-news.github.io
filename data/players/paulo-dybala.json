@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Paulo Dybala",
       "url": "https://en.wikipedia.org/wiki/Paulo_Dybala"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Матч «Динамо» - «Ювентус» 0-2. 20 октября 2020 года — 1153905 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%AE%D0%B2%D0%B5%D0%BD%D1%82%D1%83%D1%81%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1153905_(cropped).jpg"
     }
   ],
   "nationalityAr": "أرجنتيني",
@@ -65,9 +70,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T10:19:24+02:00"
+    "file": "paulo-dybala-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "roma",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Olga Shcherbytska",
+    "creditAr": "Olga Shcherbytska",
+    "altAr": "باولو ديبالا في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%AE%D0%B2%D0%B5%D0%BD%D1%82%D1%83%D1%81%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1153905_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%AE%D0%B2%D0%B5%D0%BD%D1%82%D1%83%D1%81%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1153905_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Olga Shcherbytska.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T04:51:05+02:00"
   },
   "birthDate": "1993-11-15"
 }

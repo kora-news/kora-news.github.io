@@ -85,7 +85,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pervis-estupinan",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ac-milan",
@@ -745,7 +745,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pau-torres",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "aston-villa",
@@ -1309,7 +1309,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pau-cubarsi",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "barcelona",
@@ -1417,7 +1417,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pedri",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "barcelona",
@@ -3241,7 +3241,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "pascal-struijk",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -3325,7 +3325,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "pascal-gro",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brighton",
@@ -3865,7 +3865,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pedro-neto",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "chelsea",
@@ -5533,7 +5533,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "paddy-mcnair",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "hull-city",
@@ -5821,7 +5821,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "petar-sucic",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "inter",
@@ -6637,7 +6637,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pape-matar-sarr",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "juventus",
@@ -8665,7 +8665,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "phil-foden",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-city",
@@ -10489,7 +10489,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ousmane-diomande",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nottingham-forest",
@@ -10861,7 +10861,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "ousmane-dembele",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psg",
@@ -11221,7 +11221,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "paul-wanner",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psv",
@@ -11761,7 +11761,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "paulo-dybala",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "roma",
@@ -13333,7 +13333,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "pedro-porro",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "tottenham",

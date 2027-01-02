@@ -93,6 +93,11 @@
       "id": "pl-stats",
       "title": "الدوري الإنجليزي الممتاز: إحصاءات اللاعبين 2026/27",
       "url": "https://www.premierleague.com/stats"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: 2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2613, Phil Foden.jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2613,_Phil_Foden.jpg"
     }
   ],
   "stats": [
@@ -112,13 +117,23 @@
     }
   ],
   "photo": {
-    "file": "phil-foden-manchester-city-portrait.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "phil-foden-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "manchester-city",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.footylogos.com/player-pngs/phil-foden",
-    "sourceAssetUrl": "https://www.footylogos.com/downloads/player/bf0e0bc3cdfb37bd068edb362e9a8264158c079e49fb2e83af7cea8dc6dc6766/phil-foden-manchester-city-2026-27-ucl-body-footylogos.png",
-    "approvalMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGOTlFMzk0QUFEMEY0MTY3RTBDMTNCQTI4MDFEMjgA",
-    "modifications": "Cropped to upper body and trimmed transparent padding; original face and kit retained."
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Steffen Prößdorf",
+    "creditAr": "Steffen Prößdorf",
+    "altAr": "فيل فودين في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2613,_Phil_Foden.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2613%2C_Phil_Foden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Steffen Prößdorf.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T04:51:05+02:00"
   }
 }

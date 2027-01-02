@@ -15,17 +15,24 @@
   "summaryAr": "وصل كوبارسي من جيرونا إلى لا ماسيا في يوليو 2018، وظهر رسميًا مع برشلونة في يناير 2024. وقع في فبراير 2025 تمديد عقده حتى يونيو 2029.",
   "feesNoteAr": "لا نعرض رسوم انتقالات غير موثقة؛ غياب القيمة لا يعني انتقالًا مجانيًا.",
   "photo": {
-    "file": "pau-cubarsi-barcelona-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "pau-cubarsi-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "barcelona",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.fcbarcelona.com/en/football/first-team/players/129400/pau-cubarsi",
-    "sourceAssetUrl": "https://www.fcbarcelona.com/photo-resources/2026/07/21/a321161c-87a5-4d8d-b05e-b547e0080e98/02-Cubarsi.png?width=670&height=790",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T21:30:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "creditAr": "Bryan Berlin",
+    "altAr": "باو كوبارسي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Bryan Berlin.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T04:51:05+02:00"
   },
   "sources": [
     {
@@ -47,6 +54,11 @@
       "id": "match",
       "title": "FBref: تقرير برشلونة وفياريال 22 نوفمبر",
       "url": "https://fbref.com/en/matches/2b97aa0f/Barcelona-Villarreal-November-22-2026-La-Liga"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Pau Cubarsi Argentina v Spain 19 July 2026-181 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_(cropped).jpg"
     }
   ],
   "career": [
