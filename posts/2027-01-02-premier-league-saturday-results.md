@@ -26,7 +26,7 @@ social_image: premier-league-saturday-results-2-jan-2027-wide.png
 
 ## برينتفورد 4-4 كريستال بالاس
 
-ثمانية أهداف في ملعب جيتك. كريستال بالاس بدأ بهدف داريو أوسوريو في الدقيقة 7 بعد ما كايوهين كيليهر، حارس برينتفورد، خرج غلط من مرماه، وضاعف يريمي بينو في الدقيقة 38. إيجور تياغو سجل لبرينتفورد في الدقيقة 31، وفيتالي يانيلت في الدقيقة 58، وجيدون أنتوني في الدقيقة 67، وتياغو رجع سجل الرابع في الدقيقة 78. دوايت مكنيل قلّص في الدقيقة 86، وأكسيل ديساسي سجل التعادل في الدقيقة 90+8 بآخر لمسة في الماتش (Sky Sports).
+ثمانية أهداف في ملعب جيتك. كريستال بالاس بدأ بهدف داريو أوسوريو في الدقيقة 7 بعد ما كايوهين كيليهر، حارس برينتفورد، خرج غلط من مرماه، وضاعف يريمي بينو في الدقيقة 38. إيجور تياغو سجل لبرينتفورد في الدقيقة 31، وفيتالي يانيلت في الدقيقة 58، وجيدون أنتوني في الدقيقة 67، وتياغو رجع سجل الرابع في الدقيقة 78. دوايت مكنيل قلّص في الدقيقة 87، وأكسيل ديساسي سجل التعادل في الدقيقة 90+9 بآخر لمسة في الماتش (البريميرليج).
 
 ## ليفربول 2-1 كوفنتري
 
@@ -44,6 +44,10 @@ social_image: premier-league-saturday-results-2-jan-2027-wide.png
 
 أرسنال في القمة بـ44 نقطة من 19 ماتش، وبقى بعيد عن برايتون التاني (37 نقطة) بـ7 نقاط. ليفربول تالت بـ36 نقطة، ومانشستر سيتي رابع بـ35 نقطة من 18 ماتش. هال سيتي طلع للمركز التاسع بـ28 نقطة، وفورست 13 بـ22 نقطة. سندرلاند 16 بـ17 نقطة، كوفنتري 17 بـ16 نقطة، كريستال بالاس 18 بـ14 نقطة، فولهام 19 بـ13 نقطة، وإبسويتش 20 بـ13 نقطة، بحسب جدول البريميرليج الرسمي.
 
+## على فيسبوك
+
+[شوف البوست على صفحة كورة نيوز على فيسبوك](https://www.facebook.com/122328134054020302/posts/122332651730020302)
+
 ## المصادر
 
 - [Premier League: نتائج الجولة 19](https://www.premierleague.com/en/matches/premier-league/2026-27)
@@ -52,6 +56,7 @@ social_image: premier-league-saturday-results-2-jan-2027-wide.png
 - [Premier League: Nottingham Forest 1-0 Fulham (صفحة الماتش)](https://www.premierleague.com/en/match/2645383/nottingham-forest-vs-fulham)
 - [Premier League: Sunderland 0-1 Hull City (صفحة الماتش)](https://www.premierleague.com/en/match/2645384/sunderland-vs-hull-city)
 - [Sky Sports: Arsenal 2-0 Ipswich Town](https://www.skysports.com/football/arsenal-vs-ipswich-town/report/559624)
+- [Premier League: Brentford 4-4 Crystal Palace (صفحة الماتش)](https://www.premierleague.com/en/match/2645377/brentford-vs-crystal-palace)
 - [Sky Sports: Brentford 4-4 Crystal Palace](https://www.skysports.com/football/news/13622307/brentford-4-4-crystal-palace-eagles-hit-back-to-earn-last-ditch-point-in-eight-goal-thriller)
 - [Sky Sports: Liverpool 2-1 Coventry City](https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630)
 - [BBC Sport: Nottingham Forest 1-0 Fulham](https://www.bbc.com/sport/football/live/cwz003m594g5t)
