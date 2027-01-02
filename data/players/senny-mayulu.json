@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Senny Mayulu",
       "url": "https://en.wikipedia.org/wiki/Senny_Mayulu"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Mayulu vs MHSC 18 mars 2024.png (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Mayulu_vs_MHSC_18_mars_2024.png"
     }
   ],
   "nationalityAr": "فرنسي",
@@ -38,9 +43,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-10T10:14:52+02:00"
+    "file": "senny-mayulu-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "psg",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "MHSC TV - Montpellier Hérault Sport Club",
+    "creditAr": "MHSC TV - Montpellier Hérault Sport Club",
+    "altAr": "سيني مايولو في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayulu_vs_MHSC_18_mars_2024.png",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Mayulu_vs_MHSC_18_mars_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور MHSC TV - Montpellier Hérault Sport Club.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T12:54:05+02:00"
   },
   "birthDate": "2006-05-17"
 }

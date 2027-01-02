@@ -17,6 +17,11 @@
       "id": "wiki",
       "title": "ويكيبيديا الإنجليزية: Sam Lammers",
       "url": "https://en.wikipedia.org/wiki/Sam_Lammers"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: 2022128173703 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0696 - AK8I7431 (cropped).jpg (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:2022128173703_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0696_-_AK8I7431_(cropped).jpg"
     }
   ],
   "nationalityAr": "هولندي",
@@ -128,9 +133,24 @@
     }
   ],
   "photo": {
-    "status": "awaiting-licensed-current-shirt-photo",
-    "noteAr": "لا نعرض صورة حتى نتحقق من صورة رسمية للاعب بقميص ناديه الحالي.",
-    "checkedAt": "2026-12-09T18:22:27+02:00"
+    "file": "sam-lammers-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
+    "currentClubId": "psv",
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 4.0",
+    "author": "Sven Mandel",
+    "creditAr": "Sven Mandel",
+    "altAr": "سام لامرز في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022128173703_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0696_-_AK8I7431_(cropped).jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/2022128173703_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0696_-_AK8I7431_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 4.0، المصور Sven Mandel.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T12:54:05+02:00"
   },
   "birthDate": "1997-04-30"
 }

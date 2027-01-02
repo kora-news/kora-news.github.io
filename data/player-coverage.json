@@ -313,7 +313,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "samuel-chukwueze",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ac-milan",
@@ -1801,7 +1801,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "serge-gnabry",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "bayern-munich",
@@ -1873,7 +1873,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "samuel-soares",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "benfica",
@@ -2905,7 +2905,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "sepp-van-den-berg",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "brentford",
@@ -5173,7 +5173,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "sander-berge",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "fulham",
@@ -6241,7 +6241,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "sasa-lukic",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "ipswich-town",
@@ -6841,7 +6841,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "sean-longstaff",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "leeds-united",
@@ -7573,7 +7573,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "saud-abdulhamid",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "lens",
@@ -9121,7 +9121,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "senne-lammens",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "manchester-united",
@@ -9577,7 +9577,7 @@
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
       "profileId": "sam-beukema",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "napoli",
@@ -9637,7 +9637,7 @@
       "rosterCheckedAt": "2026-12-09T11:10:00+02:00",
       "profileId": "scott-mctominay",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "napoli",
@@ -9925,7 +9925,7 @@
       "rosterCheckedAt": "2026-11-29T11:12:00+02:00",
       "profileId": "sean-steur",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "newcastle-united",
@@ -10405,7 +10405,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "salis-abdul-samed",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "nice",
@@ -10957,7 +10957,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "senny-mayulu",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "psg",
@@ -11401,7 +11401,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "sam-lammers",
       "profileStatus": "published",
-      "photoStatus": "awaiting-licensed-current-shirt-photo"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "real-madrid",
@@ -13249,7 +13249,7 @@
       "rosterCheckedAt": "2026-12-16T13:45:00+02:00",
       "profileId": "sandro-tonali",
       "profileStatus": "published",
-      "photoStatus": "current-shirt-rights-unconfirmed"
+      "photoStatus": "licensed-current-club-archive"
     },
     {
       "clubId": "tottenham",

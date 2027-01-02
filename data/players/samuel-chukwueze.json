@@ -92,6 +92,11 @@
       "id": "matchstats",
       "title": "FBref: إحصاءات مباراة ميلان وفروزينوني، 22 نوفمبر",
       "url": "https://fbref.com/en/matches/25afa302/Milan-Frosinone-November-22-2026-Serie-A"
+    },
+    {
+      "id": "photo-commons",
+      "title": "ويكيميديا كومنز: Samu Chukwueze.jpg (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Samu_Chukwueze.jpg"
     }
   ],
   "stats": [
@@ -113,16 +118,23 @@
     }
   ],
   "photo": {
-    "file": "samuel-chukwueze-ac-milan-official-20261123.png",
-    "status": "current-shirt-rights-unconfirmed",
+    "file": "samuel-chukwueze-wikimedia-20261230.jpg",
+    "status": "licensed-current-club-archive",
     "currentClubId": "ac-milan",
-    "rightsStatus": "reuse-permission-unconfirmed",
-    "sourceUrl": "https://www.acmilan.com/en/teams/men-first-team/players/samuel-chukwueze",
-    "sourceAssetUrl": "https://assets-eu-01.kc-usercontent.com:443/006f7528-416b-01e4-8ef2-ab6ab3f4e177/9885adda-dc36-45f4-9d4c-5b06990f7cc8/Chukwueze-2627-Front.png",
-    "selectionAuthorityMessageId": "wamid.HBgMMjAxMDIxMzAzMTk3FQIAEhggQUNGODU2ODQ5REYyM0Q1NkIxNkY1RjIzMzlGNTc1QjAA",
-    "sourceEdition": "2026/27 owning-club portrait",
-    "sourceEditionNote": "Catalog edition, not verified photography date.",
-    "modifications": "Trimmed transparent padding; no face or shirt changes.",
-    "checkedAt": "2026-11-23T22:02:00+02:00"
+    "rightsStatus": "licensed-free-cc",
+    "license": "CC BY-SA 3.0",
+    "author": "Антон Зайцев",
+    "creditAr": "Антон Зайцев",
+    "altAr": "صامويل تشوكويزي في صورة أرشيفية",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samu_Chukwueze.jpg",
+    "sourceAssetUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Samu_Chukwueze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sourceEdition": "Wikimedia Commons portrait",
+    "sourceEditionNote": "صورة أرشيفية بترخيص حر؛ قد تكون بقميص المنتخب أو نادٍ سابق، وليست صورة القميص الحالي.",
+    "modifications": "قصّ إلى مربع 600×600، بدون تعديل في الوجه أو القميص.",
+    "captionAr": "صورة أرشيفية من ويكيميديا كومنز، ترخيص CC BY-SA 3.0، المصور Антон Зайцев.",
+    "sourceIds": [
+      "photo-commons"
+    ],
+    "checkedAt": "2027-01-02T12:54:05+02:00"
   }
 }
